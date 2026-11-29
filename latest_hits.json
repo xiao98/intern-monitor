@@ -1297,17 +1297,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "company": "ChapsVision",
+  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-21",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-r-d-en-intelligence-artificielle-llm-deep-learning-f-h-at-dassault-syst%C3%A8mes-4477838300",
+  "pub": "2026-11-26",
+  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1377,14 +1377,14 @@
  },
  {
   "src": "linkedin",
-  "company": "Onepoint",
-  "title": "Stage de fin d'études - Ingénieur IA Agentique F/H",
-  "loc": "Paris, Île-de-France, France",
+  "company": "Thales",
+  "title": "STAGE - Ingénieur Développement d'Agents IA – F/H",
+  "loc": "Cholet, Pays de la Loire, France",
   "etype": "Internship",
   "pub": "2026-11-27",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-ing%C3%A9nieur-ia-agentique-f-h-at-onepoint-4494220015",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-d-agents-ia-%E2%80%93-f-h-at-thales-4480354961",
   "desc": "",
-  "tier": "C",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "agent"
@@ -1393,14 +1393,14 @@
  },
  {
   "src": "linkedin",
-  "company": "Siemens Digital Industries Software",
-  "title": "Stage - Agentic AI Workflows for Simulation f/m - Strategic Student Program",
-  "loc": "Châtillon, Île-de-France, France",
+  "company": "Onepoint",
+  "title": "Stage de fin d'études - Ingénieur IA Agentique F/H",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-21",
-  "url": "https://fr.linkedin.com/jobs/view/stage-agentic-ai-workflows-for-simulation-f-m-strategic-student-program-at-siemens-digital-industries-software-4485127622",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-ing%C3%A9nieur-ia-agentique-f-h-at-onepoint-4494220015",
   "desc": "",
-  "tier": "A",
+  "tier": "C",
   "geo": "FR",
   "dirs": [
    "agent"
@@ -1489,22 +1489,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE - Ingénieur Développement d'Agents IA – F/H",
-  "loc": "Cholet, Pays de la Loire, France",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-d-agents-ia-%E2%80%93-f-h-at-thales-4480354961",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "TotalEnergies",
   "title": "STAGE - Benchmark et évaluation des modèles d'IA générative pour les Géosciences H/F",
   "loc": "Pau, Nouvelle-Aquitaine, France",
@@ -1516,6 +1500,22 @@
   "geo": "FR",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "SAP",
+  "title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
+  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-11-24",
+  "url": "https://fr.linkedin.com/jobs/view/internship-research-associate-privacy-aware-oversight-for-enterprise-ai-agents-m-f-at-sap-4486055933",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1575,22 +1575,6 @@
   "etype": "Internship",
   "pub": "2026-11-25",
   "url": "https://fr.linkedin.com/jobs/view/stage-r-d-ia-explicative-et-agentique-pour-l-analyse-de-sinistralit%C3%A9-f-h-at-axa-en-france-4493071098",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "ChapsVision",
-  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1697,12 +1681,12 @@
  },
  {
   "src": "linkedin",
-  "company": "SAP",
-  "title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
+  "company": "Dassault Systèmes",
+  "title": "STAGE – Ingénieur·e R&D en IA agentique (F/H)",
+  "loc": "Vélizy-Villacoublay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/internship-research-associate-privacy-aware-oversight-for-enterprise-ai-agents-m-f-at-sap-4486055933",
+  "pub": "2026-11-28",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur%C2%B7e-r-d-en-ia-agentique-f-h-at-dassault-syst%C3%A8mes-4480535303",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1713,12 +1697,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Siemens Digital Industries Software",
-  "title": "Stage - Workflows d'IA agentique pour la simulation f/h - Strategic Student Program",
-  "loc": "Châtillon, Île-de-France, France",
+  "company": "Renault Group",
+  "title": "CS27 - Bac+5 - Évaluation et Monitoring des Agents IA en Production (H/F)",
+  "loc": "Boulogne-Billancourt, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-21",
-  "url": "https://fr.linkedin.com/jobs/view/stage-workflows-d-ia-agentique-pour-la-simulation-f-h-strategic-student-program-at-siemens-digital-industries-software-4485131547",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/cs27-bac%2B5-%C3%A9valuation-et-monitoring-des-agents-ia-en-production-h-f-at-renault-group-4495316604",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1777,22 +1761,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Quobly",
-  "title": "Generative AI Internship",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://fr.linkedin.com/jobs/view/generative-ai-internship-at-quobly-4493403546",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Coexya",
   "title": "Ingénieur de développement NLP/LLM F/H",
   "loc": "Lyon, Auvergne-Rhône-Alpes, France",
@@ -1801,22 +1769,6 @@
   "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-de-d%C3%A9veloppement-nlp-llm-f-h-at-coexya-4495832560",
   "desc": "",
   "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Decathlon Digital",
-  "title": "Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d)",
-  "loc": "Villeneuve-d’Ascq, Hauts-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ai-engineer-genai-retail-f-m-d-at-decathlon-digital-4495344388",
-  "desc": "",
-  "tier": "B",
   "geo": "FR",
   "dirs": [
    "llm"
@@ -1852,22 +1804,6 @@
   "geo": "FR",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "PwC France",
-  "title": "Stage - PPO - Janvier 2027 - F/H",
-  "loc": "Neuilly-sur-Seine, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ppo-janvier-2027-f-h-at-pwc-france-4479074651",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "rl"
   ],
   "start_hint": ""
  },
@@ -1916,6 +1852,23 @@
   "geo": "US",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "XPENG",
+  "title": "AI Research Intern – Predictive World Model",
+  "loc": "Santa Clara, CA",
+  "etype": "Internship",
+  "pub": "2026-11-26",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4495243459",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "rl"
   ],
   "start_hint": ""
  },
@@ -2018,40 +1971,6 @@
  },
  {
   "src": "linkedin",
-  "company": "NVIDIA",
-  "title": "Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Santa Clara, CA",
-  "etype": "Internship",
-  "pub": "2026-11-21",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-world-models-and-synthetic-data-for-autonomous-driving-summer-2027-at-nvidia-4476874075",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "XPENG",
-  "title": "AI Research Intern – Predictive World Model",
-  "loc": "Santa Clara, CA",
-  "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4495243459",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Toyota Research Institute",
   "title": "Accelerated Science Intern, Multi-Agent Learning and Coordination",
   "loc": "Los Altos, CA",
@@ -2074,6 +1993,22 @@
   "etype": "Internship",
   "pub": "2026-11-25",
   "url": "https://www.linkedin.com/jobs/view/co-op-agentic-ai-developer-at-labcorp-4486842562",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Microsoft",
+  "title": "Research Intern - Foundational Models & Agent",
+  "loc": "Redmond, WA",
+  "etype": "Internship",
+  "pub": "2026-11-25",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-foundational-models-agent-at-microsoft-4486885694",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -2165,22 +2100,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Samsung Research America (SRA)",
-  "title": "2027 Summer Intern, Generative AI based Imaging and Video R&D  [Summer 2027 ✓]",
-  "loc": "Plano, TX",
-  "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-based-imaging-and-video-r-d-at-samsung-research-america-sra-4486310701",
-  "desc": "",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "William Blair",
   "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027  [Summer 2027 ✓]",
   "loc": "Chicago, IL",
@@ -2197,17 +2116,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Armadin",
-  "title": "Summer 2027 Internship - Member of Technical Staff - Agent Systems  [Summer 2027 ✓]",
-  "loc": "Palo Alto, CA",
+  "company": "Samsung Research America (SRA)",
+  "title": "2027 Summer Intern, Generative AI based Imaging and Video R&D  [Summer 2027 ✓]",
+  "loc": "Plano, TX",
   "etype": "Internship",
-  "pub": "2026-11-22",
-  "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-member-of-technical-staff-agent-systems-at-armadin-4470941038",
+  "pub": "2026-11-25",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-based-imaging-and-video-r-d-at-samsung-research-america-sra-4486310701",
   "desc": "",
-  "tier": "A",
+  "tier": "B",
   "geo": "US",
   "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  }

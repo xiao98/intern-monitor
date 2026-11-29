@@ -1,20 +1,8 @@
-实习监控 2026-11-28 · 新增 7 · 当前在挂命中 135 · 显示 7
+实习监控 2026-11-29 · 新增 1 · 当前在挂命中 130 · 显示 1
 
-🇫🇷 FRANCE  (7)
-[A] llm · Coexya — Ingénieur de développement NLP/LLM F/H  (Lyon, Auvergne-Rhône-Alpes, France · 发布 2026-11-27 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-de-d%C3%A9veloppement-nlp-llm-f-h-at-coexya-4495832560
-[A] llm · Decathlon Digital — Stage Data Scientist - Forecast & Foundation Models (f/h/d)  (Villeneuve-d’Ascq, Hauts-de-France, France · 发布 2026-11-27 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-forecast-foundation-models-f-h-d-at-decathlon-digital-4495351040
-[A] llm · Groupe Calcul — Transformer-based neural network reconstruction of VELO track seeds in the LHCb experiment  (Greater Nantes Metropolitan Area · 发布 2026-11-27 · [linkedin])
-    https://fr.linkedin.com/jobs/view/transformer-based-neural-network-reconstruction-of-velo-track-seeds-in-the-lhcb-experiment-at-groupe-calcul-4495859103
-[A] agent · Siemens Digital Industries Software — Stage - Workflows d'IA agentique pour la simulation f/h - Strategic Student Program  (Châtillon, Île-de-France, France · 发布 2026-11-21 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-workflows-d-ia-agentique-pour-la-simulation-f-h-strategic-student-program-at-siemens-digital-industries-software-4485131547
-[B] llm · Decathlon Digital — Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d)  (Villeneuve-d’Ascq, Hauts-de-France, France · 发布 2026-11-27 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-ai-engineer-genai-retail-f-m-d-at-decathlon-digital-4495344388
-[B] llm · SOGECLAIR — Stage Développement C++ & Intelligence Artificielle générative  (Toulouse, Occitanie, France · 发布 2026-11-25 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-c%2B%2B-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-sogeclair-4494631785
-[C] agent · Onepoint — Stage de fin d'études - Ingénieur IA Agentique F/H  (Paris, Île-de-France, France · 发布 2026-11-27 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-ing%C3%A9nieur-ia-agentique-f-h-at-onepoint-4494220015
+🇫🇷 FRANCE  (1)
+[A] agent · Renault Group — CS27 - Bac+5 - Évaluation et Monitoring des Agents IA en Production (H/F)  (Boulogne-Billancourt, Île-de-France, France · 发布 2026-11-27 · [linkedin])
+    https://fr.linkedin.com/jobs/view/cs27-bac%2B5-%C3%A9valuation-et-monitoring-des-agents-ia-en-production-h-f-at-renault-group-4495316604
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)

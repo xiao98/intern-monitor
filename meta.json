@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T14:24:55+00:00",
- "raw": 10569,
- "hits": 135,
- "new": 7,
+ "generated_at": "2026-11-29T14:30:01+00:00",
+ "raw": 10559,
+ "hits": 130,
+ "new": 1,
  "fails": [
   "lever/aircall:404",
   "linkedin:429",
