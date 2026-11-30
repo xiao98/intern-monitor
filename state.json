@@ -10813,5 +10813,47 @@
 "company": "Renault Group",
 "geo": "FR",
 "tier": "A"
+},
+"https://jobs.apple.com/en-us/details/200697022-2911": {
+"first_seen": "2026-11-30",
+"title": "Internship - Machine Learning Research",
+"company": "Apple",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-it-d%C3%A9veloppeur-agentic-ai-paris-h-f-x-at-curium-pharma-4494528216": {
+"first_seen": "2026-11-30",
+"title": "Stage IT - Développeur Agentic AI - Paris (H/F/X)",
+"company": "Curium Pharma",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-de-6-mois-%C3%A9tude-d%E2%80%99approches-agentiques-fond%C3%A9es-sur-des-llm-pour-la-relecture-d%E2%80%99articles-at-amiad-french-agency-for-ai-in-defence-4496356559": {
+"first_seen": "2026-11-30",
+"title": "Stage de 6 mois - Étude d’approches agentiques fondées sur des LLM pour la relecture d’articles",
+"company": "AMIAD - French Agency for AI in Defence",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/ai-agentic-engineer-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494562046": {
+"first_seen": "2026-11-30",
+"title": "AI & Agentic Engineer - Stage de fin d'études (H/F)",
+"company": "Wavestone",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836": {
+"first_seen": "2026-11-30",
+"title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
+"company": "AMIAD - French Agency for AI in Defence",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-e-de-recherche-d%C3%A9veloppement-mod%C3%A8le-g%C3%A9n%C3%A9ratif-agentique-assistant-virtuel-d-int%C3%A9gration-at-ge-healthcare-4496375104": {
+"first_seen": "2026-11-30",
+"title": "Stagiaire ingénieur(e) de recherche & développement - Modèle génératif agentique : Assistant virtuel d'intégration",
+"company": "GE HealthCare",
+"geo": "FR",
+"tier": "A"
 }
 }
