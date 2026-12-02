@@ -1,19 +1,27 @@
-实习监控 2026-11-30 · 新增 6 · 当前在挂命中 127 · 显示 6
+实习监控 2026-12-02 · 新增 9 · 当前在挂命中 116 · 显示 9
 
-🇫🇷 FRANCE  (6)
-[A] llm · AMIAD - French Agency for AI in Defence — Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel  (Bruz, Brittany, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836
-[A] llm/agent · AMIAD - French Agency for AI in Defence — Stage de 6 mois - Étude d’approches agentiques fondées sur des LLM pour la relecture d’articles  (Palaiseau, Île-de-France, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-de-6-mois-%C3%A9tude-d%E2%80%99approches-agentiques-fond%C3%A9es-sur-des-llm-pour-la-relecture-d%E2%80%99articles-at-amiad-french-agency-for-ai-in-defence-4496356559
-[A] agent · Curium Pharma — Stage IT - Développeur Agentic AI - Paris (H/F/X)  (Paris, Île-de-France, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-it-d%C3%A9veloppeur-agentic-ai-paris-h-f-x-at-curium-pharma-4494528216
-[A] diff/agent · GE HealthCare — Stagiaire ingénieur(e) de recherche & développement - Modèle génératif agentique : Assistant virtuel d'intégration  (Buc, Île-de-France, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-e-de-recherche-d%C3%A9veloppement-mod%C3%A8le-g%C3%A9n%C3%A9ratif-agentique-assistant-virtuel-d-int%C3%A9gration-at-ge-healthcare-4496375104
-[B] diff/llm · Apple — Internship - Machine Learning Research  (Paris, France · 发布 2026-11-30 · [apple])
-    https://jobs.apple.com/en-us/details/200697022-2911
-[C] agent · Wavestone — AI & Agentic Engineer - Stage de fin d'études (H/F)  (Puteaux, Île-de-France, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ai-agentic-engineer-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494562046
+🇫🇷 FRANCE  (5)
+[A] agent · ASNR - Autorité de sûreté nucléaire et de radioprotection — Stage BAC +3 : Développement système IA agentique  (Hauts-de-Seine, Île-de-France, France · 发布 2026-12-01 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-bac-%2B3-d%C3%A9veloppement-syst%C3%A8me-ia-agentique-at-asnr-autorit%C3%A9-de-s%C3%BBret%C3%A9-nucl%C3%A9aire-et-de-radioprotection-4496646675
+[A] agent · BREEGA — Research Intern – Agentic Search @ Entalpic  (Paris, Île-de-France, France · 发布 2026-12-01 · [linkedin])
+    https://fr.linkedin.com/jobs/view/research-intern-%E2%80%93-agentic-search-%40-entalpic-at-breega-4496716625
+[A] agent · NAVAL GROUP — STAGE - Développeur/développeuse agents IA - H/F  (Ollioules, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-01 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-d%C3%A9veloppeuse-agents-ia-h-f-at-naval-group-4494832889
+[A] agent · Thales — STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H  (Bordeaux, Nouvelle-Aquitaine, France · 发布 2026-11-30 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582
+[A] llm/agent · Valeo — Stage AI Engineer - Agents IA & LLM (H/F)  (Créteil, Île-de-France, France · 发布 2026-12-01 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796
+
+🇺🇸 USA  (4)
+[A] llm · GrayMatter Robotics — AI Research Intern: Foundation Models - IMMEDIATE START  (Los Angeles Metropolitan Area · 发布 2026-12-01 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865
+[A] agent · Keysight Technologies — Applied AI Intern – RAG & Agents  (Santa Rosa, CA · 发布 2026-12-01 · [linkedin])
+    https://www.linkedin.com/jobs/view/applied-ai-intern-%E2%80%93-rag-agents-at-keysight-technologies-4494813394
+[A] diff/rl · XPENG — AI Research Intern – Predictive World Model  (Santa Clara, CA · 发布 2026-12-01 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4496561413
+[B] llm · Product Manager Accelerator — AI Engineer Intern - AI/ML/GenAI Design & Development  (United States · 发布 2026-12-01 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-engineer-intern-ai-ml-genai-design-development-at-product-manager-accelerator-4496562029
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: lever/aircall:404, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404

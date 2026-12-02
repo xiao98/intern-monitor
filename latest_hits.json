@@ -85,24 +85,6 @@
  },
  {
   "src": "ashby",
-  "company": "pennylane",
-  "title": "Machine Learning & AI Internship",
-  "loc": "Paris, Remote",
-  "etype": "FullTime",
-  "pub": "2026-11-26",
-  "url": "https://jobs.ashbyhq.com/pennylane/250ffce4-8a0d-4c3c-b2d9-165397f89b31",
-  "desc": "WHY THIS POSITION IS IMPORTANT\n\nPennylane builds the financial management and accounting platform used by SMEs and accounting firms in France, Germany and Spain. As a product-led company, we invest first in the product, and AI is now at the core of it.\n\nThe ML & AI team (about thirty people in Paris, part of the Data organisation) builds the AI inside the product. Its first priority is Autopilot: automated accounting production with the accountant in control. Autopilot reads documents, books entries, matches bank transactions, reviews client files and prepares VAT returns with as little human intervention as possible.\n\nThese tasks raise real ML problems. Answers must be exact, every client is different, accounting constraints can be checked automatically, and we have millions of real examples corrected by accountants. This internship is a chance to work on one of these problems with real data, real users and a direct path to production.\n\n\n\n\nHOW YOU WILL CONTRIBUTE\n\nYou will join the ML & AI team, within a Tech organisation of more than 400 people. You will work on one main topic for the whole internship, protected from day-to-day work, with a dedicated tutor.\n\nEvery topic follows the same path:\n\n - Evaluation first: in the first weeks, you agree with your tutor on a frozen evaluation set and the metrics that matter.\n\n - A baseline in production: you ship a simpler first version that the team can put into production, around months 1 to 3.\n\n - Then go further: you improve it and explore more advanced approaches. Research topics are designed to lead to a publishable result.\n\nYou will own the topic end to end: understanding the problem with accountants and product teams, defining success metrics, building, measuring and presenting your results.\n\n\n\n\nTOPICS FOR 2027\n\nHere is an overview of the topics we want to staff in 2027. We agree on the final topic and your tutor with you.\n\n - Reading invoices and new types of documents with compact vision-language models (VLMs): fine-tuning, supervision from e-invoices, reinforcement learning with verifiable rewards.\n\n - Knowing when the AI is right: calibrated confidence, selective automation and model routing for automated accounting decisions.\n\n - Evaluating accounting agents: an open benchmark of long-horizon accounting tasks on simulated client files, with verifiable scoring.\n\n - Learning from accountants' corrections: turning feedback into editable rules, with non-regression guarantees.\n\n - Bank reconciliation: matching one transaction to several documents, as learned graph optimisation.\n\n - An AI agent for Autopilot support tickets: from investigation to a pull request. This is an applied topic for profiles who prefer building systems close to production.\n\n - Data foundations for AI: evaluation datasets, data quality and monitoring, and agents that let teams query and use data on their own.\n   \n   \n\n\nAI WILL BE PART OF HOW YOU WORK\n\nYou will use coding assistants and AI agents every day: to explore the codebase and data models, write Python and SQL, run experiments, write tests and debug.\n\nWe expect you to give agents the right context and to check their output. You own the result, not the agent.\n\n\n\n\nOUR CULTURE\n\nYou will join a hands-on engineering culture, where two technical co-founders are still among the most active contributors to the codebase.\n\nYou will work with ML and AI engineers, data specialists, software engineers, product managers and accountants. You will have strong mentorship and a lot of ownership: freedom to test ideas, challenge existing approaches and build things from scratch, with an R&D mindset.\n\nThe goal is not a demo. It is something the team can trust, reuse and ship.\n\n\n\n\nYOU'RE THE RIGHT CANDIDATE IF YOU\n\n - Are in the final year of a Master's degree or engineering school in machine learning, computer science, statistics or applied mathematics. Research internships of at least 4 months are also considered.\n\n - Have strong ML foundations and solid Python, and have already trained, fine-tuned or evaluated models in academic, personal or professional projects.\n\n - Care about evaluation: clean baselines, reproducible experiments and metrics that reflect the real problem.\n\n - Are comfortable with real-world data: SQL, analysis, messy and imbalanced datasets.\n\n - Already use AI ambitiously in your projects and can explain how you verify its output.\n\n - Communicate clearly and enjoy working in a multidisciplinary team. No accounting knowledge is required, only curiosity.\n   \n   \n\n\nPRACTICAL INFORMATION\n\n - Duration: 5 to 6 months (final-year internship).\n\n - Start date: March or April 2027.\n\n - Location: Paris office, at least 3 days per week on site, together with your tutor.\n\n - Supervision: a dedicated tutor from the ML & AI team.\n\n - Resources: GPUs, API access to frontier models, real data under GDPR-compliant conditions, and our existing evaluation infrastructure.\n\n - After the internship: an opportunity to join Pennylane full-time on a permanent contract.\n   \n   \n\n\nHOW TO APPLY\n\nPlease send us:\n\n - Your CV.\n\n - Links to relevant projects: GitHub repositories, technical reports, notebooks or papers.\n\n - A few lines on your motivation and the topics that interest you most.\n\n🇫🇷 Données personnelles \n\nPennylane traite vos données pour gérer votre candidature et évaluer votre adéquation au poste. Si votre candidature n’aboutit pas, vos données peuvent être conservées 2 ans à compter de notre dernier échange ou de la clôture du recrutement afin de constituer & gérer un vivier de candidats. Vous pouvez vous opposer à tout moment et demander la suppression de vos données en écrivant à : dpo@pennylane.com.  dpo@pennylane.com \nNotre data policy https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n🇬🇧 Personal Data \n\nPennylane processes your data to manage your application and assess your suitability for the position. If your application is unsuccessful, your data may be retained for 2 years from our last exchange or the closing of the recruitment process, in order to build and manage a candidate pool. You may object at any time and request the deletion of your data by writing to dpo@pennylane.com. Learn more https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n🇩🇪 Personenbezogene Daten \n\nPennylane verarbeitet Ihre Daten, um Ihre Bewerbung zu bearbeiten und Ihre Eignung für die Stelle zu beurteilen. Sollte Ihre Bewerbung nicht erfolgreich sein, können Ihre Daten bis zu 2 Jahre ab unserem letzten Austausch oder dem Abschluss des Rekrutierungsverfahrens gespeichert werden, um einen Kandidatenpool aufzubauen und zu verwalten. Sie können jederzeit Widerspruch einlegen und die Löschung Ihrer Daten beantragen, indem Sie an dpo@pennylane.com schreiben. Mehr erfahren https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n\n\n🇪🇸 Datos personales\n\nPennylane trata sus datos para gestionar su candidatura y evaluar su idoneidad para el puesto. En caso de que su candidatura no sea seleccionada, sus datos podrán conservarse hasta 2 años a partir de nuestro último contacto o de la finalización del proceso de selección, con el fin de constituir y gestionar una reserva de candidatos. Puede oponerse en cualquier momento y solicitar la eliminación de sus datos escribiendo a dpo@pennylane.com. Más información https://www.pennylane.com/fr/vos-donnees-personnelles-recrutement\n\n\n",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm",
-   "agent",
-   "rl"
-  ],
-  "start_hint": "TOPICS FOR 2027"
- },
- {
-  "src": "ashby",
   "company": "doctolib",
   "title": "Stage - SEO : Contenu & recherche IA (x/f/m) - janvier 2027",
   "loc": "Paris, Remote",
@@ -358,14 +340,15 @@
   "src": "greenhouse",
   "company": "waymo",
   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations  [Summer 2027 ✓]",
-  "loc": "San Francisco, CA, USA, San Francisco (US-SFO-MKT555)",
+  "loc": "Mountain View, CA, USA, Mountain View (US-MTV-EMF680)",
   "etype": "",
-  "pub": "2026-10-23",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>The team for this role will be:</p>\n<p>Driver Refinement Foundations</p>\n<p>Description:</p>\n<p>The team is accountable for providing the common, consistent framework (and enabling expertise) for post-training and heuristic hill climbing across the entire Planner organization. We build fundamental platforms to assist Waymo engineers in delivering driving behavior improvements using data-driven and heuristic methods.</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Mine and curate dataset samples from large corpus of driving data</li>\n<li>Leverage large language models and world foundation models for reasoning, decision making and multi-modality generation</li>\n<li>Design and implement robust data generation pipelines for data generation</li>\n<li>Design and evaluate experiments for model training</li>\n<li>Designing robust data generation pipelines for model training</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field</li>\n<li>You have strong problem solving and programming skills in Python and/or C++</li>\n<li>Good understanding of Jax/Pytorch</li>\n<li>Experience in model evaluation and understanding metrics</li>\n<li>Experience in strong software engineering principles</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Some understanding of SQL is preferred, not required</li>\n<li>Previous Internship experience</li>\n<li>PhD preferred</li>\n</ul>\n<h4><strong>General Perks</strong></h4>\n<ul>\n<li>Help solve challenging problems with a direct impact on the company</li>\n<li>Competitive compensation packages with a housing/relocation bonus (if applicable)</li>\n<li>Medical, dental, and vision insurance</li>\n<li>Fun intern events and networking opportunities</li>\n</ul>\n<h4><strong>Onsite Perks</strong></h4>\n<ul>\n<li>Free breakfast, lunch, dinner, and snacks&nbsp;</li>\n<li>Free access to Google shuttles</li>\n<li>Onsite gym</li>\n</ul>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
+  "pub": "2026-10-01",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>The subteam for this role will be:</p>\n<p>Driver Refinement foundations - The team is accountable for providing the common, consistent framework (and enabling expertise) for post-training and heuristic hill climbing across the entire Planner organization. We build fundamental platforms, including the Data Flywheel and the Reasoning platform, to assist Waymo engineers in delivering driving behavior improvements using data-driven and heuristic methods.</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Mine and curate dataset samples from large corpus of driving data</li>\n<li>Leverage large language models and world foundation models for reasoning, decision making and multi-modality generation</li>\n<li>Optimize Multimodal generative models using RLFT. Explore Reward modeling</li>\n<li>Design and implement Evaluation metrics and iterate on improvements</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field</li>\n<li>You have strong problem solving and programming skills in Python and/or C++</li>\n<li>Good understanding of Jax/Pytorch</li>\n<li>Experience in model evaluation and developing metrics</li>\n<li>Experience developing models</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Some understanding of SQL is preferred, not required</li>\n<li>Previous Internship experience</li>\n<li>PhD preferred</li>\n</ul>\n<h4><strong>General Perks</strong></h4>\n<ul>\n<li>Competitive compensation packages with a housing/relocation bonus (if applicable)</li>\n<li>Medical, dental, and vision insurance</li>\n<li>Fun intern events and networking opportunities</li>\n</ul>\n<h4><strong>Onsite Perks</strong></h4>\n<ul>\n<li>Free breakfast, lunch, dinner, and snacks&nbsp;</li>\n<li>Free access to Google shuttles</li>\n<li>Onsite gym</li>\n</ul>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
   "tier": "B",
   "geo": "US",
   "dirs": [
+   "diff",
    "llm"
   ],
   "start_hint": ""
@@ -698,40 +681,6 @@
  {
   "src": "lever",
   "company": "tri",
-  "title": "Research Intern, Continual Adaptation for Robotics",
-  "loc": "Cambridge, MA, US, hybrid",
-  "etype": "Intern",
-  "pub": "2026-11-13",
-  "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
-  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Opportunity\nWe are seeking a research intern to advance continual adaptation for robot policies. Our goal is to enable robots to improve from experience, personalize their behavior, preserve learned capabilities, and build on prior learning to acquire new behaviors more efficiently.\nYou will work closely with our robotics and machine learning researchers on a project shaped around your interests, expertise, and the team’s priorities. The work will combine algorithm development with experiments in simulation and on real robots, emphasizing reliable adaptation with limited robot experience and human effort.\nThe Research\nWe are interested in how robots can improve through ongoing experience while preserving and building on what they have learned. Your project could explore one of the following directions:\nContinual learning: Preserve existing capabilities through successive adaptations and use prior experience to learn new behaviors more efficiently. Investigate how useful adaptations can be retained, combined, and reused, including settings where the original training data are unavailable.\nEfficient learning and adaptation: Enable robots to improve with limited experience by identifying where adaptation is needed and making effective use of prior knowledge, new interactions, and guidance.\nPersonalization from human guidance: Use demonstrations, corrections, or preference feedback to change how a robot performs a task while maintaining task success. Investigate when guidance is sufficient and when further learning is needed.\nPossible approaches include reinforcement learning, imitation learning, agentic tool use, modular policies, and distillation, depending on the research question.\n",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "agent",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "lever",
-  "company": "tri",
-  "title": "Research Intern, Spatial Intelligence for Robotics",
-  "loc": "Cambridge, MA, US, hybrid",
-  "etype": "Intern",
-  "pub": "2026-11-16",
-  "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
-  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Opportunity\nWe are seeking a research intern to advance spatial intelligence for our robots. Our goal is to enable autonomous long-duration robotic operations in human environments where the robots must understand the physical world in which they operate and adapt as the environment and tasks change.\nYou will work closely with our robotics and machine learning researchers on a project shaped around your interests, expertise, and the team’s priorities. The work will combine algorithm development with experiments in simulation and on real robots.\nThe Research\nYour project will explore approaches to spatial intelligence such as scene understanding and semantic mapping with the goal of enabling robots to understand their environments and adapt as their environments and that tasks they must perform change.You will work together with researchers developing robot behavior and task-level reasoning to empower the full robotics stack and identify how best to integrate spatial intelligence with task-level and/or agentic reasoning methods.\n",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "lever",
-  "company": "tri",
   "title": "Robotics Intern, Agentic Robotics",
   "loc": "Cambridge, MA, US, hybrid",
   "etype": "Intern",
@@ -809,23 +758,6 @@
    "diff",
    "llm",
    "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "lever",
-  "company": "tri",
-  "title": "Robotics Research Intern, Manipulation",
-  "loc": "Los Altos, CA, US, hybrid",
-  "etype": "Intern",
-  "pub": "2026-11-04",
-  "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
-  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team/Project\nTRI's Robotics Division develops technologies that enable robots to operate effectively in complex, real-world environments. The project explores how foundation-model agents can understand manipulation tasks, reason about physical environments, and orchestrate reusable robotic capabilities to accomplish diverse objectives. Our research combines vision-language models, robotic perception, motion planning, manipulation, and robot learning. We investigate these questions through hands-on experimentation on physical robotic platforms.\nThe Challenge\nRecent advances in foundation models have significantly improved AI systems' ability to understand visual scenes, reason about tasks, and plan sequences of actions. However, translating these capabilities into reliable physical robot behavior remains challenging. Robots must reason about three-dimensional geometry, physical constraints, contact interactions, and failures during execution.\nAn important research question is how far foundation-model agents can go by leveraging existing robotic capabilities, and when specialized learned policies become necessary.\nThe Opportunity\nWe are seeking a Robotics Research Intern to investigate agentic approaches to robotic manipulation. You will work closely with researchers and engineers to develop systems that connect foundation-model reasoning with physical robot capabilities.\nDepending on your background and research interests, your project may focus on spatial reasoning, robotic skill orchestration, execution monitoring, failure recovery, or systematic evaluation of agentic manipulation systems.\nThis internship offers an opportunity to tackle open research questions while gaining practical experience with cutting-edge AI models and real robotic systems. Your work will contribute to understanding how foundation-model agents can enable more generalizable and reliable robot autonomy.\n",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "llm",
-   "agent"
   ],
   "start_hint": ""
  },
@@ -975,22 +907,6 @@
   "dirs": [
    "diff",
    "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "nvidia",
-  "company": "NVIDIA",
-  "title": "Applied Research Scientist Intern, Agentic Biology - Summer 2027  [Summer 2027 ✓]",
-  "loc": "US, CA, Santa Clara",
-  "etype": "Intern",
-  "pub": "2026-11-25",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Scientist-Intern--Agentic-Biology---Summer-2027_JR2029307",
-  "desc": "  Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can make a lasting impact on the world.      NVIDIA is using the power of high-performance computing and AI to accelerate digital biology. Join our applied research team to study agent swarms: coordinated teams of AI agents that plan, build, experiment, and check one another’s work. Working with a mentor, you will investigate how these systems can solve hard problems in computational biology using NVIDIA’s accelerated computing platform. You will also use swarms as a daily research tool, rapidly turning ideas into implementations, experiments, and useful scientific software. We are looking for exceptional researchers who combine deep computational foundations with original thinking and careful scientific judgment. Expect a lively, collaborative environment with ambitious questions, short cycles from hypothesis to experiment, and the fun of building things that work.     What You'll Be Doing:     Work with a mentor to formulate original research questions about how agent swarms can solve difficult computational biology problems, and design a focused project to test them.    Build and orchestrate agents that divide work, explore approaches in parallel, write and execute scientific code, exchange evidence, and critique or refine one another’s solutions.    Use agent swarms in your daily research workflow to rapidly implement algorithms, build scientific tools, and run experiments, taking responsibility for correctness and scientific interpretation.    Design controlled evaluations against single-agent systems and established computational methods; use ablation studies and comparable compute budgets to measure solution quality, reliability, and time to solution.    Collaborate with biologists, computational scientists, and engineers to connect experiments to meaningful biological questions; share reproducible code, benchmarks, and findings through open-source releases and research publications where appropriate.      What We Need To See:     Pursuing an MS or PhD in computer science, computational biology, bioinformatics, chemistry, physics, mathematics, or a related quantitative field, or an equivalent program area.    Strong foundations in algorithms, data structures, numerical methods, and scientific computing, demonstrated through coursework, research, or substantial projects.    Proficiency in Python and experience implementing, testing, and debugging scientific software, including the ability to inspect and validate agent-generated code and numerical results.    Hands-on experience using and orchestrating multiple AI agents to solve technical problems, including task decomposition, tool use, parallel execution, and verification of outputs.    Evidence of research depth and originality through a project, thesis, paper, or software contribution: formulating a question, designing convincing experiments, and critically interpreting findings and limitations.      Ways To Stand Out From The Crowd:     Experience turning scientific papers or mathematical descriptions into efficient implementations, including profiling, numerical validation, and optimization in C/C++, CUDA, or other parallel computing environments.    Experience applying computational methods to biological problems, such as sequence or structure analysis, molecular modeling, or genomics.    Research on multi-agent systems for scientific discovery, with evidence of when coordination improves results over simpler approaches.    Experience building agent systems with shared state, experiment tracking, automated tests, or recovery from failed runs, and an interest in making ambitious research workflows reliable.          NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!      Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 20 USD – 71 USD.     You will also be eligible for Intern         benefits   .    ​       Applications for this job will be accepted at least until November 29, 2026.   This posting is for an existing vacancy.   NVIDIA uses AI tools in its recruiting processes.   NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.    ",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
   ],
   "start_hint": ""
  },
@@ -1281,28 +1197,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Deloitte",
-  "title": "Ingénieur IA Générative & Agentic stagiaire fin d'études F/H",
-  "loc": "La Défense, Île-de-France, France",
+  "company": "BREEGA",
+  "title": "Research Intern – Agentic Search @ Entalpic",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-agentic-stagiaire-fin-d-%C3%A9tudes-f-h-at-deloitte-4494331521",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Qwokka",
-  "title": "Stage AI Ops & Agents IA (Support Client)",
-  "loc": "Greater Paris Metropolitan Region",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-ops-agents-ia-support-client-at-qwokka-4495822299",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/research-intern-%E2%80%93-agentic-search-%40-entalpic-at-breega-4496716625",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1313,17 +1213,17 @@
  },
  {
   "src": "linkedin",
-  "company": "CEA",
-  "title": "Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay-H/F",
-  "loc": "Saclay, Île-de-France, France",
+  "company": "Dassault Systèmes",
+  "title": "STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H)",
+  "loc": "Vélizy-Villacoublay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-de-confiance-abstraction-bilin%C3%A9aires-pour-les-rnn-et-transformers-saclay-h-f-at-cea-4469007365",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-d%C3%A9veloppement-am%C3%A9lioration-d-agent-ia-f-h-at-dassault-syst%C3%A8mes-4464301072",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1345,16 +1245,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Collins Aerospace",
-  "title": "STAGE – Chaines de Pensées et Agents pour assistant IA",
-  "loc": "Blagnac, Occitanie, France",
+  "company": "Valeo",
+  "title": "Stage AI Engineer - Agents IA & LLM (H/F)",
+  "loc": "Créteil, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-chaines-de-pens%C3%A9es-et-agents-pour-assistant-ia-at-collins-aerospace-4479046331",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
+   "llm",
    "agent"
   ],
   "start_hint": ""
@@ -1372,6 +1273,22 @@
   "geo": "FR",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "BASSETTI Group",
+  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-11-30",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1410,44 +1327,12 @@
  },
  {
   "src": "linkedin",
-  "company": "TotalEnergies",
-  "title": "STAGE - Benchmark et évaluation des modèles d'IA générative pour les Géosciences H/F",
-  "loc": "Pau, Nouvelle-Aquitaine, France",
+  "company": "NAVAL GROUP",
+  "title": "STAGE - Développeur/développeuse agents IA - H/F",
+  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
   "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://fr.linkedin.com/jobs/view/stage-benchmark-et-%C3%A9valuation-des-mod%C3%A8les-d-ia-g%C3%A9n%C3%A9rative-pour-les-g%C3%A9osciences-h-f-at-totalenergies-4487247846",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "EDF",
-  "title": "Stage – Ingénieur IA Générative et Automatisation des Processus d'Ingénierie F/H",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-automatisation-des-processus-d-ing%C3%A9nierie-f-h-at-edf-4495263123",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "SAP",
-  "title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/internship-research-associate-privacy-aware-oversight-for-enterprise-ai-agents-m-f-at-sap-4486055933",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-d%C3%A9veloppeuse-agents-ia-h-f-at-naval-group-4494832889",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1458,17 +1343,17 @@
  },
  {
   "src": "linkedin",
-  "company": "BASSETTI Group",
-  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "company": "Qwokka",
+  "title": "Stage AI Ops & Agents IA (Support Client)",
+  "loc": "Greater Paris Metropolitan Region",
   "etype": "Internship",
-  "pub": "2026-11-30",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-ops-agents-ia-support-client-at-qwokka-4495822299",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1498,6 +1383,22 @@
   "url": "https://fr.linkedin.com/jobs/view/ai-agentic-engineer-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494562046",
   "desc": "",
   "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H",
+  "loc": "Bordeaux, Nouvelle-Aquitaine, France",
+  "etype": "Internship",
+  "pub": "2026-11-30",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582",
+  "desc": "",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "agent"
@@ -1554,70 +1455,6 @@
  },
  {
   "src": "linkedin",
-  "company": "IDEMIA Public Security",
-  "title": "Internship : Computer Vision - VLMs for fraud detection",
-  "loc": "Pontoise, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/internship-computer-vision-vlms-for-fraud-detection-at-idemia-public-security-4494439268",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Valeo",
-  "title": "Stage – Ingénieur de Recherche en Reinforcement Learning (F/H)",
-  "loc": "Créteil, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-de-recherche-en-reinforcement-learning-f-h-at-valeo-4494401058",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "INRAE",
-  "title": "Stage M2 - Apprentissage par renforcement argumentatif",
-  "loc": "Castanet-Tolosan, Occitanie, France",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/stage-m2-apprentissage-par-renforcement-argumentatif-at-inrae-4491766246",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "INRAE",
-  "title": "Stage M2 : Apprentissage par renforcement pour la simulation de développement du système racinaire",
-  "loc": "Castanet-Tolosan, Occitanie, France",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://fr.linkedin.com/jobs/view/stage-m2-apprentissage-par-renforcement-pour-la-simulation-de-d%C3%A9veloppement-du-syst%C3%A8me-racinaire-at-inrae-4491764335",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Groupe Calcul",
   "title": "Transformer-based neural network reconstruction of VELO track seeds in the LHCb experiment",
   "loc": "Greater Nantes Metropolitan Area",
@@ -1634,28 +1471,12 @@
  },
  {
   "src": "linkedin",
-  "company": "AMIAD - French Agency for AI in Defence",
-  "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
-  "loc": "Bruz, Brittany, France",
+  "company": "Siemens Digital Industries Software",
+  "title": "Stage - Agentic AI & Virtual Validation Workflow for Automotive Electronics f/m - Strategic Student Program",
+  "loc": "Toulouse, Occitanie, France",
   "etype": "Internship",
-  "pub": "2026-11-30",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE – Ingénieur·e R&D en IA agentique (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-28",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur%C2%B7e-r-d-en-ia-agentique-f-h-at-dassault-syst%C3%A8mes-4480535303",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-agentic-ai-virtual-validation-workflow-for-automotive-electronics-f-m-strategic-student-program-at-siemens-digital-industries-software-4489414402",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1666,17 +1487,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Sandflow",
-  "title": "Stage Research Engineer : synthèse de programmes pour la génération 3D (PFE / M2 Recherche)",
-  "loc": "Lyon, Auvergne-Rhône-Alpes, France",
+  "company": "ASNR - Autorité de sûreté nucléaire et de radioprotection",
+  "title": "Stage BAC +3 : Développement système IA agentique",
+  "loc": "Hauts-de-Seine, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-23",
-  "url": "https://fr.linkedin.com/jobs/view/stage-research-engineer-synth%C3%A8se-de-programmes-pour-la-g%C3%A9n%C3%A9ration-3d-pfe-m2-recherche-at-sandflow-4494053754",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-bac-%2B3-d%C3%A9veloppement-syst%C3%A8me-ia-agentique-at-asnr-autorit%C3%A9-de-s%C3%BBret%C3%A9-nucl%C3%A9aire-et-de-radioprotection-4496646675",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "diff"
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1698,22 +1519,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Groupe SII",
-  "title": "Stage IA & Data - Développement Multi-Agents (F/H)",
-  "loc": "Nantes, Pays de la Loire, France",
-  "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-data-d%C3%A9veloppement-multi-agents-f-h-at-groupe-sii-4487007748",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "GE HealthCare",
   "title": "Stagiaire ingénieur(e) de recherche & développement - Modèle génératif agentique : Assistant virtuel d'intégration",
   "loc": "Buc, Île-de-France, France",
@@ -1726,6 +1531,38 @@
   "dirs": [
    "diff",
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "CEA",
+  "title": "Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay-H/F",
+  "loc": "Saclay, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-11-26",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-de-confiance-abstraction-bilin%C3%A9aires-pour-les-rnn-et-transformers-saclay-h-f-at-cea-4469007365",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "TotalEnergies",
+  "title": "STAGE - Benchmark et évaluation des modèles d'IA générative pour les Géosciences H/F",
+  "loc": "Pau, Nouvelle-Aquitaine, France",
+  "etype": "Internship",
+  "pub": "2026-11-25",
+  "url": "https://fr.linkedin.com/jobs/view/stage-benchmark-et-%C3%A9valuation-des-mod%C3%A8les-d-ia-g%C3%A9n%C3%A9rative-pour-les-g%C3%A9osciences-h-f-at-totalenergies-4487247846",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1779,6 +1616,54 @@
  },
  {
   "src": "linkedin",
+  "company": "Dassault Systèmes",
+  "title": "STAGE – Ingénieur·e R&D en IA agentique (F/H)",
+  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-11-28",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur%C2%B7e-r-d-en-ia-agentique-f-h-at-dassault-syst%C3%A8mes-4480535303",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "EDF",
+  "title": "Stage – Ingénieur IA Générative et Automatisation des Processus d'Ingénierie F/H",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-11-26",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-automatisation-des-processus-d-ing%C3%A9nierie-f-h-at-edf-4495263123",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Quobly",
+  "title": "Generative AI Internship",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-11-25",
+  "url": "https://fr.linkedin.com/jobs/view/generative-ai-internship-at-quobly-4493403546",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Microsoft",
   "title": "Research Intern - Agentic Data Memory",
   "loc": "Redmond, WA",
@@ -1795,33 +1680,34 @@
  },
  {
   "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Agentic Graph Learning",
-  "loc": "Redmond, WA",
+  "company": "XPENG",
+  "title": "AI Research Intern – Predictive World Model",
+  "loc": "Santa Clara, CA",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-agentic-graph-learning-at-microsoft-4478792783",
+  "pub": "2026-12-01",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4496561413",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
+   "diff",
+   "rl"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "Idaho National Laboratory",
-  "title": "NSUF Agentic Workflow Development Intern - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Idaho Falls, ID",
+  "company": "HoYoverse",
+  "title": "Research Scientist Intern - Video Generation",
+  "loc": "Mountain View, CA",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4493048620",
+  "pub": "2026-11-27",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-video-generation-at-hoyoverse-4486972902",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
+   "diff"
   ],
   "start_hint": ""
  },
@@ -1844,22 +1730,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Siemens Healthineers",
-  "title": "Research Intern - Multimodal Perception, VLA Models, and Autonomous Robotics",
-  "loc": "Princeton, NJ",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-multimodal-perception-vla-models-and-autonomous-robotics-at-siemens-healthineers-4493038196",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Samsung Semiconductor",
   "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
   "loc": "San Jose, CA",
@@ -1868,87 +1738,6 @@
   "url": "https://www.linkedin.com/jobs/view/intern-llm-inference-acceleration-architecture-moe-attention%E2%80%93ffn-disaggregation-at-samsung-semiconductor-4494794065",
   "desc": "",
   "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "XPENG",
-  "title": "AI Research Intern – Predictive World Model",
-  "loc": "Santa Clara, CA",
-  "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4495243459",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
-  "loc": "Redmond, WA",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-interactive-multimodal-futures-group-situated-social-ubiquitous-computing-at-microsoft-4479822729",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Accelerated Science Intern, Multi-Agent Learning and Coordination",
-  "loc": "Los Altos, CA",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/accelerated-science-intern-multi-agent-learning-and-coordination-at-toyota-research-institute-4488049554",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "HoYoverse",
-  "title": "Research Scientist Intern - Video Generation",
-  "loc": "Mountain View, CA",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-video-generation-at-hoyoverse-4486972902",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Samsung Research America (SRA)",
-  "title": "2027 Summer Intern, Generative AI based Imaging and Video R&D  [Summer 2027 ✓]",
-  "loc": "Plano, TX",
-  "etype": "Internship",
-  "pub": "2026-11-25",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-based-imaging-and-video-r-d-at-samsung-research-america-sra-4486310701",
-  "desc": "",
-  "tier": "B",
   "geo": "US",
   "dirs": [
    "llm"
@@ -1973,12 +1762,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Takeda",
-  "title": "2027 Summer Internship Program: Agentic AI for Drug Discovery Intern  [Summer 2027 ✓]",
-  "loc": "Boston, MA",
+  "company": "Keysight Technologies",
+  "title": "Applied AI Intern – RAG & Agents",
+  "loc": "Santa Rosa, CA",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-agentic-ai-for-drug-discovery-intern-at-takeda-4492671818",
+  "pub": "2026-12-01",
+  "url": "https://www.linkedin.com/jobs/view/applied-ai-intern-%E2%80%93-rag-agents-at-keysight-technologies-4494813394",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1989,17 +1778,16 @@
  },
  {
   "src": "linkedin",
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Intern (E-Commerce Supply Chain & Logistics-LLM / Agent )- 2027 Summer  [Summer 2027 ✓]",
-  "loc": "Seattle, WA",
+  "company": "William Blair",
+  "title": "Working in Technology (WiT) - Agentic AI Development- Summer 2027  [Summer 2027 ✓]",
+  "loc": "Chicago, IL",
   "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-e-commerce-supply-chain-logistics-llm-agent-2027-summer-at-tiktok-4478824902",
+  "pub": "2026-11-26",
+  "url": "https://www.linkedin.com/jobs/view/working-in-technology-wit-agentic-ai-development-summer-2027-at-william-blair-4468931734",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "llm",
    "agent"
   ],
   "start_hint": ""
@@ -2022,27 +1810,11 @@
  },
  {
   "src": "linkedin",
-  "company": "Lila Sciences",
-  "title": "Co-op, Agentic and Generative Protein Design",
-  "loc": "Cambridge, MA",
-  "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/co-op-agentic-and-generative-protein-design-at-lila-sciences-4486170541",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Toyota Research Institute",
   "title": "Human-Centered AI Research Intern, Human Language Models",
   "loc": "Los Altos, CA",
   "etype": "Internship",
-  "pub": "2026-11-26",
+  "pub": "2026-12-01",
   "url": "https://www.linkedin.com/jobs/view/human-centered-ai-research-intern-human-language-models-at-toyota-research-institute-4487548381",
   "desc": "",
   "tier": "A",
@@ -2054,12 +1826,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Presto Phoenix, Inc.",
-  "title": "AI Engineering Intern, Voice & LLM Systems",
-  "loc": "San Mateo, CA",
+  "company": "GrayMatter Robotics",
+  "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
+  "loc": "Los Angeles Metropolitan Area",
   "etype": "Internship",
-  "pub": "2026-11-24",
-  "url": "https://www.linkedin.com/jobs/view/ai-engineering-intern-voice-llm-systems-at-presto-phoenix-inc-4494304453",
+  "pub": "2026-12-01",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -2070,17 +1842,66 @@
  },
  {
   "src": "linkedin",
-  "company": "William Blair",
-  "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Chicago, IL",
+  "company": "Microsoft",
+  "title": "Research Intern - Foundational Models & Agent",
+  "loc": "Redmond, WA",
   "etype": "Internship",
   "pub": "2026-11-25",
-  "url": "https://www.linkedin.com/jobs/view/working-in-technology-wit-agentic-ai-development-summer-2027-at-william-blair-4468928830",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-foundational-models-agent-at-microsoft-4486885694",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Product Manager Accelerator",
+  "title": "AI Engineer Intern - AI/ML/GenAI Design & Development",
+  "loc": "United States",
+  "etype": "Internship",
+  "pub": "2026-12-01",
+  "url": "https://www.linkedin.com/jobs/view/ai-engineer-intern-ai-ml-genai-design-development-at-product-manager-accelerator-4496562029",
+  "desc": "",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Intern (E-Commerce Supply Chain & Logistics-LLM / Agent )- 2027 Summer  [Summer 2027 ✓]",
+  "loc": "Seattle, WA",
+  "etype": "Internship",
+  "pub": "2026-11-27",
+  "url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-e-commerce-supply-chain-logistics-llm-agent-2027-summer-at-tiktok-4478824902",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Samsung Research America (SRA)",
+  "title": "2027 Summer Intern, Generative AI based Imaging and Video R&D  [Summer 2027 ✓]",
+  "loc": "Plano, TX",
+  "etype": "Internship",
+  "pub": "2026-11-25",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-based-imaging-and-video-r-d-at-samsung-research-america-sra-4486310701",
+  "desc": "",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  }

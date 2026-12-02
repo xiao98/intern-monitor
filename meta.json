@@ -1,9 +1,11 @@
 {
- "generated_at": "2026-11-30T17:06:50+00:00",
- "raw": 10549,
- "hits": 127,
- "new": 6,
+ "generated_at": "2026-12-02T00:07:57+00:00",
+ "raw": 10119,
+ "hits": 116,
+ "new": 9,
  "fails": [
+  "ashby/cursor:404",
+  "greenhouse/xai:404",
   "lever/aircall:404",
   "watch/LIG GETALP Grenoble:404"
  ]

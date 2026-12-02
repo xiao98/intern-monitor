@@ -10855,5 +10855,68 @@
 "company": "GE HealthCare",
 "geo": "FR",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/research-intern-%E2%80%93-agentic-search-%40-entalpic-at-breega-4496716625": {
+"first_seen": "2026-12-02",
+"title": "Research Intern – Agentic Search @ Entalpic",
+"company": "BREEGA",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796": {
+"first_seen": "2026-12-02",
+"title": "Stage AI Engineer - Agents IA & LLM (H/F)",
+"company": "Valeo",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-d%C3%A9veloppeuse-agents-ia-h-f-at-naval-group-4494832889": {
+"first_seen": "2026-12-02",
+"title": "STAGE - Développeur/développeuse agents IA - H/F",
+"company": "NAVAL GROUP",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582": {
+"first_seen": "2026-12-02",
+"title": "STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-bac-%2B3-d%C3%A9veloppement-syst%C3%A8me-ia-agentique-at-asnr-autorit%C3%A9-de-s%C3%BBret%C3%A9-nucl%C3%A9aire-et-de-radioprotection-4496646675": {
+"first_seen": "2026-12-02",
+"title": "Stage BAC +3 : Développement système IA agentique",
+"company": "ASNR - Autorité de sûreté nucléaire et de radioprotection",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4496561413": {
+"first_seen": "2026-12-02",
+"title": "AI Research Intern – Predictive World Model",
+"company": "XPENG",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/applied-ai-intern-%E2%80%93-rag-agents-at-keysight-technologies-4494813394": {
+"first_seen": "2026-12-02",
+"title": "Applied AI Intern – RAG & Agents",
+"company": "Keysight Technologies",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865": {
+"first_seen": "2026-12-02",
+"title": "AI Research Intern: Foundation Models - IMMEDIATE START",
+"company": "GrayMatter Robotics",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-engineer-intern-ai-ml-genai-design-development-at-product-manager-accelerator-4496562029": {
+"first_seen": "2026-12-02",
+"title": "AI Engineer Intern - AI/ML/GenAI Design & Development",
+"company": "Product Manager Accelerator",
+"geo": "US",
+"tier": "B"
 }
 }
