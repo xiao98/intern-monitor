@@ -10918,5 +10918,33 @@
 "company": "Product Manager Accelerator",
 "geo": "US",
 "tier": "B"
+},
+"https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c": {
+"first_seen": "2026-12-03",
+"title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
+"company": "pennylane",
+"geo": "FR",
+"tier": "B"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1": {
+"first_seen": "2026-12-03",
+"title": "Developer Technology Intern, AI SoC Performance - 2027",
+"company": "NVIDIA",
+"geo": "EU",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-f-h-%E2%80%93-ing%C3%A9nieur%C2%B7e-ia-g%C3%A9n%C3%A9rative-assistant-de-formation-interne-6-mois-at-esker-4496934532": {
+"first_seen": "2026-12-03",
+"title": "Stage F/H – Ingénieur·e IA Générative - Assistant de formation interne - 6 Mois",
+"company": "Esker",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-chef-de-projet-ia-g%C3%A9n%C3%A9rative-f-h-at-groupe-adp-4495996763": {
+"first_seen": "2026-12-03",
+"title": "Stage - Chef de projet IA générative - F/H",
+"company": "Groupe ADP",
+"geo": "FR",
+"tier": "B"
 }
 }

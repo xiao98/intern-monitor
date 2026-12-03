@@ -1,27 +1,18 @@
-实习监控 2026-12-02 · 新增 9 · 当前在挂命中 116 · 显示 9
+实习监控 2026-12-03 · 新增 4 · 当前在挂命中 98 · 显示 4
 
-🇫🇷 FRANCE  (5)
-[A] agent · ASNR - Autorité de sûreté nucléaire et de radioprotection — Stage BAC +3 : Développement système IA agentique  (Hauts-de-Seine, Île-de-France, France · 发布 2026-12-01 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-bac-%2B3-d%C3%A9veloppement-syst%C3%A8me-ia-agentique-at-asnr-autorit%C3%A9-de-s%C3%BBret%C3%A9-nucl%C3%A9aire-et-de-radioprotection-4496646675
-[A] agent · BREEGA — Research Intern – Agentic Search @ Entalpic  (Paris, Île-de-France, France · 发布 2026-12-01 · [linkedin])
-    https://fr.linkedin.com/jobs/view/research-intern-%E2%80%93-agentic-search-%40-entalpic-at-breega-4496716625
-[A] agent · NAVAL GROUP — STAGE - Développeur/développeuse agents IA - H/F  (Ollioules, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-01 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-d%C3%A9veloppeuse-agents-ia-h-f-at-naval-group-4494832889
-[A] agent · Thales — STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H  (Bordeaux, Nouvelle-Aquitaine, France · 发布 2026-11-30 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582
-[A] llm/agent · Valeo — Stage AI Engineer - Agents IA & LLM (H/F)  (Créteil, Île-de-France, France · 发布 2026-12-01 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796
+🇫🇷 FRANCE  (3)
+[B] llm · Esker — Stage F/H – Ingénieur·e IA Générative - Assistant de formation interne - 6 Mois  (Villeurbanne, Auvergne-Rhône-Alpes, France · 发布 2026-12-02 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-f-h-%E2%80%93-ing%C3%A9nieur%C2%B7e-ia-g%C3%A9n%C3%A9rative-assistant-de-formation-interne-6-mois-at-esker-4496934532
+[B] llm · Groupe ADP — Stage - Chef de projet IA générative - F/H  (Paris, Île-de-France, France · 发布 2026-11-30 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-chef-de-projet-ia-g%C3%A9n%C3%A9rative-f-h-at-groupe-adp-4495996763
+[B] agent · pennylane — Software Engineering Internship (CI, AI Security & Engineering Factory)  (Paris offices, Bordeaux, Lyon, Remote · 发布 2026-12-02 · [ashby])
+    起始线索: …TOPICS FOR 2027…
+    https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c
 
-🇺🇸 USA  (4)
-[A] llm · GrayMatter Robotics — AI Research Intern: Foundation Models - IMMEDIATE START  (Los Angeles Metropolitan Area · 发布 2026-12-01 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865
-[A] agent · Keysight Technologies — Applied AI Intern – RAG & Agents  (Santa Rosa, CA · 发布 2026-12-01 · [linkedin])
-    https://www.linkedin.com/jobs/view/applied-ai-intern-%E2%80%93-rag-agents-at-keysight-technologies-4494813394
-[A] diff/rl · XPENG — AI Research Intern – Predictive World Model  (Santa Clara, CA · 发布 2026-12-01 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4496561413
-[B] llm · Product Manager Accelerator — AI Engineer Intern - AI/ML/GenAI Design & Development  (United States · 发布 2026-12-01 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-engineer-intern-ai-ml-genai-design-development-at-product-manager-accelerator-4496562029
+🇪🇺 EUROPE  (1)
+[B] agent · NVIDIA — Developer Technology Intern, AI SoC Performance - 2027  (Germany, Wuerselen · 发布 2026-12-02 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
