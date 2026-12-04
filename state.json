@@ -10946,5 +10946,82 @@
 "company": "Groupe ADP",
 "geo": "FR",
 "tier": "B"
+},
+"https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495": {
+"first_seen": "2026-12-04",
+"title": "Automated Driving Advanced Development Intern, Machine Learning Research",
+"company": "tri",
+"geo": "US",
+"tier": "B"
+},
+"https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374": {
+"first_seen": "2026-12-04",
+"title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+"company": "tri",
+"geo": "US",
+"tier": "A"
+},
+"https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3": {
+"first_seen": "2026-12-04",
+"title": "Robotics Intern, Research Transfer and Operations",
+"company": "tri",
+"geo": "US",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-assistant-vocal-intelligent-h-f-at-lcl-4488833703": {
+"first_seen": "2026-12-04",
+"title": "STAGE - IA Générative & Assistant Vocal Intelligent H/F",
+"company": "LCL",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-at-mistral-4498254698": {
+"first_seen": "2026-12-04",
+"title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
+"company": "Mistral",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/ai-engineer-ia-g%C3%A9n%C3%A9rative-agents-ia-sur-google-cloud-stage-6-mois-at-samsung-electronics-france-4498205957": {
+"first_seen": "2026-12-04",
+"title": "AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois",
+"company": "Samsung Electronics France",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-skills-tools-agents-ia-at-esker-4497320161": {
+"first_seen": "2026-12-04",
+"title": "Stage - Ingénieure IA / Ingénieur IA - Skills, Tools & Agents IA",
+"company": "Esker",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-4498257802": {
+"first_seen": "2026-12-04",
+"title": "Machine Learning Engineer Intern - Agentic Drones",
+"company": "Harmattan AI",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/ia-embarqu%C3%A9e-llm-de-d%C3%A9cision-f-h-at-groupe-sii-4498157164": {
+"first_seen": "2026-12-04",
+"title": "IA embarquée - LLM de décision (F/H)",
+"company": "Groupe SII",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-slm-infrastructure-agentique-at-esker-4497315279": {
+"first_seen": "2026-12-04",
+"title": "Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique",
+"company": "Esker",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-snorkel-ai-4495144257": {
+"first_seen": "2026-12-04",
+"title": "Research Internship — RL",
+"company": "Snorkel AI",
+"geo": "US",
+"tier": "A"
 }
 }

@@ -240,7 +240,7 @@
   "etype": "Intern",
   "pub": "2026-11-04",
   "url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-  "desc": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are seeking talented Spring ‘27 and Summer ‘27 IA Research Engineer interns to build the agents that accelerate how Etched produces frontier tokens. You will embed with our kernels team and work alongside our founders on agentic harnesses, tools, and evals that let agents do long-running engineering work people actually rely on. This role is for builders who thrive on ambiguity, have real product sense, and want to own problems end to end.\n\n\n\nKey responsibilities\n\n - Embed with our kernels team to find high-leverage bottlenecks and help turn them into tools engineers use every day.\n\n - Build and deploy LLM agents wired into our engineering workflows via tool-calling and MCP.\n\n - Help build execution environments where agents can verify their own work, with sandboxed access to simulators, compilers, profilers, and real hardware.\n\n - Ship internal products end to end, including the interfaces, data pipelines, and infrastructure behind them.\n\n - Design evals and track adoption to measure which tools are working and which aren’t.\n\n - Support special projects with the founders across the company.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in computer science, computer engineering, or a related field\n\n - Strong software engineering fundamentals and a record of shipping projects other people use\n\n - Built agents for multi-step tasks beyond calling an API: tool design, context management, evals, and failure analysis\n\n - Heavy use of coding agents, including reading their transcripts and changing the system when an agent is confidently wrong\n\n - High agency in unfamiliar domains, product sense, and extreme attention to detail\n\n\n\nStrong candidates may have some experience with\n\n - Chip development, GPU kernels, hardware, or manufacturing\n\n - Infrastructure, data engineering, or DevOps\n\n - Fine-tuning, RAG over technical data, or multi-agent orchestration\n\n - Hackathons, startups, or side projects with real users\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\nFor any questions, contact internships@etched.com.\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n",
+  "desc": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are seeking talented Spring ‘27 and Summer ‘27 IA Research Engineer interns to build the agents that accelerate how Etched produces frontier tokens. You will embed with our kernels team and work alongside our founders on agentic harnesses, tools, and evals that let agents do long-running engineering work people actually rely on. This role is for builders who thrive on ambiguity, have real product sense, and want to own problems end to end.\n\n\n\nKey responsibilities\n\n - Embed with our kernels team to find high-leverage bottlenecks and help turn them into tools engineers use every day.\n\n - Build and deploy LLM agents wired into our engineering workflows via tool-calling and MCP.\n\n - Help build execution environments where agents can verify their own work, with sandboxed access to simulators, compilers, profilers, and real hardware.\n\n - Ship internal products end to end, including the interfaces, data pipelines, and infrastructure behind them.\n\n - Design evals and track adoption to measure which tools are working and which aren’t.\n\n - Support special projects with the founders across the company.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in computer science, computer engineering, or a related field\n\n - Strong software engineering fundamentals and a record of shipping projects other people use\n\n - Built agents for multi-step tasks beyond calling an API: tool design, context management, evals, and failure analysis\n\n - Heavy use of coding agents, including reading their transcripts and changing the system when an agent is confidently wrong\n\n - High agency in unfamiliar domains, product sense, and extreme attention to detail\n\n\n\nStrong candidates may have some experience with\n\n - Chip development, GPU kernels, hardware, or manufacturing\n\n - Infrastructure, data engineering, or DevOps\n\n - Fine-tuning, RAG over technical data, or multi-agent orchestration\n\n - Hackathons, startups, or side projects with real users\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\nFor any questions, contact internships@etched.com.\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n\n\n\n\nEqual Opportunity\n\nEtched is an equal opportunity employer. We consider qualified applicants without regard to race, color, ancestry, national origin, religion (including religious dress and grooming), sex, pregnancy, gender, gender identity or expression, sexual orientation, age, physical or mental disability, medical condition, genetic information, marital status, military or veteran status, reproductive health decision-making, or any other characteristic protected by federal, state, or local law.\n\n\n\nFair Chance\n\nWe will consider qualified applicants with arrest and conviction records in accordance with the California Fair Chance Act and applicable local laws.\n\n\n\nAccommodations\n\nIf you need an accommodation during the application or interview process, please email peopleops@etched.com.",
   "tier": "B",
   "geo": "US",
   "dirs": [
@@ -568,14 +568,16 @@
   "title": "Automated Driving Advanced Development Intern, Machine Learning Research",
   "loc": "Los Altos, CA, US, hybrid",
   "etype": "Intern",
-  "pub": "2026-11-09",
-  "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
-  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team\nThe Automated Driving Advanced Development division bridges TRI research and Toyota products. In partnership with Woven by Toyota, the team is researching and developing an end-to-end learned driving stack that maps sensor inputs directly to planned trajectories.\nThe Internship\nWe’re seeking a research intern to investigate how driving policies post-trained in fast, low-fidelity simulation can transfer to higher-fidelity simulation and real-world driving. This is an open research problem: differences in sensor inputs, vehicle dynamics, and other agents can limit transfer, and policies may learn simulator-specific behavior or forget previously learned skills.\nYou’ll lead an independent research project exploring approaches to sim-to-sim and sim-to-real transfer for sensor-based driving models. You’ll work with Toyota driving data, generative base models, and closed-loop simulation infrastructure, with the goal of producing work suitable for a conference or workshop submission.\nThe Opportunity\nAs a research intern on AD2, you will own a standalone research project in sim-to-sim and sim-to-real domain mapping, with the opportunity to:\nDrive your own research: Shape the approach, run experiments, and analyze results, with the independence to set your own direction.\nPublish your findings: The project is designed to produce results suitable for a conference or workshop publication.\nShape a real autonomy model: The tools and insights you create will help the team post-train our autonomy model more effectively, with the potential to influence the autonomy stack eventually deployed in Toyota vehicles.\nCollaborate with experienced researchers: Work closely with a small team of industry-leading researchers with deep experience in robotics and autonomous driving.\nWork at scale: Use the same large-scale Toyota driving data, base models, and simulation infrastructure the team uses every day.\nYou can learn more about our work on the Automated Driving Advanced Development team page.\n",
+  "pub": "2026-11-11",
+  "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495",
+  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team\nThe Automated Driving Advanced Development division bridges TRI research and Toyota products. In partnership with Woven by Toyota, the team is researching and developing an end-to-end learned driving stack that maps sensor inputs directly to planned trajectories.\nThe Internship\nWe are seeking a research intern to investigate foundation models and generative AI for autonomous driving. You will work with TRI researchers to define and pursue a research question aligned with your interests and the team’s ongoing work. Potential directions include multimodal reasoning and agents; generative models for action, world modeling, and simulation; and learning and evaluation through interaction. These directions are flexible, and we welcome ideas that connect them or bring a complementary perspective.\nYou’ll lead an independent research project shaped around your interests and the team’s ongoing work. Potential directions include language and vision-language models, coding agents, generative driving policies, world models and simulation, and learning from closed-loop feedback. You’ll work with Toyota driving data and closed-loop simulation infrastructure, with the goal of producing work suitable for a research paper submission. The internship offers an opportunity to own a focused research contribution while collaborating on broader questions in physical intelligence. Outcomes may include research prototypes, technical reports, and contributions to publications. \nThe Opportunity\nAs a research intern on AD2, you will own a standalone research project in sim-to-sim and sim-to-real domain mapping, with the opportunity to:\nDrive your own research: Shape the approach, run experiments, and analyze results, with the independence to set your own direction.\nPublish your findings: The project is designed to produce results suitable for publication.\nShape a real autonomy model: The tools and insights you create will help the team improve our autonomy models, with the potential to influence the autonomy stack eventually deployed in Toyota vehicles.\nCollaborate with experienced researchers: Work closely with a small team of industry-leading researchers with deep experience in robotics and autonomous driving.\nWork at scale: Use the same large-scale Toyota driving data, base models, and simulation infrastructure the team uses every day.\nYou can learn more about our work on the Automated Driving Advanced Development team page.\n",
   "tier": "B",
   "geo": "US",
   "dirs": [
+   "diff",
    "llm",
-   "agent"
+   "agent",
+   "rl"
   ],
   "start_hint": ""
  },
@@ -611,6 +613,39 @@
    "diff"
   ],
   "start_hint": "This is a Summer 2027 paid 12-week internship opportunity"
+ },
+ {
+  "src": "lever",
+  "company": "tri",
+  "title": "Automated Driving Advanced Development Intern, ML Research",
+  "loc": "Los Altos, CA, US, hybrid",
+  "etype": "Intern",
+  "pub": "2026-11-09",
+  "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
+  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team\nThe Automated Driving Advanced Development division bridges TRI research and Toyota products. In partnership with Woven by Toyota, the team is researching and developing an end-to-end learned driving stack that maps sensor inputs directly to planned trajectories.\nThe Internship\nWe’re seeking a research intern to investigate how driving policies post-trained in fast, low-fidelity simulation can transfer to higher-fidelity simulation and real-world driving. This is an open research problem: differences in sensor inputs, vehicle dynamics, and other agents can limit transfer, and policies may learn simulator-specific behavior or forget previously learned skills.\nYou’ll lead an independent research project exploring approaches to sim-to-sim and sim-to-real transfer for sensor-based driving models. You’ll work with Toyota driving data, generative base models, and closed-loop simulation infrastructure, with the goal of producing work suitable for a conference or workshop submission.\nThe Opportunity\nAs a research intern on AD2, you will own a standalone research project in sim-to-sim and sim-to-real domain mapping, with the opportunity to:\nDrive your own research: Shape the approach, run experiments, and analyze results, with the independence to set your own direction.\nPublish your findings: The project is designed to produce results suitable for a conference or workshop publication.\nShape a real autonomy model: The tools and insights you create will help the team post-train our autonomy model more effectively, with the potential to influence the autonomy stack eventually deployed in Toyota vehicles.\nCollaborate with experienced researchers: Work closely with a small team of industry-leading researchers with deep experience in robotics and autonomous driving.\nWork at scale: Use the same large-scale Toyota driving data, base models, and simulation infrastructure the team uses every day.\nYou can learn more about our work on the Automated Driving Advanced Development team page.\n",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "lever",
+  "company": "tri",
+  "title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+  "loc": "Los Altos, CA, US, hybrid",
+  "etype": "Intern",
+  "pub": "2026-12-04",
+  "url": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374",
+  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team\nThe Automated Driving Advanced Development division bridges TRI research and Toyota products. In partnership with Woven by Toyota, the team is researching and developing an end-to-end learned driving stack that maps sensor inputs directly to planned trajectories.\nThe Internship\nWe are seeking a research intern to investigate how interpretability tools can help us understand and quantify the relationship between a driving policy and the data it was trained on, with the aim of diagnosing policy failures and guiding data curation.\nIn this role, you will run experiments on large-scale driving data, build and extend infrastructure for interpreting the behavior of driving policies, and work toward a publication at a top-tier conference or workshop.\nThe Opportunity\nAs a research intern on AD2, you will own a standalone research project in sim-to-sim and sim-to-real domain mapping, with the opportunity to:\nDrive your own research: Shape the approach, run experiments, and analyze results, with the independence to set your own direction.\nPublish your findings: The project is designed to produce results suitable for a conference or workshop publication.\nShape a real autonomy model: The tools and insights you create will help the team post-train our autonomy model more effectively, with the potential to influence the autonomy stack eventually deployed in Toyota vehicles.\nCollaborate with experienced researchers: Work closely with a small team of industry-leading researchers with deep experience in robotics and autonomous driving.\nWork at scale: Use the same large-scale Toyota driving data, base models, and simulation infrastructure the team uses every day.\nYou can learn more about our work on the Automated Driving Advanced Development team page.\n",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
  },
  {
   "src": "lever",
@@ -739,6 +774,22 @@
   "geo": "US",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "lever",
+  "company": "tri",
+  "title": "Robotics Intern, Research Transfer and Operations",
+  "loc": "Los Altos, CA, US, hybrid",
+  "etype": "Intern",
+  "pub": "2026-12-04",
+  "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Internship\nWe are looking for a curious and motivated engineering intern with strong software skills and a passion for understanding how robots perform, why they fail, and how to make them better. You’ll help build the tools that show developers how well their robots are performing and where they’re improving. Depending on your background, your project could focus on log analysis and debugging, behavior-level performance, fleet and sensor health, or agentic workflows. This role is ideal for someone excited to see their tools put to use by the developers taking robots out of the lab and into real-world deployment.\n\nThe Team\nThis internship will be embedded in the Research Transfer and Operations team within the TRI Robotics division. The team builds the infrastructure that keeps robot development moving: log replay and analysis tools, test and data pipelines, and the tooling and networks that support work at our headquarters and in the field. We work closely with onboard software developers, simulation, verification and validation, and the prototype integration and test crew who run the robots day to day. As a member of the team, you’ll build tools that developers use right away to understand what happened during a test and why.\n",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1260,16 +1311,114 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "company": "CEA",
+  "title": "Intership Agentic Multimodal AI for Understanding and Reasoning over Complex Technical Documents-H/F",
+  "loc": "Saclay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-01",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-d%C3%A9veloppement-am%C3%A9lioration-d-agent-ia-f-h-at-dassault-syst%C3%A8mes-4464301072",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/intership-agentic-multimodal-ai-for-understanding-and-reasoning-over-complex-technical-documents-h-f-at-cea-4480779935",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "LCL",
+  "title": "STAGE - IA Générative & Assistant Vocal Intelligent H/F",
+  "loc": "Villejuif, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-assistant-vocal-intelligent-h-f-at-lcl-4488833703",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Mistral",
+  "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-at-mistral-4498254698",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Samsung Electronics France",
+  "title": "AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/ai-engineer-ia-g%C3%A9n%C3%A9rative-agents-ia-sur-google-cloud-stage-6-mois-at-samsung-electronics-france-4498205957",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Qwokka",
+  "title": "Stage AI Ops & Agents IA (Support Client)",
+  "loc": "Greater Paris Metropolitan Region",
+  "etype": "Internship",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-ops-agents-ia-support-client-at-qwokka-4495822299",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Curium Pharma",
+  "title": "Stage IT - Développeur Agentic AI - Paris (H/F/X)",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-11-30",
+  "url": "https://fr.linkedin.com/jobs/view/stage-it-d%C3%A9veloppeur-agentic-ai-paris-h-f-x-at-curium-pharma-4494528216",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Valeo",
+  "title": "Stage AI Engineer - Agents IA & LLM (H/F)",
+  "loc": "Créteil, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
    "agent"
   ],
   "start_hint": ""
@@ -1287,6 +1436,22 @@
   "geo": "FR",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Esker",
+  "title": "Stage - Ingénieure IA / Ingénieur IA - Skills, Tools & Agents IA",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-skills-tools-agents-ia-at-esker-4497320161",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1324,12 +1489,28 @@
  },
  {
   "src": "linkedin",
-  "company": "Qwokka",
-  "title": "Stage AI Ops & Agents IA (Support Client)",
-  "loc": "Greater Paris Metropolitan Region",
+  "company": "Wavestone",
+  "title": "AI & Agentic Engineer - Stage de fin d'études (H/F)",
+  "loc": "Puteaux, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-ops-agents-ia-support-client-at-qwokka-4495822299",
+  "pub": "2026-11-30",
+  "url": "https://fr.linkedin.com/jobs/view/ai-agentic-engineer-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494562046",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "AMIAD - French Agency for AI in Defence",
+  "title": "Stage de 6 mois - Architectures de systèmes multi-agents pour l’IA agentique long horizon",
+  "loc": "Bruz, Brittany, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-architectures-de-syst%C3%A8mes-multi-agents-pour-l%E2%80%99ia-agentique-long-horizon-at-amiad-french-agency-for-ai-in-defence-4489474270",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1340,17 +1521,33 @@
  },
  {
   "src": "linkedin",
-  "company": "CEA",
-  "title": "Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay-H/F",
-  "loc": "Saclay, Île-de-France, France",
+  "company": "Harmattan AI",
+  "title": "Machine Learning Engineer Intern - Agentic Drones",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-de-confiance-abstraction-bilin%C3%A9aires-pour-les-rnn-et-transformers-saclay-h-f-at-cea-4469007365",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-4498257802",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Dassault Systèmes",
+  "title": "STAGE – Ingénieur Développement IA – Agent IA 3DVIA (F/H)",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-d%C3%A9veloppement-ia-%E2%80%93-agent-ia-3dvia-f-h-at-dassault-syst%C3%A8mes-4482138321",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1364,6 +1561,22 @@
   "url": "https://fr.linkedin.com/jobs/view/transformer-based-neural-network-reconstruction-of-velo-track-seeds-in-the-lhcb-experiment-at-groupe-calcul-4495859103",
   "desc": "",
   "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Groupe SII",
+  "title": "IA embarquée - LLM de décision (F/H)",
+  "loc": "Toulouse, Occitanie, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/ia-embarqu%C3%A9e-llm-de-d%C3%A9cision-f-h-at-groupe-sii-4498157164",
+  "desc": "",
+  "tier": "C",
   "geo": "FR",
   "dirs": [
    "llm"
@@ -1404,17 +1617,81 @@
  },
  {
   "src": "linkedin",
-  "company": "Curium Pharma",
-  "title": "Stage IT - Développeur Agentic AI - Paris (H/F/X)",
-  "loc": "Paris, Île-de-France, France",
+  "company": "AMIAD - French Agency for AI in Defence",
+  "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
+  "loc": "Bruz, Brittany, France",
   "etype": "Internship",
-  "pub": "2026-11-30",
-  "url": "https://fr.linkedin.com/jobs/view/stage-it-d%C3%A9veloppeur-agentic-ai-paris-h-f-x-at-curium-pharma-4494528216",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ASNR - Autorité de sûreté nucléaire et de radioprotection",
+  "title": "Stage BAC +3 : Développement système IA agentique",
+  "loc": "Hauts-de-Seine, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-01",
+  "url": "https://fr.linkedin.com/jobs/view/stage-bac-%2B3-d%C3%A9veloppement-syst%C3%A8me-ia-agentique-at-asnr-autorit%C3%A9-de-s%C3%BBret%C3%A9-nucl%C3%A9aire-et-de-radioprotection-4496646675",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "addactis",
+  "title": "STAGE M1/M2 – Agents IA & Actuariat – Tassin – F/H",
+  "loc": "Tassin-la-Demi-Lune, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/stage-m1-m2-%E2%80%93-agents-ia-actuariat-%E2%80%93-tassin-%E2%80%93-f-h-at-addactis-4495817167",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Esker",
+  "title": "Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-slm-infrastructure-agentique-at-esker-4497315279",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Decathlon Digital",
+  "title": "Stage Data Scientist - Forecast & Foundation Models (f/h/d)",
+  "loc": "Villeneuve-d’Ascq, Hauts-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-11-27",
+  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-forecast-foundation-models-f-h-d-at-decathlon-digital-4495351040",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1437,38 +1714,6 @@
  },
  {
   "src": "linkedin",
-  "company": "ChapsVision",
-  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-26",
-  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Wavestone",
-  "title": "AI & Agentic Engineer - Stage de fin d'études (H/F)",
-  "loc": "Puteaux, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-11-30",
-  "url": "https://fr.linkedin.com/jobs/view/ai-agentic-engineer-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494562046",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "JPMorganChase",
   "title": "2027 Machine Learning Center of Excellence (NLP) - Summer Associate",
   "loc": "New York, NY",
@@ -1485,17 +1730,33 @@
  },
  {
   "src": "linkedin",
-  "company": "HoYoverse",
-  "title": "Research Scientist Intern - Video Generation",
-  "loc": "Mountain View, CA",
+  "company": "GrayMatter Robotics",
+  "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
+  "loc": "Los Angeles Metropolitan Area",
   "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-video-generation-at-hoyoverse-4486972902",
+  "pub": "2026-12-01",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "diff"
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Snorkel AI",
+  "title": "Research Internship — RL",
+  "loc": "San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-02",
+  "url": "https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-snorkel-ai-4495144257",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "rl"
   ],
   "start_hint": ""
  },
@@ -1513,22 +1774,6 @@
   "dirs": [
    "diff",
    "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Accelerated Science Intern, Multi-Agent Learning and Coordination",
-  "loc": "Los Altos, CA",
-  "etype": "Internship",
-  "pub": "2026-11-27",
-  "url": "https://www.linkedin.com/jobs/view/accelerated-science-intern-multi-agent-learning-and-coordination-at-toyota-research-institute-4488049554",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
   ],
   "start_hint": ""
  },
@@ -1582,6 +1827,22 @@
  },
  {
   "src": "linkedin",
+  "company": "HoYoverse",
+  "title": "Research Scientist Intern - Video Generation",
+  "loc": "Mountain View, CA",
+  "etype": "Internship",
+  "pub": "2026-11-27",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-video-generation-at-hoyoverse-4486972902",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Microsoft",
   "title": "Research Intern - Algorithms Group: Generative Modeling",
   "loc": "Redmond, WA",
@@ -1598,17 +1859,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)  [Summer 2027 ✓]",
-  "loc": "Los Altos, CA",
+  "company": "Microsoft",
+  "title": "Research Intern - Next-Generation AI Agents",
+  "loc": "Redmond, WA",
   "etype": "Internship",
   "pub": "2026-12-02",
-  "url": "https://www.linkedin.com/jobs/view/human-centered-ai-research-intern-causal-reasoning-models-summer-2027-at-toyota-research-institute-4489642321",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-next-generation-ai-agents-at-microsoft-4489601251",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  }
