@@ -1,31 +1,25 @@
-实习监控 2026-12-04 · 新增 11 · 当前在挂命中 114 · 显示 11
+实习监控 2026-12-05 · 新增 8 · 当前在挂命中 122 · 显示 8
 
-🇫🇷 FRANCE  (7)
-[A] agent · Esker — Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique  (Villeurbanne, Auvergne-Rhône-Alpes, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-slm-infrastructure-agentique-at-esker-4497315279
-[A] agent · Esker — Stage - Ingénieure IA / Ingénieur IA - Skills, Tools & Agents IA  (Villeurbanne, Auvergne-Rhône-Alpes, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-skills-tools-agents-ia-at-esker-4497320161
-[A] agent · Harmattan AI — Machine Learning Engineer Intern - Agentic Drones  (Paris, Île-de-France, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-4498257802
-[A] agent · Mistral — AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)  (Paris, Île-de-France, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-at-mistral-4498254698
-[A] agent · Samsung Electronics France — AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois  (Paris, Île-de-France, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ai-engineer-ia-g%C3%A9n%C3%A9rative-agents-ia-sur-google-cloud-stage-6-mois-at-samsung-electronics-france-4498205957
-[B] llm · LCL — STAGE - IA Générative & Assistant Vocal Intelligent H/F  (Villejuif, Île-de-France, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-assistant-vocal-intelligent-h-f-at-lcl-4488833703
-[C] llm · Groupe SII — IA embarquée - LLM de décision (F/H)  (Toulouse, Occitanie, France · 发布 2026-12-03 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ia-embarqu%C3%A9e-llm-de-d%C3%A9cision-f-h-at-groupe-sii-4498157164
+🇫🇷 FRANCE  (6)
+[A] agent · Carrefour — AI Engineer – Agentic AI (F/H) en stage  (Massy, Île-de-France, France · 发布 2026-12-02 · [linkedin])
+    https://fr.linkedin.com/jobs/view/ai-engineer-%E2%80%93-agentic-ai-f-h-en-stage-at-carrefour-4495189477
+[A] llm · Eurofins — Stage Ingénieur.e Projets Intelligence Artificielle - Traitement du langage naturel (NLP)  (Paris, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-projets-intelligence-artificielle-traitement-du-langage-naturel-nlp-at-eurofins-4498518268
+[A] agent · OntraaK — STAGE - Ingénieur IA système agentique  (Paris, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-syst%C3%A8me-agentique-at-ontraak-4498549670
+[A] llm · Parrot — Stage - Machine Learning - Foundation Model (H/F)  (Paris, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-machine-learning-foundation-model-h-f-at-parrot-4498532050
+[B] llm · Wiremind — Gen AI Engineer (H/F) - Stage - Paris  (Paris, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/gen-ai-engineer-h-f-stage-paris-at-wiremind-4497539720
+[C] llm · Eviden — Stage IA Générative & Innovation Commerciale H/F  (Bezons, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-innovation-commerciale-h-f-at-eviden-4478252536
 
-🇺🇸 USA  (4)
-[A] rl · Snorkel AI — Research Internship — RL  (San Francisco, CA · 发布 2026-12-02 · [linkedin])
-    https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-snorkel-ai-4495144257
-[A] llm · tri — Automated Driving Advanced Development Intern, Pre-training and Interpretability  (Los Altos, CA, US, hybrid · 发布 2026-12-04 · [lever])
-    https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374
-[B] diff/llm/agent/rl · tri — Automated Driving Advanced Development Intern, Machine Learning Research  (Los Altos, CA, US, hybrid · 发布 2026-11-11 · [lever])
-    https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495
-[B] agent · tri — Robotics Intern, Research Transfer and Operations  (Los Altos, CA, US, hybrid · 发布 2026-12-04 · [lever])
-    https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3
+🇺🇸 USA  (2)
+[A] agent · NVIDIA — Agentic AI Engineer Intern - Summer 2027 [Summer 2027 ✓]  (US, CA, Santa Clara · 发布 2026-12-04 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524
+[A] diff/rl · Toyota Research Institute — Human Interactive Driving Research Intern, World Models  (Los Altos, CA · 发布 2026-12-05 · [linkedin])
+    https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-world-models-at-toyota-research-institute-4498848964
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404, watch/LISN Paris-Saclay (stages):503
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404

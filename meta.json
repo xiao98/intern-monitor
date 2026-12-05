@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-04T06:11:51+00:00",
- "raw": 10106,
- "hits": 114,
- "new": 11,
+ "generated_at": "2026-12-05T14:35:01+00:00",
+ "raw": 10156,
+ "hits": 122,
+ "new": 8,
  "fails": [
   "ashby/cursor:404",
   "greenhouse/xai:404",
   "lever/aircall:404",
   "linkedin:429",
-  "watch/LIG GETALP Grenoble:404",
-  "watch/LISN Paris-Saclay (stages):503"
+  "watch/LIG GETALP Grenoble:404"
  ]
 }
