@@ -11079,5 +11079,26 @@
 "company": "Toyota Research Institute",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-recherche-%E2%80%93-ia-agentique-f-h-at-dassault-syst%C3%A8mes-4464092100": {
+"first_seen": "2026-12-06",
+"title": "STAGE - Ingénieur.e Recherche – IA Agentique (F/H)",
+"company": "Dassault Systèmes",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-data-scientist-nlp-%E2%80%93-analyse-de-r%C3%A9putation-d-influence-6-mois-at-trickstr-4497508880": {
+"first_seen": "2026-12-06",
+"title": "Stage Data Scientist NLP – Analyse de réputation & d'influence (6 mois)",
+"company": "Trickstr",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/software-engineer-ai-ml-llm-intern-opportunities-for-university-students-redmond-at-microsoft-4496760618": {
+"first_seen": "2026-12-06",
+"title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+"company": "Microsoft",
+"geo": "US",
+"tier": "A"
 }
 }
