@@ -11100,5 +11100,19 @@
 "company": "Microsoft",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-%E2%80%93-architectures-agentiques-h-f-at-alten-4496471591": {
+"first_seen": "2026-12-07",
+"title": "Stage IA Générative – Architectures Agentiques (H/F)",
+"company": "ALTEN",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-alten-4498412171": {
+"first_seen": "2026-12-07",
+"title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative",
+"company": "ALTEN",
+"geo": "FR",
+"tier": "C"
 }
 }

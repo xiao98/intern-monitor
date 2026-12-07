@@ -1,15 +1,11 @@
-实习监控 2026-12-06 · 新增 3 · 当前在挂命中 123 · 显示 3
+实习监控 2026-12-07 · 新增 2 · 当前在挂命中 126 · 显示 2
 
 🇫🇷 FRANCE  (2)
-[A] agent · Dassault Systèmes — STAGE - Ingénieur.e Recherche – IA Agentique (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-02 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-recherche-%E2%80%93-ia-agentique-f-h-at-dassault-syst%C3%A8mes-4464092100
-[A] llm · Trickstr — Stage Data Scientist NLP – Analyse de réputation & d'influence (6 mois)  (Paris, Île-de-France, France · 发布 2026-12-04 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-nlp-%E2%80%93-analyse-de-r%C3%A9putation-d-influence-6-mois-at-trickstr-4497508880
-
-🇺🇸 USA  (1)
-[A] llm · Microsoft — Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond  (Redmond, WA · 发布 2026-12-01 · [linkedin])
-    https://www.linkedin.com/jobs/view/software-engineer-ai-ml-llm-intern-opportunities-for-university-students-redmond-at-microsoft-4496760618
+[C] agent · ALTEN — Stage IA Générative – Architectures Agentiques (H/F)  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-07 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-%E2%80%93-architectures-agentiques-h-f-at-alten-4496471591
+[C] llm · ALTEN — Stage Innovation : Ingénieur Intelligence Artificielle Générative  (Rennes, Brittany, France · 发布 2026-12-07 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-alten-4498412171
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404, watch/LISN Paris-Saclay (stages):503
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404
