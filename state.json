@@ -11114,5 +11114,54 @@
 "company": "ALTEN",
 "geo": "FR",
 "tier": "C"
+},
+"https://careers.withwaymo.com/jobs?gh_jid=8458009": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer  [Summer 2027 ✓]",
+"company": "waymo",
+"geo": "US",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-de-solutions-d%E2%80%99intelligence-artificielle-g%C3%A9n%C3%A9rative-at-comutitres-4498602626": {
+"first_seen": "2026-12-08",
+"title": "STAGE _Développeur de Solutions d’Intelligence Artificielle Générative",
+"company": "Comutitres",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-traitement-par-ia-de-donn%C3%A9es-multimodales-pour-l-analyse-de-causes-racines-at-stellantis-4496492556": {
+"first_seen": "2026-12-08",
+"title": "Stage : Traitement par IA de données multimodales pour l'analyse de causes racines",
+"company": "Stellantis",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-ai4b-strasbourg-at-sopra-steria-next-4500022041": {
+"first_seen": "2026-12-08",
+"title": "Stage - Ingénieur IA Générative - AI4B - Strasbourg",
+"company": "Sopra Steria Next",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/llm-based-decision-models-for-6g-intents-at-ericsson-4498614109": {
+"first_seen": "2026-12-08",
+"title": "LLM-based Decision Models for 6G intents",
+"company": "Ericsson",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4499495166": {
+"first_seen": "2026-12-08",
+"title": "AI Research Intern – Predictive World Model",
+"company": "XPENG",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/research-scientist-intern-%E2%80%94-foundation-models-world-models-and-closed-loop-rl-at-xpeng-4499460328": {
+"first_seen": "2026-12-08",
+"title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+"company": "XPENG",
+"geo": "US",
+"tier": "A"
 }
 }

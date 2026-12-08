@@ -1,11 +1,23 @@
-实习监控 2026-12-07 · 新增 2 · 当前在挂命中 126 · 显示 2
+实习监控 2026-12-08 · 新增 7 · 当前在挂命中 123 · 显示 7
 
-🇫🇷 FRANCE  (2)
-[C] agent · ALTEN — Stage IA Générative – Architectures Agentiques (H/F)  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-07 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-%E2%80%93-architectures-agentiques-h-f-at-alten-4496471591
-[C] llm · ALTEN — Stage Innovation : Ingénieur Intelligence Artificielle Générative  (Rennes, Brittany, France · 发布 2026-12-07 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-alten-4498412171
+🇫🇷 FRANCE  (4)
+[A] llm · Ericsson — LLM-based Decision Models for 6G intents  (Palaiseau, Île-de-France, France · 发布 2026-12-07 · [linkedin])
+    https://fr.linkedin.com/jobs/view/llm-based-decision-models-for-6g-intents-at-ericsson-4498614109
+[A] llm · Stellantis — Stage : Traitement par IA de données multimodales pour l'analyse de causes racines  (Poissy, Île-de-France, France · 发布 2026-12-07 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-traitement-par-ia-de-donn%C3%A9es-multimodales-pour-l-analyse-de-causes-racines-at-stellantis-4496492556
+[B] llm · Comutitres — STAGE _Développeur de Solutions d’Intelligence Artificielle Générative  (Paris, Île-de-France, France · 发布 2026-12-07 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-de-solutions-d%E2%80%99intelligence-artificielle-g%C3%A9n%C3%A9rative-at-comutitres-4498602626
+[C] llm · Sopra Steria Next — Stage - Ingénieur IA Générative - AI4B - Strasbourg  (Schiltigheim, Grand Est, France · 发布 2026-12-08 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-ai4b-strasbourg-at-sopra-steria-next-4500022041
+
+🇺🇸 USA  (3)
+[A] diff/rl · XPENG — AI Research Intern – Predictive World Model  (Santa Clara, CA · 发布 2026-12-08 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4499495166
+[A] diff/llm/rl · XPENG — Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL  (Santa Clara, CA · 发布 2026-12-07 · [linkedin])
+    https://www.linkedin.com/jobs/view/research-scientist-intern-%E2%80%94-foundation-models-world-models-and-closed-loop-rl-at-xpeng-4499460328
+[B] rl · waymo — 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer [Summer 2027 ✓]  (Mountain View, California, Mountain View (US-MTV-EMF680) · 发布 2026-12-07 · [greenhouse])
+    https://careers.withwaymo.com/jobs?gh_jid=8458009
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
