@@ -1,23 +1,26 @@
-实习监控 2026-12-08 · 新增 7 · 当前在挂命中 123 · 显示 7
+实习监控 2026-12-09 · 新增 8 · 当前在挂命中 115 · 显示 8
 
 🇫🇷 FRANCE  (4)
-[A] llm · Ericsson — LLM-based Decision Models for 6G intents  (Palaiseau, Île-de-France, France · 发布 2026-12-07 · [linkedin])
-    https://fr.linkedin.com/jobs/view/llm-based-decision-models-for-6g-intents-at-ericsson-4498614109
-[A] llm · Stellantis — Stage : Traitement par IA de données multimodales pour l'analyse de causes racines  (Poissy, Île-de-France, France · 发布 2026-12-07 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-traitement-par-ia-de-donn%C3%A9es-multimodales-pour-l-analyse-de-causes-racines-at-stellantis-4496492556
-[B] llm · Comutitres — STAGE _Développeur de Solutions d’Intelligence Artificielle Générative  (Paris, Île-de-France, France · 发布 2026-12-07 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-de-solutions-d%E2%80%99intelligence-artificielle-g%C3%A9n%C3%A9rative-at-comutitres-4498602626
-[C] llm · Sopra Steria Next — Stage - Ingénieur IA Générative - AI4B - Strasbourg  (Schiltigheim, Grand Est, France · 发布 2026-12-08 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-ai4b-strasbourg-at-sopra-steria-next-4500022041
+[A] llm · IDEMIA Public Security — Computer Vision Research Intern - Transformers & Detection  (Courbevoie, Île-de-France, France · 发布 2026-12-09 · [linkedin])
+    https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405
+[A] llm · Matmut — Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H  (Rouen, Normandy, France · 发布 2026-12-09 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887
+[A] agent · Thales — STAGE - Développement d’Agents Intelligents – H/F  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-04 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d%E2%80%99agents-intelligents-%E2%80%93-h-f-at-thales-4498581607
+[B] agent · akur8 — AI Engineer Internship  (Paris · 发布 2026-12-08 · [ashby])
+    起始线索: …- Java (Spring), Angular, Typescript, Python, Rust, AWS, PostgreSQL, Redis…
+    https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba
 
-🇺🇸 USA  (3)
-[A] diff/rl · XPENG — AI Research Intern – Predictive World Model  (Santa Clara, CA · 发布 2026-12-08 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4499495166
-[A] diff/llm/rl · XPENG — Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL  (Santa Clara, CA · 发布 2026-12-07 · [linkedin])
-    https://www.linkedin.com/jobs/view/research-scientist-intern-%E2%80%94-foundation-models-world-models-and-closed-loop-rl-at-xpeng-4499460328
-[B] rl · waymo — 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer [Summer 2027 ✓]  (Mountain View, California, Mountain View (US-MTV-EMF680) · 发布 2026-12-07 · [greenhouse])
-    https://careers.withwaymo.com/jobs?gh_jid=8458009
+🇺🇸 USA  (4)
+[A] agent · Hiebing — AI Agent Developer Intern  (Madison, WI · 发布 2026-12-09 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-agent-developer-intern-at-hiebing-4499353861
+[A] agent · KLA — AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI  (Milpitas, CA · 发布 2026-12-07 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-model-evaluation-scalability-agentic-ai-at-kla-4496495231
+[A] agent · Samsung Research America (SRA) — 2027 Summer Intern, ML Research Engineer (AI Agent Security) [Summer 2027 ✓]  (Mountain View, CA · 发布 2026-12-09 · [linkedin])
+    https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398
+[B] llm/rl · waymo — 2027 Summer Intern, BS/MS, Machine Learning Engineer [Summer 2027 ✓]  (Mountain View, California, Mountain View (US-MTV-EMF680) · 发布 2026-12-08 · [greenhouse])
+    https://careers.withwaymo.com/jobs?gh_jid=8464008
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/Inria SODA (Saclay, Varoquaux):-1, watch/Inria Scool (Lille, Kaufmann/Maillard/Degenne):-1, watch/Inria TAU (Saclay, Schoenauer/Charpiat/Videau):-1, watch/LIG GETALP Grenoble:404

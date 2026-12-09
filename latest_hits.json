@@ -101,54 +101,19 @@
  },
  {
   "src": "ashby",
-  "company": "doctolib",
-  "title": "AI Engineer intern (x/f/m) - Berlin",
-  "loc": "Berlin, Remote",
-  "etype": "Intern",
-  "pub": "2026-12-07",
-  "url": "https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2",
-  "desc": "Join a team of passionate and committed people working to improve healthcare.\n\nAt Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an agile environment, in close collaboration with Product, Design, Data Science, and Business teams.\n\n\n\n\nWHAT YOU'LL DO\n\nWe are looking for an AI Engineer Intern to join our Tech team and contribute to the development of AI-powered features at Doctolib.\n\nYou will work closely with experienced AI and software engineers to explore, prototype, evaluate, and improve AI-based solutions. This internship will give you the opportunity to gain practical experience across the different stages of an AI product, from experimentation to integration into a production environment.\n\nYour responsibilities will include:\n\n - Contribute to the development of AI features and services under the guidance of experienced engineers\n\n - Write Python code to support prototypes, experiments, evaluation tools, and backend components\n\n - Experiment with large language models, prompting techniques, retrieval, and tool integration\n\n - Contribute to automated tests and documentation for the components you develop\n\n - Investigate issues, analyse results, and suggest improvements to your team\n\n - Participate in code reviews, technical discussions, and team rituals\n\nYou will receive regular guidance from your mentor and teammates. The scope of your work will grow progressively as you become familiar with the codebase, the tools, and the technical challenges.\n\n\n\n\nWHO YOU ARE\n\nBefore you read on, if you do not have the exact profile described below but feel that this internship matches your skills and interests, we still encourage you to apply.\n\nYou will be a great fit if you:\n\n - Are in the final year of a degree in Computer Science, Artificial Intelligence, Software Engineering, or a related field\n\n - Have basic experience with Python through coursework, personal projects, research, or previous internships\n\n - Have a basic understanding of programming concepts, data structures, and software development\n\n - Are curious about artificial intelligence and interested in understanding how AI systems work\n\n - Are comfortable communicating in English, both written and spoken\n\nIt would be fantastic if you:\n\n - Have worked on a project involving machine learning, natural language processing, or large language models\n\n - Have used agentic frameworks like Langchain or Google ADK.\n\n - Have experimented with AI APIs, prompting, retrieval, or conversational interfaces\n\n - Have experience in taking products to production and supporting them with real users.\n\n - Have some experience with Git, APIs, testing, or data analysis\n\n - Have an interest in healthcare, privacy, or responsible AI\n\n\nLIFE AT DOCTOLIB TECH\n\nOur products are built on a cloud-native platform that supports web and mobile applications across several countries and healthcare systems.\n\nEven if Doctolib uses technologies like Ruby on Rails, TypeScript, Java, Kotlin, Swift, React Native, and many cloud-related technologies, the principal language you'll work on is Python.You will also have the opportunity to use AI-assisted development tools within our engineering practices.\n\nDiscover our AI vision here https://careers.doctolib.com/ai-careers/ and learn more about our tech culture on the Doctolib Tech site https://careers.doctolib.com/tech-doctolib/.\n\n\n\n\nWHAT WE OFFER\n\n - A structured internship with dedicated mentoring\n\n - The opportunity to work on real AI projects in a healthcare environment\n\n - Technical learning sessions and access to internal engineering communities\n\n - Access to AI tools for coding, development, and learning\n\n - Meal vouchers\n\n - Free breakfast in the office\n\n - Up to 2 days of remote work per week\n\n - A flexible workplace policy, depending on the team and location\n\n - A collaborative and international working environment\n\n\nTHE INTERVIEW PROCESS\n\n - Coding Game\n\n - Recruiter Interview\n\n - Technical Interview\n\n - Behavioral Interview\n\n\nJOB DETAILS\n\n - Internship, 6 months, full-time\n\n - Location: Berlin\n\n - Hybrid work setup, up to 2 remote days per week\n\n - Start date: March 2027\n\n\nWE WELCOME EVERYONE\n\nAt Doctolib, we are committed to improving access to healthcare for everyone. We evaluate candidates based on their qualifications, motivation, and potential, without discrimination.\n\nThe more diverse ideas are heard, the better our products can serve patients and healthcare professionals. We welcome applications regardless of gender, religion, age, sexual orientation, ethnicity, disability, or place of origin.\n\nTo support an inclusive recruitment process, we invite you to leave personal information such as pictures and age off your application. If you require an accommodation during the interview process, please let us know.\n\nJoin us in building the healthcare we all dream of!\n\n\n\n\nYOUR DATA PRIVACY\n\nAll information provided through this application is processed by Doctolib for recruitment purposes. For more information about how Doctolib processes your application data, please consult the relevant privacy policy:\n\n - Germany https://doctolib.legal/B2C-Privacy-Policy-Career-DE\n\n - France https://doctolib.legal/B2C-Privacy-Policy-Career-FR\n\n - Italy https://doctolib.legal/B2C-Privacy-Policy-Career-IT\n\n - The Netherlands https://doctolib.legal/B2C-Privacy-Policy-Career-COM\n\nFor questions or to exercise your rights, please contact hr.dataprivacy(at)doctolib.com http://doctolib.com/.",
-  "tier": "B",
-  "geo": "EU",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": "- Start date: March 2027"
- },
- {
-  "src": "ashby",
-  "company": "doctolib",
-  "title": "AI Engineer Intern (x/f/m) - Nantes",
-  "loc": "Nantes, Remote",
-  "etype": "Intern",
-  "pub": "2026-12-07",
-  "url": "https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb",
-  "desc": "Join a team of passionate and committed people working to improve healthcare.\n\nAt Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an agile environment, in close collaboration with Product, Design, Data Science, and Business teams.\n\n\n\n\nWHAT YOU'LL DO\n\nWe are looking for an AI Engineer Intern to join our Tech team and contribute to the development of AI-powered features at Doctolib.\n\nYou will work closely with experienced AI and software engineers to explore, prototype, evaluate, and improve AI-based solutions. This internship will give you the opportunity to gain practical experience across the different stages of an AI product, from experimentation to integration into a production environment.\n\nYour responsibilities will include:\n\n - Contribute to the development of AI features and services under the guidance of experienced engineers\n\n - Write Python code to support prototypes, experiments, evaluation tools, and backend components\n\n - Experiment with large language models, prompting techniques, retrieval, and tool integration\n\n - Contribute to automated tests and documentation for the components you develop\n\n - Investigate issues, analyse results, and suggest improvements to your team\n\n - Participate in code reviews, technical discussions, and team rituals\n\nYou will receive regular guidance from your mentor and teammates. The scope of your work will grow progressively as you become familiar with the codebase, the tools, and the technical challenges.\n\n\n\n\nWHO YOU ARE\n\nBefore you read on, if you do not have the exact profile described below but feel that this internship matches your skills and interests, we still encourage you to apply.\n\nYou will be a great fit if you:\n\n - Are in the final year of a degree in Computer Science, Artificial Intelligence, Software Engineering, or a related field\n\n - Have basic experience with Python through coursework, personal projects, research, or previous internships\n\n - Have a basic understanding of programming concepts, data structures, and software development\n\n - Are curious about artificial intelligence and interested in understanding how AI systems work\n\n - Are comfortable communicating in English, both written and spoken\n\nIt would be fantastic if you:\n\n - Have worked on a project involving machine learning, natural language processing, or large language models\n\n - Have used agentic frameworks like Langchain or Google ADK.\n\n - Have experimented with AI APIs, prompting, retrieval, or conversational interfaces\n\n - Have experience in taking products to production and supporting them with real users.\n\n - Have some experience with Git, APIs, testing, or data analysis\n\n - Have an interest in healthcare, privacy, or responsible AI\n\n\nLIFE AT DOCTOLIB TECH\n\nOur products are built on a cloud-native platform that supports web and mobile applications across several countries and healthcare systems.\n\nEven if Doctolib uses technologies like Ruby on Rails, TypeScript, Java, Kotlin, Swift, React Native, and many cloud-related technologies, the principal language you'll work on is Python.You will also have the opportunity to use AI-assisted development tools within our engineering practices.\n\nDiscover our AI vision here https://careers.doctolib.com/ai-careers/ and learn more about our tech culture on the Doctolib Tech site https://careers.doctolib.com/tech-doctolib/.\n\n\n\n\nWHAT WE OFFER\n\n - A structured internship with dedicated mentoring\n\n - The opportunity to work on real AI projects in a healthcare environment\n\n - Technical learning sessions and access to internal engineering communities\n\n - Access to AI tools for coding, development, and learning\n\n - Meal vouchers\n\n - Free breakfast in the office\n\n - Up to 2 days of remote work per week\n\n - A flexible workplace policy, depending on the team and location\n\n - A collaborative and international working environment\n\n\nTHE INTERVIEW PROCESS\n\n - Coding Game\n\n - Recruiter Interview\n\n - Technical Interview\n\n - Behavioral Interview\n\n\nJOB DETAILS\n\n - Internship, 6 months, full-time\n\n - Location: Nantes\n\n - Hybrid work setup, up to 2 remote days per week\n\n - Start date: March 2027\n\n\nWE WELCOME EVERYONE\n\nAt Doctolib, we are committed to improving access to healthcare for everyone. We evaluate candidates based on their qualifications, motivation, and potential, without discrimination.\n\nThe more diverse ideas are heard, the better our products can serve patients and healthcare professionals. We welcome applications regardless of gender, religion, age, sexual orientation, ethnicity, disability, or place of origin.\n\nTo support an inclusive recruitment process, we invite you to leave personal information such as pictures and age off your application. If you require an accommodation during the interview process, please let us know.\n\nJoin us in building the healthcare we all dream of!\n\n\n\n\nYOUR DATA PRIVACY\n\nAll information provided through this application is processed by Doctolib for recruitment purposes. For more information about how Doctolib processes your application data, please consult the relevant privacy policy:\n\n - Germany https://doctolib.legal/B2C-Privacy-Policy-Career-DE\n\n - France https://doctolib.legal/B2C-Privacy-Policy-Career-FR\n\n - Italy https://doctolib.legal/B2C-Privacy-Policy-Career-IT\n\n - The Netherlands https://doctolib.legal/B2C-Privacy-Policy-Career-COM\n\nFor questions or to exercise your rights, please contact hr.dataprivacy(at)doctolib.com http://doctolib.com/.",
+  "company": "akur8",
+  "title": "AI Engineer Internship",
+  "loc": "Paris",
+  "etype": "FullTime",
+  "pub": "2026-12-08",
+  "url": "https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba",
+  "desc": "[https://app.ashbyhq.com/api/images/user-content/fc964a19-e84c-4cf0-aa52-768667eee898/cdf3dfa6-9ed5-49c2-8d9c-d21fa66b509c/About%20us.png]\n\n\n\nAkur8 is a young, dynamic, fast growing Insurtech scale-up that is transforming insurance pricing and reserving with transparent machine learning.\n\n\n\nOur SaaS platform leverages the power of transparent machine learning and predictive analytics to inject game-changing speed, performance and reliability into insurers’ pricing and reserving processes.\n\n\n\nPowered by skilled R&D, Product & Actuarial teams we’ve developed unique AI algorithms that automate the insurance pricing and reserving in an unprecedented way.\n\n\n\nThis results in a pricing solution which not only allows insurance companies to model their risks 10 times faster, with a higher predictive power than traditional methods, but which also incorporates next generation reserving functionalities, helping to predict and legislate for future claims, therefore constituting a major game changer for the insurance industry.\n\n\n\nWith 45 nationalities on our team across 8 international offices and over 320 clients on 4 continents, Akur8 is global by design and has already been recognized by:\n\n - CB Insights Top 50 World Insurtech Companies 2024\n\n - Insurtech Global’s Top 100 AIFinTech list 2024\n\n - Fintech Global’s Top 100 AIFinTech list 2024\n\n - CNBC’s World Top 150 Insurtech Companies 2024\n\n\n\nServicing more than 300+ clients across 4 continents and targeting all non-life insurance carriers, we focus on more mature markets for faster expansion.\n\n\n\nTo learn more about Akur8, and what we do, click here https://www.akur8.com/.\n\nAkur8 is, in all senses of the term, an equal opportunities employer. Akur8 puts diversity, equality and inclusion at the heart of its values. We examine all applications based on equal skills and applying the principles of non-discrimination.\n\n\n\n[https://app.ashbyhq.com/api/images/user-content/fc964a19-e84c-4cf0-aa52-768667eee898/ba7d1de2-9834-415e-9060-36355589620b/2%20-%20Role.png]\n\n\n\nWe're looking for an AI Engineer intern for a 6-month end-of-studies internship. You have a strong interest in cloud computing and AI, and you want to help build our complex data-processing and agentic solutions.\n\n\n\nAs part of our Engineering team, you will help introduce new AI capabilities into our modules, implement the design interface and user flows, and shape the architecture of our databases and cloud integrations.\n\n \n\nYou'll join a motivated team, willing to share their knowledge and passion for advanced computer science and software development, where your typical missions will be:\n\n - Take part in the design of new AI-native products, from early ideas to working products\n\n - Ship to real clients: implement, test, and deploy your work to production on AWS\n\n - Build features across the full stack, including backend, frontend, infrastructure, and data components, using the latest AI tools such as Claude Code\n\n - Collaborate daily with software engineers and product experts, and take part in design discussions and code reviews\n\n\n\n[https://app.ashbyhq.com/api/images/user-content/fc964a19-e84c-4cf0-aa52-768667eee898/8b4bbf5b-53f4-4879-93d7-03c9389e9a70/3%20-%20Profile.png]\n\n\n\nWe are looking for an innovative and rigorous contributor from engineering schools and universities in the field of Computer Science and Applied Mathematics, possessing the following attributes:\n\n \n\n - IMPORTANT/ELIMINATORY: You are currently studying for your final year of a Masters Degree (Bac+5) in Computer Science or Applied Mathematics and are looking for a 6-month end of studies internship / \"stage de fin d'études\"\n\n - Familiar and interested in new AI technologies\n\n - Excited about code craftsmanship, to build robust code using best practices and shipping fast\n\n - Good knowledge of mathematics (in particular statistics)\n\n - Strong problem solving skills: high level of rigour, integrity, curiosity and self-motivation\n\n \n\nAdditional, non-essential, elements that may make your profile stand out include:\n\n - Knowledge of cloud computing and in particular AWS\n\n - Prior experience with agentic frameworks and protocols (e.g., LangGraph, ADK, MCP, A2A)\n\n \n\nTechnology stack:\n\n - Java (Spring), Angular, Typescript, Python, Rust, AWS, PostgreSQL, Redis, Docker\n\n\n\n[https://app.ashbyhq.com/api/images/user-content/fc964a19-e84c-4cf0-aa52-768667eee898/3934de4c-abdf-4614-87ae-3391b7b9ba02/4%20-%20Benefits.png]\n\n\n\nYou'll join a highly skilled and motivated team that is willing to share their knowledge and passion for advanced data science, computer science and actuarial sciences. In addition to this we provide:\n\n\n\n - Competitive Compensation\n\n - Top-notch laptops & equipments \n\n - Lunch vouchers (12,10€ per meal vouchers)\n\n - Transport reimbursement (75%) \n\n - The realistic possibility of a CDI (we always seek to employ our interns upon completion of their internship)\n\n\n\n\n\n\nAS PART OF OUR RECRUITMENT PROCESS, WE MAY CARRY OUT BACKGROUND CHECKS IN LINE WITH THE APPLICABLE LAWS AND REGULATIONS IN THE COUNTRIES WHERE WE OPERATE. THESE CHECKS MAY INCLUDE VERIFICATION OF EMPLOYMENT HISTORY, EDUCATION, AND, WHERE LEGALLY AUTHORIZED, CRIMINAL RECORDS. ANY BACKGROUND CHECKS WILL BE PERFORMED LAWFULLY BEFORE FORMAL EMPLOYMENT CONTRACTS ARE SIGNED, WITH THE CANDIDATE’S CONSENT, AND ALL INFORMATION COLLECTED WILL BE HANDLED CONFIDENTIALLY.\n\nWE MAY USE ARTIFICIAL INTELLIGENCE (AI) TOOLS TO ASSIST WITH CERTAIN STAGES OF THE RECRUITMENT PROCESS. THESE TOOLS ARE USED TO SUPPORT OUR RECRUITMENT TEAM AND DO NOT REPLACE HUMAN DECISION-MAKING. FINAL HIRING DECISIONS ARE ALWAYS MADE BY PEOPLE. IF YOU WOULD LIKE FURTHER INFORMATION ABOUT HOW YOUR DATA IS PROCESSED, YOU CAN CONTACT US AT DPO@AKUR8.COM.",
   "tier": "B",
   "geo": "FR",
   "dirs": [
-   "llm",
    "agent"
   ],
-  "start_hint": "- Start date: March 2027"
- },
- {
-  "src": "ashby",
-  "company": "doctolib",
-  "title": "AI Engineer intern (x/f/m) - Milano",
-  "loc": "Milan, Remote",
-  "etype": "Intern",
-  "pub": "2026-12-07",
-  "url": "https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec",
-  "desc": "Join a team of passionate and committed people working to improve healthcare.\n\nAt Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an agile environment, in close collaboration with Product, Design, Data Science, and Business teams.\n\n\n\n\nWHAT YOU'LL DO\n\nWe are looking for an AI Engineer Intern to join our Tech team and contribute to the development of AI-powered features at Doctolib.\n\nYou will work closely with experienced AI and software engineers to explore, prototype, evaluate, and improve AI-based solutions. This internship will give you the opportunity to gain practical experience across the different stages of an AI product, from experimentation to integration into a production environment.\n\nYour responsibilities will include:\n\n - Contribute to the development of AI features and services under the guidance of experienced engineers\n\n - Write Python code to support prototypes, experiments, evaluation tools, and backend components\n\n - Experiment with large language models, prompting techniques, retrieval, and tool integration\n\n - Contribute to automated tests and documentation for the components you develop\n\n - Investigate issues, analyse results, and suggest improvements to your team\n\n - Participate in code reviews, technical discussions, and team rituals\n\nYou will receive regular guidance from your mentor and teammates. The scope of your work will grow progressively as you become familiar with the codebase, the tools, and the technical challenges.\n\n\n\n\nWHO YOU ARE\n\nBefore you read on, if you do not have the exact profile described below but feel that this internship matches your skills and interests, we still encourage you to apply.\n\nYou will be a great fit if you:\n\n - Are in the final year of a degree in Computer Science, Artificial Intelligence, Software Engineering, or a related field\n\n - Have basic experience with Python through coursework, personal projects, research, or previous internships\n\n - Have a basic understanding of programming concepts, data structures, and software development\n\n - Are curious about artificial intelligence and interested in understanding how AI systems work\n\n - Are comfortable communicating in English, both written and spoken\n\nIt would be fantastic if you:\n\n - Have worked on a project involving machine learning, natural language processing, or large language models\n\n - Have used agentic frameworks like Langchain or Google ADK.\n\n - Have experimented with AI APIs, prompting, retrieval, or conversational interfaces\n\n - Have experience in taking products to production and supporting them with real users.\n\n - Have some experience with Git, APIs, testing, or data analysis\n\n - Have an interest in healthcare, privacy, or responsible AI\n\n\nLIFE AT DOCTOLIB TECH\n\nOur products are built on a cloud-native platform that supports web and mobile applications across several countries and healthcare systems.\n\nEven if Doctolib uses technologies like Ruby on Rails, TypeScript, Java, Kotlin, Swift, React Native, and many cloud-related technologies, the principal language you'll work on is Python.You will also have the opportunity to use AI-assisted development tools within our engineering practices.\n\nDiscover our AI vision here https://careers.doctolib.com/ai-careers/ and learn more about our tech culture on the Doctolib Tech site https://careers.doctolib.com/tech-doctolib/.\n\n\n\n\nWHAT WE OFFER\n\n - A structured internship with dedicated mentoring\n\n - The opportunity to work on real AI projects in a healthcare environment\n\n - Technical learning sessions and access to internal engineering communities\n\n - Access to AI tools for coding, development, and learning\n\n - Meal vouchers\n\n - Free breakfast in the office\n\n - Up to 2 days of remote work per week\n\n - A flexible workplace policy, depending on the team and location\n\n - A collaborative and international working environment\n\n\nTHE INTERVIEW PROCESS\n\n - Coding Game\n\n - Recruiter Interview\n\n - Technical Interview\n\n - Behavioral Interview\n\n\nJOB DETAILS\n\n - Internship, 6 months, full-time\n\n - Location: Berlin, Paris, Nantes, Milan, or Amsterdam\n\n - Hybrid work setup, up to 2 remote days per week\n\n - Start date: March 2027\n\n - Salary : 1000€ gross per month\n\n\nWE WELCOME EVERYONE\n\nAt Doctolib, we are committed to improving access to healthcare for everyone. We evaluate candidates based on their qualifications, motivation, and potential, without discrimination.\n\nThe more diverse ideas are heard, the better our products can serve patients and healthcare professionals. We welcome applications regardless of gender, religion, age, sexual orientation, ethnicity, disability, or place of origin.\n\nTo support an inclusive recruitment process, we invite you to leave personal information such as pictures and age off your application. If you require an accommodation during the interview process, please let us know.\n\nJoin us in building the healthcare we all dream of!\n\n\n\n\nYOUR DATA PRIVACY\n\nAll information provided through this application is processed by Doctolib for recruitment purposes. For more information about how Doctolib processes your application data, please consult the relevant privacy policy:\n\n - Germany https://doctolib.legal/B2C-Privacy-Policy-Career-DE\n\n - France https://doctolib.legal/B2C-Privacy-Policy-Career-FR\n\n - Italy https://doctolib.legal/B2C-Privacy-Policy-Career-IT\n\n - The Netherlands https://doctolib.legal/B2C-Privacy-Policy-Career-COM\n\nFor questions or to exercise your rights, please contact hr.dataprivacy(at)doctolib.com http://doctolib.com/.",
-  "tier": "B",
-  "geo": "EU",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": "- Start date: March 2027"
+  "start_hint": "- Java (Spring), Angular, Typescript, Python, Rust, AWS, PostgreSQL, Redis"
  },
  {
   "src": "ashby",
@@ -407,6 +372,23 @@
  {
   "src": "greenhouse",
   "company": "waymo",
+  "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer  [Summer 2027 ✓]",
+  "loc": "Mountain View, California, Mountain View (US-MTV-EMF680)",
+  "etype": "",
+  "pub": "2026-12-08",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Analyze real-world and simulated parking-lot pullover behavior to identify modeling opportunities.</li>\n<li>Build or refine data curation, labeling needed to support scalable ML training.</li>\n<li>Post-train ML models.</li>\n<li>[optional] Collaborate closely with motion planning engineers to integrate fine-tuned models into production Planner.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently pursuing a Bachelor's or Master's degree in Software engineering or similar degrees.</li>\n<li>Software engineering experience.</li>\n<li>Proficient in C++ and Python.</li>\n<li>Hands-on experience training and evaluating machine learning models.</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Experience with reinforcement learning, RLFT/RLHF fine-tuning, imitation learning, or multimodal foundation models (VLMs).</li>\n<li>Background in autonomous driving, robotics motion planning, or closed-loop training.</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Bachelors Pay</div><div class=\"pay-range\"><span>$60</span><span class=\"divider\">&mdash;</span><span>$60 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div></div>",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "greenhouse",
+  "company": "waymo",
   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)   [Summer 2027 ✓]",
   "loc": "Mountain View, California, United States, Mountain View (US-MTV-EMF680)",
   "etype": "",
@@ -648,23 +630,6 @@
    "llm",
    "agent",
    "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "lever",
-  "company": "tri",
-  "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-  "loc": "Cambridge, MA, US, hybrid",
-  "etype": "Intern",
-  "pub": "2026-11-16",
-  "url": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-  "desc": "At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.\nThis is a paid 12-week internship opportunity and is a hybrid, in-office role.\nHere’s a glimpse into the Internship experience from some of our TRI interns!\n\n\nThe Team\nThe Automated Driving Advanced Development division bridges TRI research and Toyota products. In partnership with Woven by Toyota, the team is researching and developing an end-to-end learned driving stack that maps sensor inputs directly to planned trajectories.\nThe Internship\nWe’re seeking a research intern to investigate how driving policies post-trained in fast, low-fidelity simulation can transfer to higher-fidelity simulation and real-world driving. This is an open research problem: differences in sensor inputs, vehicle dynamics, and other agents can limit transfer, and policies may learn simulator-specific behavior or forget previously learned skills.\nYou’ll lead an independent research project exploring approaches to sim-to-sim and sim-to-real transfer for sensor-based driving models. You’ll work with Toyota driving data, generative base models, and closed-loop simulation infrastructure, with the goal of producing work suitable for a conference or workshop submission.\nThe Opportunity\nAs a research intern on AD2, you will own a standalone research project in sim-to-sim and sim-to-real domain mapping, with the opportunity to:\nDrive your own research: Shape the approach, run experiments, and analyze results, with the independence to set your own direction.\nPublish your findings: The project is designed to produce results suitable for a conference or workshop publication.\nShape a real autonomy model: The tools and insights you create will help the team post-train our autonomy model more effectively, with the potential to influence the autonomy stack eventually deployed in Toyota vehicles.\nCollaborate with experienced researchers: Work closely with a small team of industry-leading researchers with deep experience in robotics and autonomous driving.\nWork at scale: Use the same large-scale Toyota driving data, base models, and simulation infrastructure the team uses every day.\nYou can learn more about our work on the Automated Driving Advanced Development team page.\n",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "llm",
-   "agent"
   ],
   "start_hint": ""
  },
@@ -1277,22 +1242,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Esker",
-  "title": "Stage F/H – Ingénieur·e IA Générative - Assistant de formation interne - 6 Mois",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://fr.linkedin.com/jobs/view/stage-f-h-%E2%80%93-ing%C3%A9nieur%C2%B7e-ia-g%C3%A9n%C3%A9rative-assistant-de-formation-interne-6-mois-at-esker-4496934532",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Comutitres",
   "title": "STAGE _Développeur de Solutions d’Intelligence Artificielle Générative",
   "loc": "Paris, Île-de-France, France",
@@ -1341,12 +1290,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Carrefour",
-  "title": "AI Engineer – Agentic AI (F/H) en stage",
-  "loc": "Massy, Île-de-France, France",
+  "company": "Samsung Electronics France",
+  "title": "AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://fr.linkedin.com/jobs/view/ai-engineer-%E2%80%93-agentic-ai-f-h-en-stage-at-carrefour-4495189477",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/ai-engineer-ia-g%C3%A9n%C3%A9rative-agents-ia-sur-google-cloud-stage-6-mois-at-samsung-electronics-france-4498205957",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1373,28 +1322,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Sopra Steria",
-  "title": "Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse",
-  "loc": "Colomiers, Occitanie, France",
+  "company": "Thales",
+  "title": "STAGE - Évaluation des grands modèles de langage pour les systèmes critiques via l’analyse sémantique des graphes (F/H)",
+  "loc": "Palaiseau, Île-de-France, France",
   "etype": "Internship",
   "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-e-ia-g%C3%A9n%C3%A9rative-industrialisation-cloud-%E2%80%93-aeroline-%E2%80%93-toulouse-at-sopra-steria-4494167399",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Stellantis",
-  "title": "Stage : Traitement par IA de données multimodales pour l'analyse de causes racines",
-  "loc": "Poissy, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-07",
-  "url": "https://fr.linkedin.com/jobs/view/stage-traitement-par-ia-de-donn%C3%A9es-multimodales-pour-l-analyse-de-causes-racines-at-stellantis-4496492556",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%C3%A9valuation-des-grands-mod%C3%A8les-de-langage-pour-les-syst%C3%A8mes-critiques-via-l%E2%80%99analyse-s%C3%A9mantique-des-graphes-f-h-at-thales-4490546788",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1405,44 +1338,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Eviden",
-  "title": "Stage IA Générative & Innovation Commerciale H/F",
-  "loc": "Bezons, Île-de-France, France",
+  "company": "Siemens Digital Industries Software",
+  "title": "Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-innovation-commerciale-h-f-at-eviden-4478252536",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Société Générale Factoring",
-  "title": "Stage IA Générative",
-  "loc": "Fontenay-sous-Bois, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-at-soci%C3%A9t%C3%A9-g%C3%A9n%C3%A9rale-factoring-4484386478",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Samsung Electronics France",
-  "title": "AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-03",
-  "url": "https://fr.linkedin.com/jobs/view/ai-engineer-ia-g%C3%A9n%C3%A9rative-agents-ia-sur-google-cloud-stage-6-mois-at-samsung-electronics-france-4498205957",
+  "pub": "2026-12-05",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-agent-evaluation-for-simcenter-amesim-f-m-strategic-student-program-at-siemens-digital-industries-software-4481382311",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1453,12 +1354,44 @@
  },
  {
   "src": "linkedin",
-  "company": "Esker",
-  "title": "Stage - Ingénieure IA / Ingénieur IA - Skills, Tools & Agents IA",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "company": "Matmut",
+  "title": "Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H",
+  "loc": "Rouen, Normandy, France",
   "etype": "Internship",
-  "pub": "2026-12-03",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-skills-tools-agents-ia-at-esker-4497320161",
+  "pub": "2026-12-09",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Wiremind",
+  "title": "Gen AI Engineer (H/F) - Stage - Paris",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-04",
+  "url": "https://fr.linkedin.com/jobs/view/gen-ai-engineer-h-f-stage-paris-at-wiremind-4497539720",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE - Développement d’Agents Intelligents – H/F",
+  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-04",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d%E2%80%99agents-intelligents-%E2%80%93-h-f-at-thales-4498581607",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1485,28 +1418,28 @@
  },
  {
   "src": "linkedin",
-  "company": "BASSETTI Group",
-  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "company": "Esker",
+  "title": "Stage - Ingénieure IA / Ingénieur IA - Skills, Tools & Agents IA",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-skills-tools-agents-ia-at-esker-4497320161",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "Wiremind",
-  "title": "Gen AI Engineer (H/F) - Stage - Paris",
-  "loc": "Paris, Île-de-France, France",
+  "company": "Société Générale Factoring",
+  "title": "Stage IA Générative",
+  "loc": "Fontenay-sous-Bois, Île-de-France, France",
   "etype": "Internship",
   "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/gen-ai-engineer-h-f-stage-paris-at-wiremind-4497539720",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-at-soci%C3%A9t%C3%A9-g%C3%A9n%C3%A9rale-factoring-4484386478",
   "desc": "",
   "tier": "B",
   "geo": "FR",
@@ -1581,29 +1514,28 @@
  },
  {
   "src": "linkedin",
-  "company": "Valeo",
-  "title": "Stage AI Engineer - Agents IA & LLM (H/F)",
-  "loc": "Créteil, Île-de-France, France",
+  "company": "Esker",
+  "title": "Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
-  "pub": "2026-12-01",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796",
+  "pub": "2026-12-03",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-slm-infrastructure-agentique-at-esker-4497315279",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm",
    "agent"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE – Self-Supervised Pre-Training and Domain Adaptation for Longitudinal EEG Biometric Authentication (H/F)",
-  "loc": "Palaiseau, Île-de-France, France",
+  "company": "IDEMIA Public Security",
+  "title": "Computer Vision Research Intern - Transformers & Detection",
+  "loc": "Courbevoie, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-self-supervised-pre-training-and-domain-adaptation-for-longitudinal-eeg-biometric-authentication-h-f-at-thales-4490510298",
+  "pub": "2026-12-09",
+  "url": "https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1630,17 +1562,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingenieur R&D Deep Reinforcement Learning - Aix-en-Provence (F/H)",
-  "loc": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+  "company": "Thales",
+  "title": "STAGE – Self-Supervised Pre-Training and Domain Adaptation for Longitudinal EEG Biometric Authentication (H/F)",
+  "loc": "Palaiseau, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ingenieur-r-d-deep-reinforcement-learning-aix-en-provence-f-h-at-dassault-syst%C3%A8mes-4464307040",
+  "pub": "2026-12-04",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-self-supervised-pre-training-and-domain-adaptation-for-longitudinal-eeg-biometric-authentication-h-f-at-thales-4490510298",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "rl"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1679,70 +1611,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Siemens Digital Industries Software",
-  "title": "Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-agent-evaluation-for-simcenter-amesim-f-m-strategic-student-program-at-siemens-digital-industries-software-4481382311",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "ALTEN",
-  "title": "Stage IA Générative – Architectures Agentiques (H/F)",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-07",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-%E2%80%93-architectures-agentiques-h-f-at-alten-4496471591",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Esker",
-  "title": "Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-03",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieure-ia-ing%C3%A9nieur-ia-slm-infrastructure-agentique-at-esker-4497315279",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Siemens Digital Industries Software",
-  "title": "Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%C3%A9valuation-d%E2%80%99agents-ia-pour-simcenter-amesim-f-h-strategic-student-program-at-siemens-digital-industries-software-4481376618",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Ericsson",
   "title": "LLM-based Decision Models for 6G intents",
   "loc": "Palaiseau, Île-de-France, France",
@@ -1775,38 +1643,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE - Évaluation des grands modèles de langage pour les systèmes critiques via l’analyse sémantique des graphes (F/H)",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%C3%A9valuation-des-grands-mod%C3%A8les-de-langage-pour-les-syst%C3%A8mes-critiques-via-l%E2%80%99analyse-s%C3%A9mantique-des-graphes-f-h-at-thales-4490546788",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "ALTEN",
-  "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative",
-  "loc": "Rennes, Brittany, France",
-  "etype": "Internship",
-  "pub": "2026-12-07",
-  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-alten-4498412171",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Together AI",
   "title": "Research Intern, Frontier Agents (Summer 2027)  [Summer 2027 ✓]",
   "loc": "San Francisco, CA",
@@ -1823,12 +1659,30 @@
  },
  {
   "src": "linkedin",
-  "company": "JPMorganChase",
-  "title": "2027 Machine Learning Center of Excellence (NLP) - Summer Associate",
-  "loc": "New York, NY",
+  "company": "XPENG",
+  "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+  "loc": "Santa Clara, CA",
   "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://www.linkedin.com/jobs/view/2027-machine-learning-center-of-excellence-nlp-summer-associate-at-jpmorganchase-4481592595",
+  "pub": "2026-12-07",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-%E2%80%94-foundation-models-world-models-and-closed-loop-rl-at-xpeng-4499460328",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "llm",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Toyota Research Institute",
+  "title": "Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)  [Summer 2027 ✓]",
+  "loc": "Los Altos, CA",
+  "etype": "Internship",
+  "pub": "2026-12-06",
+  "url": "https://www.linkedin.com/jobs/view/human-centered-ai-research-intern-causal-reasoning-models-summer-2027-at-toyota-research-institute-4489642321",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1839,12 +1693,110 @@
  },
  {
   "src": "linkedin",
+  "company": "42dot",
+  "title": "Internship, Foundation Models",
+  "loc": "Sunnyvale, CA",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/internship-foundation-models-at-42dot-4484267427",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Toyota Research Institute",
+  "title": "Human Interactive Driving Research Intern, World Models",
+  "loc": "Los Altos, CA",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-world-models-at-toyota-research-institute-4498848964",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "XPENG",
+  "title": "AI Research Intern – Predictive World Model",
+  "loc": "Santa Clara, CA",
+  "etype": "Internship",
+  "pub": "2026-12-08",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4499495166",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Microsoft",
-  "title": "Research Intern - Next-Generation AI Agents",
+  "title": "Research Intern - AI Coding Agents",
   "loc": "Redmond, WA",
   "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-next-generation-ai-agents-at-microsoft-4489601251",
+  "pub": "2026-12-05",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-ai-coding-agents-at-microsoft-4491096076",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Samsung Research America (SRA)",
+  "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)  [Summer 2027 ✓]",
+  "loc": "Mountain View, CA",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "TikTok USDS Joint Venture",
+  "title": "Research Scientist Intern (Enterprise AI Agent) - 2027 Start",
+  "loc": "San Jose, CA",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-enterprise-ai-agent-2027-start-at-tiktok-usds-joint-venture-4474047193",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Docusign",
+  "title": "Agentic AI Engineer Intern",
+  "loc": "San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineer-intern-at-docusign-4481930370",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1871,96 +1823,28 @@
  },
  {
   "src": "linkedin",
-  "company": "XPENG",
-  "title": "AI Research Intern – Predictive World Model",
-  "loc": "Santa Clara, CA",
+  "company": "Hiebing",
+  "title": "AI Agent Developer Intern",
+  "loc": "Madison, WI",
   "etype": "Internship",
-  "pub": "2026-12-08",
-  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-%E2%80%93-predictive-world-model-at-xpeng-4499495166",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/ai-agent-developer-intern-at-hiebing-4499353861",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "diff",
-   "rl"
+   "agent"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "Snorkel AI",
-  "title": "Research Internship — RL",
-  "loc": "San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-snorkel-ai-4495144257",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "XPENG",
-  "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
-  "loc": "Santa Clara, CA",
+  "company": "KLA",
+  "title": "AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI",
+  "loc": "Milpitas, CA",
   "etype": "Internship",
   "pub": "2026-12-07",
-  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-%E2%80%94-foundation-models-world-models-and-closed-loop-rl-at-xpeng-4499460328",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "llm",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Human Interactive Driving Research Intern, World Models",
-  "loc": "Los Altos, CA",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-world-models-at-toyota-research-institute-4498848964",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Algorithms Group: Generative Modeling",
-  "loc": "Redmond, WA",
-  "etype": "Internship",
-  "pub": "2026-12-02",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-algorithms-group-generative-modeling-at-microsoft-4481581107",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Docusign",
-  "title": "Agentic AI Engineer Intern",
-  "loc": "San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineer-intern-at-docusign-4481930370",
+  "url": "https://www.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-model-evaluation-scalability-agentic-ai-at-kla-4496495231",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1971,49 +1855,33 @@
  },
  {
   "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - AI Coding Agents",
-  "loc": "Redmond, WA",
+  "company": "JPMorganChase",
+  "title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Summer Associate",
+  "loc": "New York, NY",
   "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-ai-coding-agents-at-microsoft-4491096076",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/2027-machine-learning-center-of-excellence-time-series-and-reinforcement-learning-tsrl-summer-associate-at-jpmorganchase-4484401926",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ICE",
+  "title": "Summer Internship Program 2027 - Agentic AI Data Science Intern",
+  "loc": "Jacksonville, FL",
+  "etype": "Internship",
+  "pub": "2026-12-08",
+  "url": "https://www.linkedin.com/jobs/view/summer-internship-program-2027-agentic-ai-data-science-intern-at-ice-4483180328",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)  [Summer 2027 ✓]",
-  "loc": "Los Altos, CA",
-  "etype": "Internship",
-  "pub": "2026-12-06",
-  "url": "https://www.linkedin.com/jobs/view/human-centered-ai-research-intern-causal-reasoning-models-summer-2027-at-toyota-research-institute-4489642321",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Toyota Research Institute",
-  "title": "Human-Centered AI Research Intern, Human Language Models",
-  "loc": "Los Altos, CA",
-  "etype": "Internship",
-  "pub": "2026-12-01",
-  "url": "https://www.linkedin.com/jobs/view/human-centered-ai-research-intern-human-language-models-at-toyota-research-institute-4487548381",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
   ],
   "start_hint": ""
  }

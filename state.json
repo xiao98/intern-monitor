@@ -11163,5 +11163,61 @@
 "company": "XPENG",
 "geo": "US",
 "tier": "A"
+},
+"https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba": {
+"first_seen": "2026-12-09",
+"title": "AI Engineer Internship",
+"company": "akur8",
+"geo": "FR",
+"tier": "B"
+},
+"https://careers.withwaymo.com/jobs?gh_jid=8464008": {
+"first_seen": "2026-12-09",
+"title": "2027 Summer Intern, BS/MS, Machine Learning Engineer  [Summer 2027 ✓]",
+"company": "waymo",
+"geo": "US",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887": {
+"first_seen": "2026-12-09",
+"title": "Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H",
+"company": "Matmut",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d%E2%80%99agents-intelligents-%E2%80%93-h-f-at-thales-4498581607": {
+"first_seen": "2026-12-09",
+"title": "STAGE - Développement d’Agents Intelligents – H/F",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405": {
+"first_seen": "2026-12-09",
+"title": "Computer Vision Research Intern - Transformers & Detection",
+"company": "IDEMIA Public Security",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398": {
+"first_seen": "2026-12-09",
+"title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)  [Summer 2027 ✓]",
+"company": "Samsung Research America (SRA)",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-agent-developer-intern-at-hiebing-4499353861": {
+"first_seen": "2026-12-09",
+"title": "AI Agent Developer Intern",
+"company": "Hiebing",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-model-evaluation-scalability-agentic-ai-at-kla-4496495231": {
+"first_seen": "2026-12-09",
+"title": "AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI",
+"company": "KLA",
+"geo": "US",
+"tier": "A"
 }
 }
