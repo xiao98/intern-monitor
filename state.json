@@ -11219,5 +11219,61 @@
 "company": "KLA",
 "geo": "US",
 "tier": "A"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1": {
+"first_seen": "2026-12-10",
+"title": "Deep Learning Algorithm Engineering Intern - 2027",
+"company": "NVIDIA",
+"geo": "EU",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-pour-la-construction-d-ontologies-m%C3%A9tiers-f-h-at-edf-4498364609": {
+"first_seen": "2026-12-10",
+"title": "IA Générative & TAL pour la construction d'ontologies métiers F/H",
+"company": "EDF",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-time-series-foundation-models-pour-optimisation-pr%C3%A9dictive-h-f-at-schneider-electric-4500682763": {
+"first_seen": "2026-12-10",
+"title": "Stage – Time Series Foundation Models pour optimisation prédictive - H/F",
+"company": "Schneider Electric",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4500803345": {
+"first_seen": "2026-12-10",
+"title": "Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité",
+"company": "Alphalyr ✨",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/robotics-intern-post-training-and-continual-learning-at-toyota-research-institute-4498343793": {
+"first_seen": "2026-12-10",
+"title": "Robotics Intern, Post-Training and Continual Learning",
+"company": "Toyota Research Institute",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-intern-enterprise-agent-development-at-biospace-4500657364": {
+"first_seen": "2026-12-10",
+"title": "AI Intern, Enterprise Agent Development",
+"company": "BioSpace",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/software-engineer-intern-tiktok-agentic-creation-effect-platform-2027-summer-at-tiktok-4497386560": {
+"first_seen": "2026-12-10",
+"title": "Software Engineer Intern (TikTok-Agentic Creation-Effect Platform) - 2027 Summer  [Summer 2027 ✓]",
+"company": "TikTok",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/research-engineer-intern-agentic-systems-ai-infrastructure-tiktok-generalized-arch-2027-summer-at-tiktok-4497378945": {
+"first_seen": "2026-12-10",
+"title": "Research Engineer Intern, Agentic Systems & AI Infrastructure (TikTok-Generalized Arch) - 2027 Summer  [Summer 2027 ✓]",
+"company": "TikTok",
+"geo": "US",
+"tier": "A"
 }
 }

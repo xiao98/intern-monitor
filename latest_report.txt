@@ -1,25 +1,26 @@
-实习监控 2026-12-09 · 新增 8 · 当前在挂命中 115 · 显示 8
+实习监控 2026-12-10 · 新增 8 · 当前在挂命中 116 · 显示 8
 
-🇫🇷 FRANCE  (4)
-[A] llm · IDEMIA Public Security — Computer Vision Research Intern - Transformers & Detection  (Courbevoie, Île-de-France, France · 发布 2026-12-09 · [linkedin])
-    https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405
-[A] llm · Matmut — Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H  (Rouen, Normandy, France · 发布 2026-12-09 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887
-[A] agent · Thales — STAGE - Développement d’Agents Intelligents – H/F  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-04 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d%E2%80%99agents-intelligents-%E2%80%93-h-f-at-thales-4498581607
-[B] agent · akur8 — AI Engineer Internship  (Paris · 发布 2026-12-08 · [ashby])
-    起始线索: …- Java (Spring), Angular, Typescript, Python, Rust, AWS, PostgreSQL, Redis…
-    https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba
+🇫🇷 FRANCE  (3)
+[A] llm · Alphalyr ✨ — Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité  (Greater Paris Metropolitan Region · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4500803345
+[A] llm · Schneider Electric — Stage – Time Series Foundation Models pour optimisation prédictive - H/F  (Rueil-Malmaison, Île-de-France, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-time-series-foundation-models-pour-optimisation-pr%C3%A9dictive-h-f-at-schneider-electric-4500682763
+[B] llm · EDF — IA Générative & TAL pour la construction d'ontologies métiers F/H  (Chatou, Île-de-France, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-pour-la-construction-d-ontologies-m%C3%A9tiers-f-h-at-edf-4498364609
+
+🇪🇺 EUROPE  (1)
+[B] llm · NVIDIA — Deep Learning Algorithm Engineering Intern - 2027  (Poland, Warsaw, Poland, Remote · 发布 2026-12-10 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1
 
 🇺🇸 USA  (4)
-[A] agent · Hiebing — AI Agent Developer Intern  (Madison, WI · 发布 2026-12-09 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-agent-developer-intern-at-hiebing-4499353861
-[A] agent · KLA — AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI  (Milpitas, CA · 发布 2026-12-07 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-model-evaluation-scalability-agentic-ai-at-kla-4496495231
-[A] agent · Samsung Research America (SRA) — 2027 Summer Intern, ML Research Engineer (AI Agent Security) [Summer 2027 ✓]  (Mountain View, CA · 发布 2026-12-09 · [linkedin])
-    https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398
-[B] llm/rl · waymo — 2027 Summer Intern, BS/MS, Machine Learning Engineer [Summer 2027 ✓]  (Mountain View, California, Mountain View (US-MTV-EMF680) · 发布 2026-12-08 · [greenhouse])
-    https://careers.withwaymo.com/jobs?gh_jid=8464008
+[A] agent · BioSpace — AI Intern, Enterprise Agent Development  (Piscataway, NJ · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-intern-enterprise-agent-development-at-biospace-4500657364
+[A] agent · TikTok — Research Engineer Intern, Agentic Systems & AI Infrastructure (TikTok-Generalized Arch) - 2027 Summer [Summer 2027 ✓]  (Seattle, WA · 发布 2026-12-04 · [linkedin])
+    https://www.linkedin.com/jobs/view/research-engineer-intern-agentic-systems-ai-infrastructure-tiktok-generalized-arch-2027-summer-at-tiktok-4497378945
+[A] agent · TikTok — Software Engineer Intern (TikTok-Agentic Creation-Effect Platform) - 2027 Summer [Summer 2027 ✓]  (San Jose, CA · 发布 2026-12-04 · [linkedin])
+    https://www.linkedin.com/jobs/view/software-engineer-intern-tiktok-agentic-creation-effect-platform-2027-summer-at-tiktok-4497386560
+[A] llm · Toyota Research Institute — Robotics Intern, Post-Training and Continual Learning  (Los Altos, CA · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/robotics-intern-post-training-and-continual-learning-at-toyota-research-institute-4498343793
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
