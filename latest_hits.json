@@ -881,6 +881,22 @@
  {
   "src": "nvidia",
   "company": "NVIDIA",
+  "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027  [Summer 2027 ✓]",
+  "loc": "US, CA, Santa Clara",
+  "etype": "Intern",
+  "pub": "2026-12-11",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055",
+  "desc": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.   We are seeking a Technical Program Manager Intern to build tools, automation and agentic workflows for NVIDIA’s Deep Learning Program Management team! You will help TPMs manage ownership, capacity, priorities and operational playbooks while reducing repetitive work and applying consistent development and deployment practices. With TPM and engineering mentors, you will deliver a scoped project from requirements through implementation, testing, adoption and handoff. Projects may include consolidating tools in GitLab, connecting trusted data sources to dashboards and portals, or building reusable AI-assisted workflows.    What you be doing:    Define requirements, design options, milestones and acceptance criteria; track dependencies and flag risks early.  Build and evaluate AI-assisted workflows, reusable agent skills or Model Context Protocol (MCP) integrations to automate multi-step TPM and program processes, including onboarding and provisioning.  Inventory tools, repositories, integrations, hosting and owners; consolidate overlapping capabilities into reusable components in shared GitLab repositories.  Develop API integrations that synchronize views with authoritative sources and validate data quality.  Follow IT and security practices, including review and access controls; document setup, service identities, secrets management, deployment and support ownership.  Pilot with TPM users, incorporate feedback, measure adoption, time saved, data freshness and reliability, and hand off tested tools and documentation to support owners.     What we need to see:    Pursuing a BS or BE in Computer Engineering, Software Engineering, Electrical Engineering or a related engineering field.  Hands-on experience programming in Python, JavaScript or TypeScript and building or modifying agentic workflows using LLMs and tools or APIs. Coursework, research, personal projects and internships qualify.  Working knowledge of Git, REST APIs and JSON, with the ability to debug integrations and validate results.  Basic understanding of software development, testing and documentation to build usable, maintainable tools.  Ability to clarify requirements, organize a scoped project, track actions and collaborate across technical and business teams.  Clear written and verbal communication, curiosity and sound judgment when handling sensitive information and AI-generated outputs.     Ways to stand out from the crowd:    Experience evaluating agentic workflows for accuracy, reliability, tool permissions, cost and human review.  Experience with dashboards, SQL, data pipelines, spreadsheet automation or integrations with collaboration and work-tracking platforms.  Familiarity with Linux, VMs or containers, CI/CD, service accounts, secrets management, observability or vulnerability remediation.  Evidence of shipping a useful tool, improving an existing codebase, or driving adoption through user feedback, documentation and measurable outcomes.     NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!       Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 20 USD – 71 USD.     You will also be eligible for Intern         benefits   .    ​       Applications for this job will be accepted at least until December 15, 2026.   This posting is for an existing vacancy.   NVIDIA uses AI tools in its recruiting processes.   NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.    #deeplearning",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "nvidia",
+  "company": "NVIDIA",
   "title": "Deep Learning Algorithm Engineering Intern - 2027",
   "loc": "Poland, Warsaw, Poland, Remote",
   "etype": "Intern",
@@ -1257,22 +1273,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Mistral",
-  "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-03",
-  "url": "https://fr.linkedin.com/jobs/view/ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-at-mistral-4498254698",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "EDF",
   "title": "IA Générative & TAL pour la construction d'ontologies métiers F/H",
   "loc": "Chatou, Île-de-France, France",
@@ -1289,12 +1289,366 @@
  },
  {
   "src": "linkedin",
-  "company": "IDEMIA Public Security",
-  "title": "Engineering Internship - AI Agent Development",
-  "loc": "Pontoise, Île-de-France, France",
+  "company": "NAVAL GROUP",
+  "title": "STAGE - Développeur/se agents IA Open Lab - H/F",
+  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-agents-ia-open-lab-h-f-at-naval-group-4474826763",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Ericsson",
+  "title": "LLM-based Decision Models for 6G intents",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-07",
+  "url": "https://fr.linkedin.com/jobs/view/llm-based-decision-models-for-6g-intents-at-ericsson-4498614109",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "EDF",
+  "title": "Stage - Intégration de l'IA générative au service d'une équipe F/H",
+  "loc": "Lyon, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/stage-int%C3%A9gration-de-l-ia-g%C3%A9n%C3%A9rative-au-service-d-une-%C3%A9quipe-f-h-at-edf-4500856664",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ALTEN",
+  "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative",
+  "loc": "Rennes, Brittany, France",
+  "etype": "Internship",
+  "pub": "2026-12-07",
+  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-alten-4498412171",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Siemens Digital Industries Software",
+  "title": "Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
   "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/engineering-internship-ai-agent-development-at-idemia-public-security-4482843906",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-agent-evaluation-for-simcenter-amesim-f-m-strategic-student-program-at-siemens-digital-industries-software-4481382311",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Matmut",
+  "title": "Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H",
+  "loc": "Rouen, Normandy, France",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Crédit Agricole",
+  "title": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F",
+  "loc": "Montrouge, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-06",
+  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-data-scientist-%E2%80%93-red-team-ia-s%C3%A9curit%C3%A9-des-llms-h-f-at-cr%C3%A9dit-agricole-4474197000",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ALTEN",
+  "title": "Stage IA Générative – Architectures Agentiques (H/F)",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-07",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-%E2%80%93-architectures-agentiques-h-f-at-alten-4496471591",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Siemens Digital Industries Software",
+  "title": "Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%C3%A9valuation-d%E2%80%99agents-ia-pour-simcenter-amesim-f-h-strategic-student-program-at-siemens-digital-industries-software-4481376618",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Contact Immo DONZENAC-BRIVE-LARCHE",
+  "title": "Agent immobilier/Agente immobilière",
+  "loc": "Brive-la-Gaillarde, Nouvelle-Aquitaine, France",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://www.linkedin.com/jobs/view/4498908155",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "SAP",
+  "title": "Stage: Ingénieur Logiciel Cloud / Agentic AI F/H",
+  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-logiciel-cloud-agentic-ai-f-h-at-sap-4473344907",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Schneider Electric",
+  "title": "Stage – Time Series Foundation Models pour optimisation prédictive - H/F",
+  "loc": "Rueil-Malmaison, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-time-series-foundation-models-pour-optimisation-pr%C3%A9dictive-h-f-at-schneider-electric-4500682763",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "STMicroelectronics France",
+  "title": "STAGE - Comparaison des VLMs et de la vision par ordinateur pour piloter un testeur physique - F/H",
+  "loc": "Rousset, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://fr.linkedin.com/jobs/view/stage-comparaison-des-vlms-et-de-la-vision-par-ordinateur-pour-piloter-un-testeur-physique-f-h-at-stmicroelectronics-france-4492711160",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "IDEMIA Public Security",
+  "title": "Computer Vision Research Intern - Transformers & Detection",
+  "loc": "Courbevoie, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Camusat",
+  "title": "Stagiaire Data et IA Agentique",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://fr.linkedin.com/jobs/view/stagiaire-data-et-ia-agentique-at-camusat-4497948541",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Dassault Systèmes",
+  "title": "STAGE – Ingénieur IA - Architecture d'agents LLM (F/H)",
+  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-architecture-d-agents-llm-f-h-at-dassault-syst%C3%A8mes-4476341491",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Alphalyr ✨",
+  "title": "Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité",
+  "loc": "Greater Paris Metropolitan Region",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4500803345",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE - Ingénieur Conception et Intégration d'Agents IA pour Moteur IA - F/H",
+  "loc": "Châtellerault, Nouvelle-Aquitaine, France",
+  "etype": "Internship",
+  "pub": "2026-12-06",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-conception-et-int%C3%A9gration-d-agents-ia-pour-moteur-ia-f-h-at-thales-4498987591",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE DE RECHERCHE en IA - World Models pour la prévision de la qualité de l’air et l’observation de la Terre - F/H",
+  "loc": "Toulouse, Occitanie, France",
+  "etype": "Internship",
+  "pub": "2026-12-05",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-en-ia-world-models-pour-la-pr%C3%A9vision-de-la-qualit%C3%A9-de-l%E2%80%99air-et-l%E2%80%99observation-de-la-terre-f-h-at-thales-4482100301",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "diff",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Sopra Steria Next",
+  "title": "Stage - Ingénieur IA Générative - AI4B - Strasbourg",
+  "loc": "Schiltigheim, Grand Est, France",
+  "etype": "Internship",
+  "pub": "2026-12-08",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-ai4b-strasbourg-at-sopra-steria-next-4500022041",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Centre Lasers Intenses et Applications",
+  "title": "M2: agents IA pour l'analyse de données d'astronomie gamma (H/F)",
+  "loc": "Annecy, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://fr.linkedin.com/jobs/view/m2-agents-ia-pour-l-analyse-de-donn%C3%A9es-d-astronomie-gamma-h-f-at-centre-lasers-intenses-et-applications-4501080142",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "InterDigital, Inc.",
+  "title": "Intern, AI-Driven Energy-Aware Adaptive Video Streaming: From Client-Side Optimization to End-to-End Collaborative Reinforcement Learning",
+  "loc": "Greater Rennes Metropolitan Area",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/intern-ai-driven-energy-aware-adaptive-video-streaming-from-client-side-optimization-to-end-to-end-collaborative-reinforcement-learning-at-interdigital-inc-4484253499",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Schneider Electric",
+  "title": "Stage – Optimisation du Routage des Agents d’Intelligence Artificielle - H/F",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-optimisation-du-routage-des-agents-d%E2%80%99intelligence-artificielle-h-f-at-schneider-electric-4500676837",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1322,272 +1676,14 @@
  },
  {
   "src": "linkedin",
-  "company": "Eurofins",
-  "title": "Stage Ingénieur.e Projets Intelligence Artificielle - Traitement du langage naturel (NLP)",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-projets-intelligence-artificielle-traitement-du-langage-naturel-nlp-at-eurofins-4498518268",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Thales",
-  "title": "STAGE - Évaluation des grands modèles de langage pour les systèmes critiques via l’analyse sémantique des graphes (F/H)",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%C3%A9valuation-des-grands-mod%C3%A8les-de-langage-pour-les-syst%C3%A8mes-critiques-via-l%E2%80%99analyse-s%C3%A9mantique-des-graphes-f-h-at-thales-4490546788",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Siemens Digital Industries Software",
-  "title": "Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program",
-  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-agent-evaluation-for-simcenter-amesim-f-m-strategic-student-program-at-siemens-digital-industries-software-4481382311",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "SAP",
-  "title": "Stage: Ingénieur Logiciel Cloud / Agentic AI F/H",
-  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-logiciel-cloud-agentic-ai-f-h-at-sap-4473344907",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "MANITOU Group",
-  "title": "Stagiaire Ingénieur IA générative (F/H)",
-  "loc": "Ancenis, Pays de la Loire, France",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-f-h-at-manitou-group-4492452987",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingénieur développement - Agent IA (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-agent-ia-f-h-at-dassault-syst%C3%A8mes-4466542848",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Société Générale Factoring",
-  "title": "Stage IA Générative",
-  "loc": "Fontenay-sous-Bois, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-at-soci%C3%A9t%C3%A9-g%C3%A9n%C3%A9rale-factoring-4484386478",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "BASSETTI Group",
-  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Wiremind",
-  "title": "Gen AI Engineer (H/F) - Stage - Paris",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/gen-ai-engineer-h-f-stage-paris-at-wiremind-4497539720",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE – Self-Supervised Pre-Training and Domain Adaptation for Longitudinal EEG Biometric Authentication (H/F)",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-self-supervised-pre-training-and-domain-adaptation-for-longitudinal-eeg-biometric-authentication-h-f-at-thales-4490510298",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Schneider Electric",
-  "title": "Stage – Time Series Foundation Models pour optimisation prédictive - H/F",
-  "loc": "Rueil-Malmaison, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-time-series-foundation-models-pour-optimisation-pr%C3%A9dictive-h-f-at-schneider-electric-4500682763",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Ericsson",
-  "title": "LLM-based Decision Models for 6G intents",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-07",
-  "url": "https://fr.linkedin.com/jobs/view/llm-based-decision-models-for-6g-intents-at-ericsson-4498614109",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "InterDigital, Inc.",
-  "title": "Intern, AI-Driven Energy-Aware Adaptive Video Streaming: From Client-Side Optimization to End-to-End Collaborative Reinforcement Learning",
-  "loc": "Greater Rennes Metropolitan Area",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/intern-ai-driven-energy-aware-adaptive-video-streaming-from-client-side-optimization-to-end-to-end-collaborative-reinforcement-learning-at-interdigital-inc-4484253499",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE DE RECHERCHE en IA - World Models pour la prévision de la qualité de l’air et l’observation de la Terre - F/H",
-  "loc": "Toulouse, Occitanie, France",
-  "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-en-ia-world-models-pour-la-pr%C3%A9vision-de-la-qualit%C3%A9-de-l%E2%80%99air-et-l%E2%80%99observation-de-la-terre-f-h-at-thales-4482100301",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE – Ingénieur IA - Architecture d'agents LLM (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-architecture-d-agents-llm-f-h-at-dassault-syst%C3%A8mes-4476341491",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE - Développement d’une chaîne d’IA de transformation de vidéos en connaissances pour un système RAG multimodal basé sur des LLM - F/H",
-  "loc": "Gémenos, Provence-Alpes-Côte d'Azur, France",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d%E2%80%99une-cha%C3%AEne-d%E2%80%99ia-de-transformation-de-vid%C3%A9os-en-connaissances-pour-un-syst%C3%A8me-rag-multimodal-bas%C3%A9-sur-des-llm-f-h-at-thales-4490399660",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Sopra Steria Next",
-  "title": "Stage - Ingénieur IA Générative - AI4B - Strasbourg",
-  "loc": "Schiltigheim, Grand Est, France",
+  "title": "STAGE - Ingénieur IA Générative appliquée aux Réseaux 4G/5G - F/H",
+  "loc": "Gennevilliers, Île-de-France, France",
   "etype": "Internship",
   "pub": "2026-12-08",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-ai4b-strasbourg-at-sopra-steria-next-4500022041",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-appliqu%C3%A9e-aux-r%C3%A9seaux-4g-5g-f-h-at-thales-4483719800",
   "desc": "",
-  "tier": "C",
+  "tier": "B",
   "geo": "FR",
   "dirs": [
    "llm"
@@ -1596,113 +1692,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Alphalyr ✨",
-  "title": "Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité",
-  "loc": "Greater Paris Metropolitan Region",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4500803345",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "IDEMIA Public Security",
-  "title": "Computer Vision Research Intern - Transformers & Detection",
-  "loc": "Courbevoie, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-09",
-  "url": "https://fr.linkedin.com/jobs/view/computer-vision-research-intern-transformers-detection-at-idemia-public-security-4500428405",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Crédit Agricole",
-  "title": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F",
-  "loc": "Montrouge, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-06",
-  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-data-scientist-%E2%80%93-red-team-ia-s%C3%A9curit%C3%A9-des-llms-h-f-at-cr%C3%A9dit-agricole-4474197000",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Matmut",
-  "title": "Stage IA 6 mois - Analyse multimodale et contextuelle de risques habitation par VLM F/H",
-  "loc": "Rouen, Normandy, France",
-  "etype": "Internship",
-  "pub": "2026-12-09",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ia-6-mois-analyse-multimodale-et-contextuelle-de-risques-habitation-par-vlm-f-h-at-matmut-4497979887",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Together AI",
-  "title": "Research Intern, Frontier Agents (Summer 2027)  [Summer 2027 ✓]",
-  "loc": "San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-08",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-frontier-agents-summer-2027-at-together-ai-4467896948",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "ByteDance",
-  "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer  [Summer 2027 ✓]",
-  "loc": "Seattle, WA",
-  "etype": "Internship",
-  "pub": "2026-12-08",
-  "url": "https://www.linkedin.com/jobs/view/agent-evaluation-evolution-machine-learning-engineer-intern-aml-ark-us-2027-summer-at-bytedance-4475530047",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "42dot",
-  "title": "Internship, Foundation Models",
+  "company": "Intuitive",
+  "title": "Reinforcement Learning Intern",
   "loc": "Sunnyvale, CA",
   "etype": "Internship",
-  "pub": "2026-12-09",
-  "url": "https://www.linkedin.com/jobs/view/internship-foundation-models-at-42dot-4484267427",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/reinforcement-learning-intern-at-intuitive-4484715973",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "llm"
+   "rl"
   ],
   "start_hint": ""
  },
@@ -1759,6 +1759,102 @@
  },
  {
   "src": "linkedin",
+  "company": "Persona AI",
+  "title": "Intern, Reinforcement Learning Engineer",
+  "loc": "Pensacola, FL",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://www.linkedin.com/jobs/view/intern-reinforcement-learning-engineer-at-persona-ai-4498380367",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Microsoft",
+  "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+  "loc": "Mountain View, CA",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-compiler-and-runtime-optimization-of-llm-inference-at-microsoft-4501365999",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "TikTok USDS Joint Venture",
+  "title": "Research Scientist Intern (Enterprise AI Agent) - 2027 Start",
+  "loc": "San Jose, CA",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-enterprise-ai-agent-2027-start-at-tiktok-usds-joint-venture-4474047193",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Genentech",
+  "title": "2027 Summer Intern - Multimodal AI - Lab Automation  [Summer 2027 ✓]",
+  "loc": "South San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-multimodal-ai-lab-automation-at-genentech-4501058394",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Together AI",
+  "title": "Research Intern, Frontier Agents (Summer 2027)  [Summer 2027 ✓]",
+  "loc": "San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-08",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-frontier-agents-summer-2027-at-together-ai-4467896948",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Ancestry",
+  "title": "AI Discovery Co-Op - Agentic Personalization",
+  "loc": "Draper, UT",
+  "etype": "Internship",
+  "pub": "2026-12-10",
+  "url": "https://www.linkedin.com/jobs/view/ai-discovery-co-op-agentic-personalization-at-ancestry-4501052661",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Docusign",
   "title": "Agentic AI Engineer Intern",
   "loc": "San Francisco, CA",
@@ -1791,12 +1887,28 @@
  },
  {
   "src": "linkedin",
-  "company": "TikTok",
-  "title": "Software Engineer Intern (TikTok-Agentic Creation-Effect Platform) - 2027 Summer  [Summer 2027 ✓]",
-  "loc": "San Jose, CA",
+  "company": "Genentech",
+  "title": "2027 Summer Intern - Agentic AI | AI for Drug Discovery  [Summer 2027 ✓]",
+  "loc": "New York, NY",
   "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-tiktok-agentic-creation-effect-platform-2027-summer-at-tiktok-4497386560",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-agentic-ai-ai-for-drug-discovery-at-genentech-4501302597",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Samsung Research America (SRA)",
+  "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)  [Summer 2027 ✓]",
+  "loc": "Mountain View, CA",
+  "etype": "Internship",
+  "pub": "2026-12-09",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1823,33 +1935,33 @@
  },
  {
   "src": "linkedin",
-  "company": "Samsung Research America (SRA)",
-  "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)  [Summer 2027 ✓]",
-  "loc": "Mountain View, CA",
+  "company": "Microsoft",
+  "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+  "loc": "Redmond, WA",
   "etype": "Internship",
-  "pub": "2026-12-09",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ml-research-engineer-ai-agent-security-at-samsung-research-america-sra-4499315398",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-ai-safety-alignment-and-post-training-at-microsoft-4492928957",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - AI Coding Agents",
-  "loc": "Redmond, WA",
+  "company": "Idaho National Laboratory",
+  "title": "Large Language Models (LLM) Testing and Analysis Intern - Summer 2027  [Summer 2027 ✓]",
+  "loc": "Idaho Falls, ID",
   "etype": "Internship",
-  "pub": "2026-12-05",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-ai-coding-agents-at-microsoft-4491096076",
+  "pub": "2026-12-10",
+  "url": "https://www.linkedin.com/jobs/view/large-language-models-llm-testing-and-analysis-intern-summer-2027-at-idaho-national-laboratory-4498780765",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1882,22 +1994,6 @@
   "geo": "US",
   "dirs": [
    "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "TikTok",
-  "title": "Research Engineer Intern, Agentic Systems & AI Infrastructure (TikTok-Generalized Arch) - 2027 Summer  [Summer 2027 ✓]",
-  "loc": "Seattle, WA",
-  "etype": "Internship",
-  "pub": "2026-12-04",
-  "url": "https://www.linkedin.com/jobs/view/research-engineer-intern-agentic-systems-ai-infrastructure-tiktok-generalized-arch-2027-summer-at-tiktok-4497378945",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
   ],
   "start_hint": ""
  }

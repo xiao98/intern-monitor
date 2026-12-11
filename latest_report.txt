@@ -1,26 +1,38 @@
-实习监控 2026-12-10 · 新增 8 · 当前在挂命中 116 · 显示 8
+实习监控 2026-12-11 · 新增 15 · 当前在挂命中 122 · 显示 15
 
-🇫🇷 FRANCE  (3)
-[A] llm · Alphalyr ✨ — Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité  (Greater Paris Metropolitan Region · 发布 2026-12-10 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4500803345
-[A] llm · Schneider Electric — Stage – Time Series Foundation Models pour optimisation prédictive - H/F  (Rueil-Malmaison, Île-de-France, France · 发布 2026-12-10 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-time-series-foundation-models-pour-optimisation-pr%C3%A9dictive-h-f-at-schneider-electric-4500682763
-[B] llm · EDF — IA Générative & TAL pour la construction d'ontologies métiers F/H  (Chatou, Île-de-France, France · 发布 2026-12-10 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-pour-la-construction-d-ontologies-m%C3%A9tiers-f-h-at-edf-4498364609
+🇫🇷 FRANCE  (8)
+[A] agent · Camusat — Stagiaire Data et IA Agentique  (Paris, Île-de-France, France · 发布 2026-12-09 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stagiaire-data-et-ia-agentique-at-camusat-4497948541
+[A] agent · Centre Lasers Intenses et Applications — M2: agents IA pour l'analyse de données d'astronomie gamma (H/F)  (Annecy, Auvergne-Rhône-Alpes, France · 发布 2026-12-11 · [linkedin])
+    https://fr.linkedin.com/jobs/view/m2-agents-ia-pour-l-analyse-de-donn%C3%A9es-d-astronomie-gamma-h-f-at-centre-lasers-intenses-et-applications-4501080142
+[A] agent · Contact Immo DONZENAC-BRIVE-LARCHE — Agent immobilier/Agente immobilière  (Brive-la-Gaillarde, Nouvelle-Aquitaine, France · 发布 2026-12-05 · [linkedin])
+    https://www.linkedin.com/jobs/view/4498908155
+[A] agent · Schneider Electric — Stage – Optimisation du Routage des Agents d’Intelligence Artificielle - H/F  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-optimisation-du-routage-des-agents-d%E2%80%99intelligence-artificielle-h-f-at-schneider-electric-4500676837
+[A] llm · STMicroelectronics France — STAGE - Comparaison des VLMs et de la vision par ordinateur pour piloter un testeur physique - F/H  (Rousset, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-11 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-comparaison-des-vlms-et-de-la-vision-par-ordinateur-pour-piloter-un-testeur-physique-f-h-at-stmicroelectronics-france-4492711160
+[A] agent · Thales — STAGE - Ingénieur Conception et Intégration d'Agents IA pour Moteur IA - F/H  (Châtellerault, Nouvelle-Aquitaine, France · 发布 2026-12-06 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-conception-et-int%C3%A9gration-d-agents-ia-pour-moteur-ia-f-h-at-thales-4498987591
+[B] llm · EDF — Stage - Intégration de l'IA générative au service d'une équipe F/H  (Lyon, Auvergne-Rhône-Alpes, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-int%C3%A9gration-de-l-ia-g%C3%A9n%C3%A9rative-au-service-d-une-%C3%A9quipe-f-h-at-edf-4500856664
+[B] llm · Thales — STAGE - Ingénieur IA Générative appliquée aux Réseaux 4G/5G - F/H  (Gennevilliers, Île-de-France, France · 发布 2026-12-08 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-appliqu%C3%A9e-aux-r%C3%A9seaux-4g-5g-f-h-at-thales-4483719800
 
-🇪🇺 EUROPE  (1)
-[B] llm · NVIDIA — Deep Learning Algorithm Engineering Intern - 2027  (Poland, Warsaw, Poland, Remote · 发布 2026-12-10 · [nvidia])
-    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1
-
-🇺🇸 USA  (4)
-[A] agent · BioSpace — AI Intern, Enterprise Agent Development  (Piscataway, NJ · 发布 2026-12-10 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-intern-enterprise-agent-development-at-biospace-4500657364
-[A] agent · TikTok — Research Engineer Intern, Agentic Systems & AI Infrastructure (TikTok-Generalized Arch) - 2027 Summer [Summer 2027 ✓]  (Seattle, WA · 发布 2026-12-04 · [linkedin])
-    https://www.linkedin.com/jobs/view/research-engineer-intern-agentic-systems-ai-infrastructure-tiktok-generalized-arch-2027-summer-at-tiktok-4497378945
-[A] agent · TikTok — Software Engineer Intern (TikTok-Agentic Creation-Effect Platform) - 2027 Summer [Summer 2027 ✓]  (San Jose, CA · 发布 2026-12-04 · [linkedin])
-    https://www.linkedin.com/jobs/view/software-engineer-intern-tiktok-agentic-creation-effect-platform-2027-summer-at-tiktok-4497386560
-[A] llm · Toyota Research Institute — Robotics Intern, Post-Training and Continual Learning  (Los Altos, CA · 发布 2026-12-10 · [linkedin])
-    https://www.linkedin.com/jobs/view/robotics-intern-post-training-and-continual-learning-at-toyota-research-institute-4498343793
+🇺🇸 USA  (7)
+[A] agent · Ancestry — AI Discovery Co-Op - Agentic Personalization  (Draper, UT · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-discovery-co-op-agentic-personalization-at-ancestry-4501052661
+[A] agent · Genentech — 2027 Summer Intern - Agentic AI | AI for Drug Discovery [Summer 2027 ✓]  (New York, NY · 发布 2026-12-11 · [linkedin])
+    https://www.linkedin.com/jobs/view/2027-summer-intern-agentic-ai-ai-for-drug-discovery-at-genentech-4501302597
+[A] llm · Genentech — 2027 Summer Intern - Multimodal AI - Lab Automation [Summer 2027 ✓]  (South San Francisco, CA · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/2027-summer-intern-multimodal-ai-lab-automation-at-genentech-4501058394
+[A] llm · Idaho National Laboratory — Large Language Models (LLM) Testing and Analysis Intern - Summer 2027 [Summer 2027 ✓]  (Idaho Falls, ID · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/large-language-models-llm-testing-and-analysis-intern-summer-2027-at-idaho-national-laboratory-4498780765
+[A] llm · Microsoft — Research Intern - Compiler and Runtime Optimization of LLM Inference  (Mountain View, CA · 发布 2026-12-11 · [linkedin])
+    https://www.linkedin.com/jobs/view/research-intern-compiler-and-runtime-optimization-of-llm-inference-at-microsoft-4501365999
+[A] agent · NVIDIA — Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027 [Summer 2027 ✓]  (US, CA, Santa Clara · 发布 2026-12-11 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055
+[A] rl · Persona AI — Intern, Reinforcement Learning Engineer  (Pensacola, FL · 发布 2026-12-10 · [linkedin])
+    https://www.linkedin.com/jobs/view/intern-reinforcement-learning-engineer-at-persona-ai-4498380367
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
