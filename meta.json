@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T22:17:22+00:00",
- "raw": 10116,
- "hits": 122,
- "new": 15,
+ "generated_at": "2026-12-12T21:05:37+00:00",
+ "raw": 10093,
+ "hits": 125,
+ "new": 8,
  "fails": [
   "ashby/cursor:404",
   "greenhouse/xai:404",
