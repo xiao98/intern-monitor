@@ -1,13 +1,12 @@
 {
- "generated_at": "2026-12-12T21:05:37+00:00",
- "raw": 10093,
- "hits": 125,
- "new": 8,
+ "generated_at": "2026-12-13T20:18:34+00:00",
+ "raw": 10161,
+ "hits": 132,
+ "new": 3,
  "fails": [
   "ashby/cursor:404",
   "greenhouse/xai:404",
   "lever/aircall:404",
-  "linkedin:429",
   "watch/Inria SODA (Saclay, Varoquaux):-1",
   "watch/Inria Scool (Lille, Kaufmann/Maillard/Degenne):-1",
   "watch/Inria TAU (Saclay, Schoenauer/Charpiat/Videau):-1",

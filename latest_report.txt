@@ -1,25 +1,15 @@
-实习监控 2026-12-12 · 新增 8 · 当前在挂命中 125 · 显示 8
+实习监控 2026-12-13 · 新增 3 · 当前在挂命中 132 · 显示 3
 
-🇫🇷 FRANCE  (3)
-[A] agent · Stellantis — Stage : Mise en œuvre d'Agents IA  (Poissy, Île-de-France, France · 发布 2026-12-08 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-mise-en-%C5%93uvre-d-agents-ia-at-stellantis-4497444011
-[A] agent · Thales — STAGE - Ingénieur en intelligence artificielle Agentique F/H  (Rennes, Brittany, France · 发布 2026-12-08 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-en-intelligence-artificielle-agentique-f-h-at-thales-4484052731
-[A] llm · Thales — Stage – Ingénieur de recherche – Vers un modèle de fondation multimodal optique / SAR / IR pour l'observation de la Terre – (H/F)  (Cannes, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-10 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-de-recherche-%E2%80%93-vers-un-mod%C3%A8le-de-fondation-multimodal-optique-sar-ir-pour-l-observation-de-la-terre-%E2%80%93-h-f-at-thales-4483570148
+🇫🇷 FRANCE  (2)
+[A] agent · Dassault Systèmes — STAGE – Développeur IA - Agents et Données 3D (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-d%C3%A9veloppeur-ia-agents-et-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4464093123
+[B] llm · Renault Group — CS27 - Stage - BAC+5 - INGÉNIEUR IA GÉNÉRATIVE POUR LA VALIDATION DES SYSTÈMES ADAS (H/F)  (Guyancourt, Île-de-France, France · 发布 2026-12-11 · [linkedin])
+    https://fr.linkedin.com/jobs/view/cs27-stage-bac%2B5-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-pour-la-validation-des-syst%C3%A8mes-adas-h-f-at-renault-group-4500186124
 
-🇺🇸 USA  (5)
-[A] llm · Genentech — 2027 Summer Intern - Generative AI & Scientific Reasoning | AI for Biology Translation (AIBT) [Summer 2027 ✓]  (South San Francisco, CA · 发布 2026-12-12 · [linkedin])
-    https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-scientific-reasoning-ai-for-biology-translation-aibt-at-genentech-4501598013
-[A] llm/agent · Genentech — 2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design [Summer 2027 ✓]  (South San Francisco, CA · 发布 2026-12-11 · [linkedin])
-    https://www.linkedin.com/jobs/view/2027-summer-and-fall-intern-scientific-reasoning-agents-prescient-design-at-genentech-4501374880
-[A] agent · NVIDIA — Research Intern, AI Agent Evaluation and Generation - Summer 2027 [Summer 2027 ✓]  (Santa Clara, CA · 发布 2026-12-12 · [linkedin])
-    https://www.linkedin.com/jobs/view/research-intern-ai-agent-evaluation-and-generation-summer-2027-at-nvidia-4500541843
-[A] agent · Synopsys Inc — Summer 2027: Agentic AI for Design & Verification Intern [Summer 2027 ✓]  (Sunnyvale, CA · 发布 2026-12-12 · [linkedin])
-    https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-design-verification-intern-at-synopsys-inc-4501708544
-[A] agent · Teradata — Software Engineering Intern - Fabric Agentic Integration  (San Diego, CA · 发布 2026-12-12 · [linkedin])
-    https://www.linkedin.com/jobs/view/software-engineering-intern-fabric-agentic-integration-at-teradata-4492855439
+🇺🇸 USA  (1)
+[B] llm · Samsung Semiconductor — Intern, Generative AI Software Engineer  (San Diego, CA · 发布 2026-12-08 · [linkedin])
+    https://www.linkedin.com/jobs/view/intern-generative-ai-software-engineer-at-samsung-semiconductor-4496873469
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/Inria SODA (Saclay, Varoquaux):-1, watch/Inria Scool (Lille, Kaufmann/Maillard/Degenne):-1, watch/Inria TAU (Saclay, Schoenauer/Charpiat/Videau):-1, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/Inria SODA (Saclay, Varoquaux):-1, watch/Inria Scool (Lille, Kaufmann/Maillard/Degenne):-1, watch/Inria TAU (Saclay, Schoenauer/Charpiat/Videau):-1, watch/LIG GETALP Grenoble:404

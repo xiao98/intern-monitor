@@ -11436,5 +11436,26 @@
 "company": "Genentech",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/cs27-stage-bac%2B5-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-pour-la-validation-des-syst%C3%A8mes-adas-h-f-at-renault-group-4500186124": {
+"first_seen": "2026-12-13",
+"title": "CS27 - Stage - BAC+5 - INGÉNIEUR IA GÉNÉRATIVE POUR LA VALIDATION DES SYSTÈMES ADAS (H/F)",
+"company": "Renault Group",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-d%C3%A9veloppeur-ia-agents-et-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4464093123": {
+"first_seen": "2026-12-13",
+"title": "STAGE – Développeur IA - Agents et Données 3D (F/H)",
+"company": "Dassault Systèmes",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/intern-generative-ai-software-engineer-at-samsung-semiconductor-4496873469": {
+"first_seen": "2026-12-13",
+"title": "Intern, Generative AI Software Engineer",
+"company": "Samsung Semiconductor",
+"geo": "US",
+"tier": "B"
 }
 }
