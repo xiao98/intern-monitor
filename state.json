@@ -11457,5 +11457,61 @@
 "company": "Samsung Semiconductor",
 "geo": "US",
 "tier": "B"
+},
+"https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9": {
+"first_seen": "2026-12-14",
+"title": "Applied AI Intern - Warsaw 2027",
+"company": "snowflake",
+"geo": "EU",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-recherche-et-impl%C3%A9mentation-d%E2%80%99algorithmes-pour-des-probl%C3%A8mes-de-multi-agent-pathfinding-at-inrae-4501937918": {
+"first_seen": "2026-12-14",
+"title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
+"company": "INRAE",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-recherche-et-impl%C3%A9mentation-d%E2%80%99algorithmes-pour-des-probl%C3%A8mes-de-multi-agent-pathfinding-at-inrae-occitanie-toulouse-4501981317": {
+"first_seen": "2026-12-14",
+"title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
+"company": "INRAE Occitanie-Toulouse",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/internship-generative-ai-video-generation-at-idemia-public-security-4500255892": {
+"first_seen": "2026-12-14",
+"title": "Internship - Generative AI & Video Generation",
+"company": "IDEMIA Public Security",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/research-intern-frontier-agents-summer-2027-at-together-ai-4502227505": {
+"first_seen": "2026-12-14",
+"title": "Research Intern, Frontier Agents (Summer 2027)  [Summer 2027 ✓]",
+"company": "Together AI",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425": {
+"first_seen": "2026-12-14",
+"title": "Member of Technical Staff Intern, Post-Training",
+"company": "Warp Sciences",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/2027-summer-intern-aibt-cscoe-agentic-ai-for-drug-discovery-at-genentech-4502261181": {
+"first_seen": "2026-12-14",
+"title": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)  [Summer 2027 ✓]",
+"company": "Genentech",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/technology-genai-automation-intern-at-foot-locker-4500346454": {
+"first_seen": "2026-12-14",
+"title": "Technology, GenAI & Automation - Intern",
+"company": "Foot Locker",
+"geo": "US",
+"tier": "B"
 }
 }
