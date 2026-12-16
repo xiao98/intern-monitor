@@ -11562,5 +11562,26 @@
 "company": "Idaho National Laboratory",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/reinforcement-learning-research-engineer-internship-at-oceanwings-4503099770": {
+"first_seen": "2026-12-16",
+"title": "Reinforcement Learning Research Engineer Internship",
+"company": "OceanWings",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%94-ia-agentique-pour-la-conception-analogique-f-h-at-stmicroelectronics-france-4494624818": {
+"first_seen": "2026-12-16",
+"title": "STAGE — IA agentique pour la conception analogique F/H",
+"company": "STMicroelectronics France",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%E2%80%99exploration-en-generative-ai-h-f-at-veolia-4502656373": {
+"first_seen": "2026-12-16",
+"title": "Stage d’Exploration en Generative AI - H/F",
+"company": "Veolia",
+"geo": "FR",
+"tier": "B"
 }
 }
