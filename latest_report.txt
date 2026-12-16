@@ -1,27 +1,23 @@
-实习监控 2026-12-14 · 新增 8 · 当前在挂命中 119 · 显示 8
+实习监控 2026-12-16 · 新增 7 · 当前在挂命中 113 · 显示 7
 
-🇫🇷 FRANCE  (3)
-[A] diff · IDEMIA Public Security — Internship - Generative AI & Video Generation  (Courbevoie, Île-de-France, France · 发布 2026-12-09 · [linkedin])
-    https://fr.linkedin.com/jobs/view/internship-generative-ai-video-generation-at-idemia-public-security-4500255892
-[A] agent · INRAE — Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding  (Aubière, Auvergne-Rhône-Alpes, France · 发布 2026-12-14 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-recherche-et-impl%C3%A9mentation-d%E2%80%99algorithmes-pour-des-probl%C3%A8mes-de-multi-agent-pathfinding-at-inrae-4501937918
-[A] agent · INRAE Occitanie-Toulouse — Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding  (Auvergne-Rhône-Alpes, France · 发布 2026-12-14 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-recherche-et-impl%C3%A9mentation-d%E2%80%99algorithmes-pour-des-probl%C3%A8mes-de-multi-agent-pathfinding-at-inrae-occitanie-toulouse-4501981317
+🇫🇷 FRANCE  (4)
+[A] llm · CESI — Stage Détection et compréhension des changements en temps réel par VLM pour la mise à jour d’un jumeau numérique 3D EFFICIENCE AUNIRIQUE H/F  (Saint-Étienne-du-Rouvray, Normandy, France · 发布 2026-12-10 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9tection-et-compr%C3%A9hension-des-changements-en-temps-r%C3%A9el-par-vlm-pour-la-mise-%C3%A0-jour-d%E2%80%99un-jumeau-num%C3%A9rique-3d-efficience-aunirique-h-f-at-cesi-4500858867
+[A] llm · INRAE — Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations  (Castanet-Tolosan, Occitanie, France · 发布 2026-12-15 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-m2-simulation-sociale-par-llm-pour-la-mod%C3%A9lisation-des-comportements-des-acteurs-face-aux-risques-coupl%C3%A9s-feux-de-for%C3%AAt-inondations-at-inrae-4502651386
+[A] llm · INRAE Occitanie-Toulouse — Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations  (Occitanie, France · 发布 2026-12-15 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-m2-simulation-sociale-par-llm-pour-la-mod%C3%A9lisation-des-comportements-des-acteurs-face-aux-risques-coupl%C3%A9s-feux-de-for%C3%AAt-inondations-at-inrae-occitanie-toulouse-4502677694
+[A] agent · Synopsys Inc — Agentic AI for Model-Based Embedded Software Engineering Internship  (Biot, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-15 · [linkedin])
+    https://fr.linkedin.com/jobs/view/agentic-ai-for-model-based-embedded-software-engineering-internship-at-synopsys-inc-4502639824
 
-🇪🇺 EUROPE  (1)
-[B] llm/agent · snowflake — Applied AI Intern - Warsaw 2027  (PL-Warsaw-Lixa C · 发布 2026-12-14 · [ashby])
-    https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9
-
-🇺🇸 USA  (4)
-[A] agent · Genentech — 2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery) [Summer 2027 ✓]  (South San Francisco, CA · 发布 2026-12-14 · [linkedin])
-    https://www.linkedin.com/jobs/view/2027-summer-intern-aibt-cscoe-agentic-ai-for-drug-discovery-at-genentech-4502261181
-[A] agent · Together AI — Research Intern, Frontier Agents (Summer 2027) [Summer 2027 ✓]  (San Francisco, CA · 发布 2026-12-14 · [linkedin])
-    https://www.linkedin.com/jobs/view/research-intern-frontier-agents-summer-2027-at-together-ai-4502227505
-[A] llm · Warp Sciences — Member of Technical Staff Intern, Post-Training  (San Francisco Bay Area · 发布 2026-12-14 · [linkedin])
-    https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425
-[B] llm · Foot Locker — Technology, GenAI & Automation - Intern  (New York, NY · 发布 2026-12-14 · [linkedin])
-    https://www.linkedin.com/jobs/view/technology-genai-automation-intern-at-foot-locker-4500346454
+🇺🇸 USA  (3)
+[A] agent · Idaho National Laboratory — NSUF Agentic Workflow Development Intern - Summer 2027 [Summer 2027 ✓]  (Idaho Falls, ID · 发布 2026-12-15 · [linkedin])
+    https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4500369393
+[B] diff/llm · NVIDIA — Applied Physics ML Research Intern - Summer 2027 [Summer 2027 ✓]  (US, CA, Santa Clara · 发布 2026-12-15 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239
+[B] llm/agent · NVIDIA — Developer Relations Intern, Physical AI - Summer 2027 [Summer 2027 ✓]  (US, CA, Santa Clara · 发布 2026-12-15 · [nvidia])
+    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404, watch/LISN Paris-Saclay (stages):-1

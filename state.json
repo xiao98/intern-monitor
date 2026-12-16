@@ -11513,5 +11513,54 @@
 "company": "Foot Locker",
 "geo": "US",
 "tier": "B"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239": {
+"first_seen": "2026-12-16",
+"title": "Applied Physics ML Research Intern - Summer 2027  [Summer 2027 ✓]",
+"company": "NVIDIA",
+"geo": "US",
+"tier": "B"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603": {
+"first_seen": "2026-12-16",
+"title": "Developer Relations Intern, Physical AI - Summer 2027  [Summer 2027 ✓]",
+"company": "NVIDIA",
+"geo": "US",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-m2-simulation-sociale-par-llm-pour-la-mod%C3%A9lisation-des-comportements-des-acteurs-face-aux-risques-coupl%C3%A9s-feux-de-for%C3%AAt-inondations-at-inrae-occitanie-toulouse-4502677694": {
+"first_seen": "2026-12-16",
+"title": "Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations",
+"company": "INRAE Occitanie-Toulouse",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-m2-simulation-sociale-par-llm-pour-la-mod%C3%A9lisation-des-comportements-des-acteurs-face-aux-risques-coupl%C3%A9s-feux-de-for%C3%AAt-inondations-at-inrae-4502651386": {
+"first_seen": "2026-12-16",
+"title": "Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations",
+"company": "INRAE",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/agentic-ai-for-model-based-embedded-software-engineering-internship-at-synopsys-inc-4502639824": {
+"first_seen": "2026-12-16",
+"title": "Agentic AI for Model-Based Embedded Software Engineering Internship",
+"company": "Synopsys Inc",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9tection-et-compr%C3%A9hension-des-changements-en-temps-r%C3%A9el-par-vlm-pour-la-mise-%C3%A0-jour-d%E2%80%99un-jumeau-num%C3%A9rique-3d-efficience-aunirique-h-f-at-cesi-4500858867": {
+"first_seen": "2026-12-16",
+"title": "Stage Détection et compréhension des changements en temps réel par VLM pour la mise à jour d’un jumeau numérique 3D EFFICIENCE AUNIRIQUE H/F",
+"company": "CESI",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4500369393": {
+"first_seen": "2026-12-16",
+"title": "NSUF Agentic Workflow Development Intern - Summer 2027  [Summer 2027 ✓]",
+"company": "Idaho National Laboratory",
+"geo": "US",
+"tier": "A"
 }
 }
