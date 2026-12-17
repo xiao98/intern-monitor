@@ -11583,5 +11583,47 @@
 "company": "Veolia",
 "geo": "FR",
 "tier": "B"
+},
+"https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence": {
+"first_seen": "2026-12-17",
+"title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence  [Summer 2027 ✓]",
+"company": "Amazon",
+"geo": "US",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-ia-g%C3%A9n%C3%A9rative-%E2%80%93-chanel-europe-%E2%80%93-mars-2027-%E2%80%93-h-f-x-at-chanel-4502153428": {
+"first_seen": "2026-12-17",
+"title": "Stage – Assistant(e) IA Générative – CHANEL Europe – Mars 2027 – H/F/X",
+"company": "CHANEL",
+"geo": "FR",
+"tier": "B"
+},
+"https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-graduate-level-at-cobot-4503040131": {
+"first_seen": "2026-12-17",
+"title": "SWE Intern, Agentic Robotics - Graduate Level",
+"company": "Cobot",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-undergraduate-at-engradar-4503212982": {
+"first_seen": "2026-12-17",
+"title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+"company": "EngRadar",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-at-cobot-4503037219": {
+"first_seen": "2026-12-17",
+"title": "SWE Intern, Agentic Robotics - Rising Senior",
+"company": "Cobot",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-graduate-at-engradar-4503231163": {
+"first_seen": "2026-12-17",
+"title": "SWE Intern, Agentic Robotics - Graduate",
+"company": "EngRadar",
+"geo": "US",
+"tier": "A"
 }
 }

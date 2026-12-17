@@ -1,13 +1,21 @@
-实习监控 2026-12-16 · 新增 3 · 当前在挂命中 106 · 显示 3
+实习监控 2026-12-17 · 新增 6 · 当前在挂命中 106 · 显示 6
 
-🇫🇷 FRANCE  (3)
-[A] rl · OceanWings — Reinforcement Learning Research Engineer Internship  (Paris, Île-de-France, France · 发布 2026-12-16 · [linkedin])
-    https://fr.linkedin.com/jobs/view/reinforcement-learning-research-engineer-internship-at-oceanwings-4503099770
-[A] agent · STMicroelectronics France — STAGE — IA agentique pour la conception analogique F/H  (Crolles, Auvergne-Rhône-Alpes, France · 发布 2026-12-16 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%94-ia-agentique-pour-la-conception-analogique-f-h-at-stmicroelectronics-france-4494624818
-[B] llm · Veolia — Stage d’Exploration en Generative AI - H/F  (Aubervilliers, Île-de-France, France · 发布 2026-12-15 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%E2%80%99exploration-en-generative-ai-h-f-at-veolia-4502656373
+🇫🇷 FRANCE  (1)
+[B] llm · CHANEL — Stage – Assistant(e) IA Générative – CHANEL Europe – Mars 2027 – H/F/X  (Paris, Île-de-France, France · 发布 2026-12-16 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-ia-g%C3%A9n%C3%A9rative-%E2%80%93-chanel-europe-%E2%80%93-mars-2027-%E2%80%93-h-f-x-at-chanel-4502153428
+
+🇺🇸 USA  (5)
+[A] llm · Amazon — NLP Engineer Intern - Summer 2027, Artificial General Intelligence [Summer 2027 ✓]  (Boston, Massachusetts, USA · 发布 December 1 · [amazon])
+    https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence
+[A] agent · Cobot — SWE Intern, Agentic Robotics - Graduate Level  (Santa Clara, CA · 发布 2026-12-16 · [linkedin])
+    https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-graduate-level-at-cobot-4503040131
+[A] agent · Cobot — SWE Intern, Agentic Robotics - Rising Senior  (Santa Clara, CA · 发布 2026-12-16 · [linkedin])
+    https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-at-cobot-4503037219
+[A] agent · EngRadar — SWE Intern, Agentic Robotics - Graduate  (Santa Clara, CA · 发布 2026-12-16 · [linkedin])
+    https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-graduate-at-engradar-4503231163
+[A] agent · EngRadar — SWE Intern, Agentic Robotics - Rising Senior Undergraduate  (Santa Clara, CA · 发布 2026-12-16 · [linkedin])
+    https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-undergraduate-at-engradar-4503212982
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404, watch/LISN Paris-Saclay (stages):404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/Dauphine MILES open positions:503, watch/LIG GETALP Grenoble:404
