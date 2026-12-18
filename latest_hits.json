@@ -117,6 +117,23 @@
  },
  {
   "src": "ashby",
+  "company": "pika",
+  "title": "Growth Analytics Intern, Applied AI",
+  "loc": "Palo Alto HQ",
+  "etype": "FullTime",
+  "pub": "2026-12-18",
+  "url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
+  "desc": "Internship only · Creative & Growth · Palo Alto, CA on-site preferred, or remote in US time zones · 30–40 hrs/week preferred (15 hrs minimum) · Starting January 2027 (flexible length)\n\n\n\nAbout Pika\nPika is a creative AI company building video and image generation tools at the frontier of generative media, used by solo creators, marketing teams, and developers around the world. We ship constantly, which means there is always a fresh question in the data and a direct line from analysis to action.\n\n\n\nAbout the Role\nWe grow through paid ads, search, landing pages, and product launches, and each one leaves a trail in the numbers. Your job is to read that trail, figure out what is actually working, and recommend what we should do next.\n\nYou'll work directly with our Growth team alongside Creative, Product, and Engineering. Much of the team comes from creative and product backgrounds, so you'll bring the quantitative rigor. We expect end-to-end ownership: frame the question, pull and verify the data, run the analysis, make a clear recommendation, and track whether it worked.\n\nAI tools can accelerate parts of this work, but they can't replace judgment. We expect you to use tools like Claude and ChatGPT to move fast—and then apply your own scrutiny. No unverified AI output: if you share a number or recommendation, you've checked it, understand it, and stand behind it.\n\nAds run every day and launches move fast, so expect a regular cadence of performance reviews alongside quick-turn launch reads. We're flexible on hours and care most about output, as long as you have enough time each week to finish what you pick up while it still matters.\n\n\nWhat You'll Do\n\n - Measure growth ROI: Follow each ad and launch post from click to sign-up to paying user, calculate return across efforts, and recommend where budget should go next.\n\n - Diagnose ad performance: Separate the pull of the creative from the landing page it leads to, and from whether the product delivers on what the ad promised.\n\n - Study the market: Use public ad libraries, search data, and traffic estimates to see what is working for other AI video products and where we have gaps.\n\n - Improve discovery and conversion: Benchmark our landing pages, SEO, and visibility in AI assistants against the best in the category, then design and test targeted improvements.\n\n - Audit the numbers: Check whether A/B test math holds up, catch broken tracking or data bugs, and communicate how confident we should be in a result.\n\n - Automate repeat work: Build lightweight scripts and AI workflows that monitor campaigns and flag what needs human attention.\n\n - Make decisions easy: Turn your findings into short recaps with clear charts and concrete recommendations, and present them to the team.\n\n\nWhat We're Looking For\n\n - Strong quantitative foundation: Studying data science, statistics, math, computer science, economics, or another quantitative field (or equivalent hands-on experience).\n\n - High attention to detail: You verify the source, definition, and date range before sharing a number—and you've caught metrics that looked right but weren't. You can trace the user journey end to end to spot funnel leakage.\n\n - High ownership: You finish what you take on, flag issues early, and fix your own mistakes.\n\n - Critical AI judgment: You use AI tools daily and can explain and defend anything they helped you produce. You pressure-test results, separate signal from noise, and don't confuse correlation with causation.\n\n - Action-oriented thinking: You turn analysis into a prioritized plan—what to change in ads or web strategy, what to tackle first, and how to measure whether it worked.\n\n - Clear communication: You write crisply and can explain your reasoning and recommendations to teammates who won't read the underlying analysis.\n\n\nNice to Have\n\n - Hands-on experience with SQL and Python on real-world datasets\n\n - Experience with product or web analytics tools such as PostHog, Similarweb, or Google Analytics\n\n - Experience with Meta Ads, Google Ads, or A/B testing\n\n - Something you've built or grown yourself (an app, newsletter, channel, etc.)\n\n - A habit of making things with AI video or image tools\n\n\nWhat You'll Get\n\n - Real, high-stakes questions—your work will directly shape what we launch, how we launch it, and where we spend.\n\n - A seat next to the people building, launching, and marketing the product.\n\n - A front-row view of how one of the fastest-moving categories in AI grows.\n\n\nHow We Hire\n\n 1. A short intro call.\n\n 2. A short take-home project: analyze a product's web traffic using outside data and recommend how to improve it.\n\n 3. A walkthrough conversation covering your report and how you verified your numbers.\n\n\nHow to Apply\nSend your resume along with a few sentences about a time you questioned a number—and what you found.",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "llm"
+  ],
+  "start_hint": "0–40 hrs/week preferred (15 hrs minimum) · Starting January 2027 (flexible length)"
+ },
+ {
+  "src": "ashby",
   "company": "ramp",
   "title": "Applied Scientist Intern",
   "loc": "New York, NY (HQ), Remote",
@@ -288,23 +305,6 @@
  {
   "src": "greenhouse",
   "company": "waymo",
-  "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)   [Summer 2027 ✓]",
-  "loc": "Mountain View, California, United States, Mountain View (US-MTV-EMF680)",
-  "etype": "",
-  "pub": "2026-11-06",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds the brains of Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Implement, train, and evaluate generative models (such as diffusion models, flow matching, or autoregressive transformers) for video and physical world simulation.</li>\n<li>Experiment with unified 3D/4D and spatiotemporal representations that generalize across diverse scenes, vehicle platforms, and sensor modalities.</li>\n<li>Investigate conditioning, fine-tuning, or distillation methods to improve temporal consistency, physical realism, and inference speed for closed-loop simulation.</li>\n<li>Partner with mentors and researchers across Waymo and frontier AI labs at Google to adapt foundation world models and translate research prototypes into Waymo’s simulation pipeline.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently pursuing an MS or PhD in Computer Science, Machine Learning, Computer Vision, Robotics, or a related field.</li>\n<li>Solid background in deep learning and computer vision, with hands-on experience in modern generative modeling (e.g., diffusion models, flow matching, VAEs, or transformers).</li>\n<li>Strong coding skills in Python and practical experience training and debugging models in PyTorch or JAX.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Prior research or projects in video generation, world models, or generalized 3D/4D scene representations.</li>\n<li>Exposure to 3D computer vision, multi-view geometry, physical/geometric priors, or multimodal sensor data (Camera, LiDAR, Radar).</li>\n<li>Contributions to open-source projects or publications in ML, vision, or robotics venues (e.g., CVPR, ICCV, ECCV, NeurIPS, ICML).</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "diff",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "greenhouse",
-  "company": "waymo",
   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations  [Summer 2027 ✓]",
   "loc": "Mountain View, CA, USA, Mountain View (US-MTV-EMF680)",
   "etype": "",
@@ -315,22 +315,6 @@
   "geo": "US",
   "dirs": [
    "diff",
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "greenhouse",
-  "company": "waymo",
-  "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer  [Summer 2027 ✓]",
-  "loc": "San Francisco, CA, USA, San Francisco (US-SFO-MKT555)",
-  "etype": "",
-  "pub": "2026-09-22",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Train and fine-tune a large multi-task transformer over driving-log sequences, in JAX/Flax on TPUs - iterating on fine-tuning strategies, training data mixtures, and losses to improve evaluation quality for the hillclimbing workflow</li>\n<li>Design and run rigorous offline and end-to-end evaluations - PR-AUC, calibration quality, and metric sensitivity on real hillclimbing A/B runs - and build the dataset and evaluation pipelines needed to produce them</li>\n<li>Land production-quality code in a shared, high-traffic codebase, and communicate results through a design doc, team deep dives, and a final intern presentation, partnering with UEM Core, Data Science, and release-eval stakeholders</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently enrolled in an PhD or MS program in Computer Science, Machine Learning or a related field, returning to the program after the internship</li>\n<li>Hands-on experience training and evaluating deep learning models in a modern framework (JAX, PyTorch or TensorFlow), including building data pipelines, choosing losses, and debugging training runs</li>\n<li>Strong programming skills in C++/Python, plus a solid grounding in ML fundamentals: precision/recall trade-offs, class imbalance, evaluation metric selection, and rigorous experiment design</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Authorship of published papers in top-tier AI/ML, data mining, or computer vision conferences (e.g., NeurIPS, ICML, ICLR, KDD, CVPR, CoRL, SIGMOD, VLDB, ACL)</li>\n<li>Research or applied experience with transformer and sequence models, multi-task learning, transfer learning or domain adaptation, and parameter-efficient fine-tuning of large pretrained models</li>\n<li>Experience with JAX/Flax, distributed training on TPUs or GPUs, and large-scale data processing (MapReduce-style pipelines, SQL) for building training and evaluation datasets</li>\n<li>Familiarity with autonomous driving, robotics, or simulation; and/or with probability calibration, uncertainty quantification, importance sampling, active learning, or rare-event and imbalanced-data modeling</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
    "llm"
   ],
   "start_hint": ""
@@ -349,6 +333,23 @@
   "dirs": [
    "diff",
    "llm",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "greenhouse",
+  "company": "waymo",
+  "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)  [Summer 2027 ✓]",
+  "loc": "Mountain View, California, United States, Mountain View (US-MTV-EMF680)",
+  "etype": "",
+  "pub": "2026-11-06",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds the brains of Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Implement, train, and evaluate generative models (such as diffusion models, flow matching, or autoregressive transformers) for video and physical world simulation.</li>\n<li>Experiment with unified 3D/4D and spatiotemporal representations that generalize across diverse scenes, vehicle platforms, and sensor modalities.</li>\n<li>Investigate conditioning, fine-tuning, or distillation methods to improve temporal consistency, physical realism, and inference speed for closed-loop simulation.</li>\n<li>Partner with mentors and researchers across Waymo and frontier AI labs at Google to adapt foundation world models and translate research prototypes into Waymo’s simulation pipeline.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently pursuing an MS or PhD in Computer Science, Machine Learning, Computer Vision, Robotics, or a related field.</li>\n<li>Solid background in deep learning and computer vision, with hands-on experience in modern generative modeling (e.g., diffusion models, flow matching, VAEs, or transformers).</li>\n<li>Strong coding skills in Python and practical experience training and debugging models in PyTorch or JAX.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Prior research or projects in video generation, world models, or generalized 3D/4D scene representations.</li>\n<li>Exposure to 3D computer vision, multi-view geometry, physical/geometric priors, or multimodal sensor data (Camera, LiDAR, Radar).</li>\n<li>Contributions to open-source projects or publications in ML, vision, or robotics venues (e.g., CVPR, ICCV, ECCV, NeurIPS, ICML).</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
    "rl"
   ],
   "start_hint": ""
@@ -1140,6 +1141,22 @@
  },
  {
   "src": "linkedin",
+  "company": "Scaleway",
+  "title": "Stage - AI Engineer LLM - Paris - H/F",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-scaleway-4502909775",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Betclic Group",
   "title": "Stage - Applied Research in GenAI / NLP F/M",
   "loc": "Bordeaux, Nouvelle-Aquitaine, France",
@@ -1156,14 +1173,14 @@
  },
  {
   "src": "linkedin",
-  "company": "MANITOU Group",
-  "title": "Stagiaire Ingénieur IA générative (F/H)",
-  "loc": "Ancenis, Pays de la Loire, France",
+  "company": "Free",
+  "title": "Stage - AI Engineer LLM - Paris - H/F",
+  "loc": "Paris, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-f-h-at-manitou-group-4492452987",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-free-4502505551",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "llm"
@@ -1236,12 +1253,12 @@
  },
  {
   "src": "linkedin",
-  "company": "NAVAL GROUP",
-  "title": "STAGE - Développeur/se agents IA Open Lab - H/F",
-  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
+  "company": "SAP",
+  "title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
+  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
   "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-agents-ia-open-lab-h-f-at-naval-group-4474826763",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/internship-research-associate-privacy-aware-oversight-for-enterprise-ai-agents-m-f-at-sap-4486055933",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1268,6 +1285,72 @@
  },
  {
   "src": "linkedin",
+  "company": "IDEMIA Public Security",
+  "title": "Internship : Computer Vision - VLMs for fraud detection",
+  "loc": "Pontoise, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/internship-computer-vision-vlms-for-fraud-detection-at-idemia-public-security-4494439268",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Sopra Steria",
+  "title": "Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse",
+  "loc": "Colomiers, Occitanie, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-full-stack-ia-agentique-air-traffic-management-toulouse-at-sopra-steria-4503740153",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "NAVAL GROUP",
+  "title": "STAGE - Développeur/se agents IA Open Lab - H/F",
+  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-agents-ia-open-lab-h-f-at-naval-group-4474826763",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Ericsson",
+  "title": "Learning Coordination with Multi-Agent World Models for Physical AI - Internship",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/learning-coordination-with-multi-agent-world-models-for-physical-ai-internship-at-ericsson-4502449783",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "diff",
+   "agent",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "INRAE",
   "title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
   "loc": "Aubière, Auvergne-Rhône-Alpes, France",
@@ -1284,49 +1367,33 @@
  },
  {
   "src": "linkedin",
-  "company": "InterDigital, Inc.",
-  "title": "Intern, AI-Driven Energy-Aware Adaptive Video Streaming: From Client-Side Optimization to End-to-End Collaborative Reinforcement Learning",
-  "loc": "Greater Rennes Metropolitan Area",
+  "company": "CEA",
+  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
+  "loc": "Saclay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/intern-ai-driven-energy-aware-adaptive-video-streaming-from-client-side-optimization-to-end-to-end-collaborative-reinforcement-learning-at-interdigital-inc-4484253499",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Built Different",
+  "title": "Member of Technical Staff (RL Engineer)",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/member-of-technical-staff-rl-engineer-at-built-different-4503766651",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
    "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "SAP",
-  "title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/internship-research-associate-privacy-aware-oversight-for-enterprise-ai-agents-m-f-at-sap-4486055933",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "SAP",
-  "title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
-  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-charg%C3%A9-e-de-recherche-surveillance-des-donn%C3%A9es-de-vie-priv%C3%A9e-pour-les-agents-d-ia-f-h-at-sap-4486071605",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
   ],
   "start_hint": ""
  },
@@ -1348,34 +1415,49 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE – Ingénieur IA - Architecture d'agents LLM (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "company": "Veolia",
+  "title": "Stage d’Exploration en Generative AI - H/F",
+  "loc": "Aubervilliers, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-architecture-d-agents-llm-f-h-at-dassault-syst%C3%A8mes-4476341491",
+  "pub": "2026-12-15",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%E2%80%99exploration-en-generative-ai-h-f-at-veolia-4502656373",
   "desc": "",
-  "tier": "A",
+  "tier": "B",
   "geo": "FR",
   "dirs": [
-   "llm",
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "PwC France",
-  "title": "Stage - PPO - Janvier 2027 - F/H",
-  "loc": "Neuilly-sur-Seine, Île-de-France, France",
+  "company": "SOGECLAIR",
+  "title": "Stage Développement C++ & Intelligence Artificielle générative",
+  "loc": "Toulouse, Occitanie, France",
   "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ppo-janvier-2027-f-h-at-pwc-france-4479074651",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-c%2B%2B-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-sogeclair-4494631785",
   "desc": "",
-  "tier": "C",
+  "tier": "B",
   "geo": "FR",
   "dirs": [
-   "rl"
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Microsoft",
+  "title": "Research Intern - Agentic Data Memory",
+  "loc": "Redmond, WA",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-agentic-data-memory-at-microsoft-4479529037",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1397,12 +1479,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer Intern - Agentic AI | AI for Drug Discovery  [Summer 2027 ✓]",
-  "loc": "New York, NY",
+  "company": "Toyota Research Institute",
+  "title": "Accelerated Science Intern, Machine Learning/Agentic AI",
+  "loc": "Cambridge, MA",
   "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-agentic-ai-ai-for-drug-discovery-at-genentech-4501302597",
+  "pub": "2026-12-18",
+  "url": "https://www.linkedin.com/jobs/view/accelerated-science-intern-machine-learning-agentic-ai-at-toyota-research-institute-4502047938",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1413,81 +1495,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Synopsys Inc",
-  "title": "Summer 2027: Agentic AI for Design & Verification Intern  [Summer 2027 ✓]",
-  "loc": "Sunnyvale, CA",
+  "company": "National Laboratory of the Rockies",
+  "title": "Graduate Intern – Agentic SI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts",
+  "loc": "Golden, CO",
   "etype": "Internship",
-  "pub": "2026-12-12",
-  "url": "https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-design-verification-intern-at-synopsys-inc-4501708544",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/graduate-intern-%E2%80%93-agentic-si-driven-computational-synthesis-of-pgm-free-fuel-cell-catalysts-at-national-laboratory-of-the-rockies-4484103222",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Idaho National Laboratory",
-  "title": "Large Language Models (LLM) Testing and Analysis Intern - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Idaho Falls, ID",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://www.linkedin.com/jobs/view/large-language-models-llm-testing-and-analysis-intern-summer-2027-at-idaho-national-laboratory-4498780765",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "State Street",
-  "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-  "loc": "Quincy, MA",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineering-technology-intern-full-time-internship-jan-june-2027-at-state-street-4492066879",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Intuitive",
-  "title": "Reinforcement Learning Intern",
-  "loc": "Sunnyvale, CA",
-  "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/reinforcement-learning-intern-at-intuitive-4484715973",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-  "loc": "Mountain View, CA",
-  "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-compiler-and-runtime-optimization-of-llm-inference-at-microsoft-4501365999",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
   ],
   "start_hint": ""
  },
@@ -1509,49 +1527,17 @@
  },
  {
   "src": "linkedin",
-  "company": "EngRadar",
-  "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
-  "loc": "Santa Clara, CA",
+  "company": "Genentech",
+  "title": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)  [Summer 2027 ✓]",
+  "loc": "South San Francisco, CA",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-undergraduate-at-engradar-4503212982",
+  "pub": "2026-12-14",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-aibt-cscoe-agentic-ai-for-drug-discovery-at-genentech-4502261181",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Ancestry",
-  "title": "AI Discovery Co-Op - Agentic Personalization",
-  "loc": "Draper, UT",
-  "etype": "Internship",
-  "pub": "2026-12-10",
-  "url": "https://www.linkedin.com/jobs/view/ai-discovery-co-op-agentic-personalization-at-ancestry-4501052661",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Samsung Semiconductor",
-  "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
-  "loc": "San Jose, CA",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/intern-llm-inference-acceleration-architecture-moe-attention%E2%80%93ffn-disaggregation-at-samsung-semiconductor-4494794065",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
   ],
   "start_hint": ""
  },
@@ -1569,6 +1555,71 @@
   "dirs": [
    "diff",
    "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Toyota Research Institute",
+  "title": "Human Interactive Driving Research Intern, World Models",
+  "loc": "Los Altos, CA",
+  "etype": "Internship",
+  "pub": "2026-12-14",
+  "url": "https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-world-models-at-toyota-research-institute-4501918326",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Samsung Research America (SRA)",
+  "title": "2027 Summer Intern, Generative AI based Imaging and Video R&D  [Summer 2027 ✓]",
+  "loc": "Plano, TX",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-based-imaging-and-video-r-d-at-samsung-research-america-sra-4486310701",
+  "desc": "",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Warp Sciences",
+  "title": "Member of Technical Staff Intern, Post-Training",
+  "loc": "San Francisco Bay Area",
+  "etype": "Internship",
+  "pub": "2026-12-14",
+  "url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "State Street",
+  "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+  "loc": "Burlington, MA",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineering-technology-intern-full-time-internship-jan-june-2027-at-state-street-4492082278",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1606,12 +1657,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Cobot",
-  "title": "SWE Intern, Agentic Robotics - Rising Senior",
-  "loc": "Santa Clara, CA",
+  "company": "Armadin",
+  "title": "Summer 2027 Internship - Member of Technical Staff - Agent Systems  [Summer 2027 ✓]",
+  "loc": "Palo Alto, CA",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-rising-senior-at-cobot-4503037219",
+  "pub": "2026-12-13",
+  "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-member-of-technical-staff-agent-systems-at-armadin-4470941038",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1622,12 +1673,45 @@
  },
  {
   "src": "linkedin",
-  "company": "Armadin",
-  "title": "Summer 2027 Internship - Member of Technical Staff - Agent Systems  [Summer 2027 ✓]",
-  "loc": "Palo Alto, CA",
+  "company": "Foot Locker",
+  "title": "Technology, GenAI & Automation - Intern",
+  "loc": "New York, NY",
   "etype": "Internship",
-  "pub": "2026-12-13",
-  "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-member-of-technical-staff-agent-systems-at-armadin-4470941038",
+  "pub": "2026-12-14",
+  "url": "https://www.linkedin.com/jobs/view/technology-genai-automation-intern-at-foot-locker-4500346454",
+  "desc": "",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Genentech",
+  "title": "2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design  [Summer 2027 ✓]",
+  "loc": "South San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-11",
+  "url": "https://www.linkedin.com/jobs/view/2027-summer-and-fall-intern-scientific-reasoning-agents-prescient-design-at-genentech-4501374880",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Synopsys Inc",
+  "title": "Summer 2027: Agentic AI for Design & Verification Intern  [Summer 2027 ✓]",
+  "loc": "Sunnyvale, CA",
+  "etype": "Internship",
+  "pub": "2026-12-12",
+  "url": "https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-design-verification-intern-at-synopsys-inc-4501708544",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1654,39 +1738,6 @@
  },
  {
   "src": "linkedin",
-  "company": "EngRadar",
-  "title": "SWE Intern, Agentic Robotics - Graduate",
-  "loc": "Santa Clara, CA",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/swe-intern-agentic-robotics-graduate-at-engradar-4503231163",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design  [Summer 2027 ✓]",
-  "loc": "South San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-and-fall-intern-scientific-reasoning-agents-prescient-design-at-genentech-4501374880",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Idaho National Laboratory",
   "title": "NSUF Agentic Workflow Development Intern - Summer 2027  [Summer 2027 ✓]",
   "loc": "Idaho Falls, ID",
@@ -1703,28 +1754,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)  [Summer 2027 ✓]",
-  "loc": "South San Francisco, CA",
+  "company": "Samsung Semiconductor",
+  "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
+  "loc": "San Jose, CA",
   "etype": "Internship",
-  "pub": "2026-12-14",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-aibt-cscoe-agentic-ai-for-drug-discovery-at-genentech-4502261181",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer Intern - Generative AI & Scientific Reasoning | AI for Biology Translation (AIBT)  [Summer 2027 ✓]",
-  "loc": "South San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-12",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-generative-ai-scientific-reasoning-ai-for-biology-translation-aibt-at-genentech-4501598013",
+  "pub": "2026-12-16",
+  "url": "https://www.linkedin.com/jobs/view/intern-llm-inference-acceleration-architecture-moe-attention%E2%80%93ffn-disaggregation-at-samsung-semiconductor-4494794065",
   "desc": "",
   "tier": "A",
   "geo": "US",
