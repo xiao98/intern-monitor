@@ -11695,5 +11695,47 @@
 "company": "State Street",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-logiciel-ia-g%C3%A9n%C3%A9rative-h-f-at-euris-4501891976": {
+"first_seen": "2026-12-19",
+"title": "STAGE INGÉNIEUR DÉVELOPPEMENT LOGICIEL & IA GÉNÉRATIVE (H/F)",
+"company": "Euris",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-agentique-%E2%80%93-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-mod%C3%A9lisation-d-affordances-par-des-ontologies-h-f-%E2%80%93-6-mois-at-thales-4504302343": {
+"first_seen": "2026-12-19",
+"title": "STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-agentique-en-mammographie-at-ge-healthcare-4504165590": {
+"first_seen": "2026-12-19",
+"title": "Stage - IA agentique en mammographie",
+"company": "GE HealthCare",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-simulation-multi-agents-pour-l-%C3%A9valuation-de-monte-carlo-et-l%E2%80%99entra%C3%AEnement-rl-%C3%A0-large-%C3%A9chelle-h-f-%E2%80%93-6-mois-at-thales-4504186982": {
+"first_seen": "2026-12-19",
+"title": "STAGE – Ingénieur en intelligence artificielle – Simulation multi-agents pour l'évaluation de monte-carlo et l’entraînement RL à large échelle (H/F) – 6 mois",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-g%C3%A9n%C3%A9rative-%E2%80%93-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l%E2%80%99exploitation-de-donn%C3%A9es-multi-modales-h-f-%E2%80%93-6-mois-at-thales-4504189893": {
+"first_seen": "2026-12-19",
+"title": "STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-mod%C3%A8le-de-type-vision-language-action-vla-capable-de-piloter-la-navigation-d%E2%80%99un-robot-terrestre-%C3%A0-partir-d%E2%80%99une-vue-a%C3%A9rienne-h-f-%E2%80%93-6-mois-at-thales-4504195529": {
+"first_seen": "2026-12-19",
+"title": "STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois",
+"company": "Thales",
+"geo": "FR",
+"tier": "A"
 }
 }

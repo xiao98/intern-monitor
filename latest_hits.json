@@ -201,22 +201,6 @@
  },
  {
   "src": "greenhouse",
-  "company": "datadog",
-  "title": "Applied Science Intern",
-  "loc": "Paris, France, Paris",
-  "etype": "",
-  "pub": "2026-09-08",
-  "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-  "desc": "<p>As an Applied Science Intern, you will join a cross-functional team of engineers and applied scientists building AI-powered features within the Datadog platform. You will contribute to both existing and new products by improving machine learning models, developing new AI capabilities, and helping bring research into production. Working closely with engineering and product partners, you'll gain hands-on experience deploying AI systems at scale while strengthening your product mindset, collaboration, and communication skills. You'll also have opportunities to contribute to cutting-edge research that directly powers customer-facing features.</p>\n<p>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</p>\n<p>&nbsp;</p>\n<p><strong>What You’ll Do:</strong></p>\n<ul>\n<li>Design solutions for AI use cases by researching and benchmarking state-of-the-art models to identify the best approach</li>\n<li>Build highly scalable product features using generative AI, machine learning algorithms, and statistical techniques</li>\n<li>Contribute to the development, deployment, monitoring, and maintenance of production AI models, services, and infrastructure</li>\n<li>Explore, analyze, and derive insights from the large-scale observability data flowing through Datadog systems</li>\n<li>Participate in technical knowledge sharing by presenting recent academic research and investigating emerging model architectures to improve existing and future products</li>\n<li>Collaborate with engineering and product teams to productionize AI solutions and deliver customer-facing features</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>Who You Are:</strong></p>\n<ul>\n<li>You will graduate in<strong> 2027 </strong>with a degree in Machine Learning, Artificial Intelligence, Statistics, Computer Science, or a related field</li>\n<li>You have experience building machine learning models through coursework, research, internships, or personal projects</li>\n<li>You have strong programming skills and are eager to learn new languages and technologies</li>\n<li>You communicate complex technical concepts clearly to both technical and non-technical audiences</li>\n<li>You have a strong interest in artificial intelligence, machine learning, and data-driven product development</li>\n<li>Available to complete a 6-month internship beginning in<strong> </strong>February, March, April, May, or June 2027 (we are unable to accommodate internships starting at any other time)</li>\n</ul>\n<p>Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply.</p>\n<p>&nbsp;</p>\n<p><strong>Benefits and Growth:</strong></p>\n<ul>\n<li>Work on meaningful technical challenges alongside engineers across the globe</li>\n<li>Participate in mentorship and buddy programs designed to support learning and development</li>\n<li>Join an in-person intern cohort, attend company social events, and engage with Datadog Community Guilds and employee resource groups throughout the internship</li>\n<li>Receive relocation support and travel benefits where applicable</li>\n<li>Enjoy office perks including snacks, drinks, and catered lunches on Monday, Wednesday, and Friday</li>\n</ul>\n<p><em>Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.</em></p>\n<p>&nbsp;</p>\n<p><strong>Please ensure that you submit your CV/resume in English. </strong><strong>If possible, please apply using your personal email address instead of your university email address.</strong></p>\n<p>Students can sign up for a <a href=\"https://www.datadoghq.com/blog/datadog-github-student-developer-pack/\">free Datadog Pro account</a> to learn more about our platform and products.</p>\n<p style=\"color: white;\">#LI-Hybrid</p><div class=\"content-conclusion\"><hr>\n<p><strong>About Datadog:&nbsp;</strong></p>\n<p>Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on <a href=\"https://www.instagram.com/datadoghq/?hl=en\" target=\"_blank\">Instagram</a>, <a href=\"https://www.linkedin.com/company/datadog\" target=\"_blank\">LinkedIn,</a> and <a href=\"https://learn.datadoghq.com/\" target=\"_blank\">Datadog Learning Center. </a></p>\n<hr>\n<p data-renderer-start-pos=\"215\"><strong data-renderer-mark=\"true\">Equal Opportunity at Datadog:</strong></p>\n<p>Datadog is proud to offer <a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\" target=\"_blank\">equal employment opportunity</a> to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our <a href=\"https://www.datadoghq.com/legal/candidate-legal-notices/\" target=\"_blank\">Candidate Legal Notices</a> for your reference.&nbsp;</p>\n<p>Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform\" target=\"_blank\">this form</a>. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp;</p>\n<p data-renderer-start-pos=\"662\"><strong data-renderer-mark=\"true\">Privacy and AI Guidelines:</strong></p>\n<p data-renderer-start-pos=\"662\">Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp;<a class=\"c-link\" href=\"https://www.datadoghq.com/legal/applicant-candidate-privacy/\" target=\"_blank\" data-stringify-link=\"https://www.datadoghq.com/legal/applicant-candidate-privacy/\" data-sk=\"tooltip_parent\">Applicant and Candidate Privacy Notice</a>. For information on our AI policy, please visit <a href=\"https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/\" target=\"_blank\">Interviewing at Datadog AI Guidelines</a>.</p></div>",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": "<li>You will graduate in<strong> 2027 </strong>with a degree in Machine Learning, Artificial Inte"
- },
- {
-  "src": "greenhouse",
   "company": "scaleai",
   "title": "Machine Learning Research Intern (Summer 2027)  [Summer 2027 ✓]",
   "loc": "New York, NY; San Francisco, CA, San Francisco, CA",
@@ -1141,76 +1125,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Scaleway",
-  "title": "Stage - AI Engineer LLM - Paris - H/F",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-scaleway-4502909775",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Betclic Group",
   "title": "Stage - Applied Research in GenAI / NLP F/M",
   "loc": "Bordeaux, Nouvelle-Aquitaine, France",
   "etype": "Internship",
   "pub": "2026-12-13",
   "url": "https://fr.linkedin.com/jobs/view/stage-applied-research-in-genai-nlp-f-m-at-betclic-group-4477869517",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Free",
-  "title": "Stage - AI Engineer LLM - Paris - H/F",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-free-4502505551",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Stellantis",
-  "title": "Stage : Application de l'IA générative à l'automatisation des tests xIL",
-  "loc": "Poissy, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-application-de-l-ia-g%C3%A9n%C3%A9rative-%C3%A0-l-automatisation-des-tests-xil-at-stellantis-4485007360",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-13",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-e-r-d-en-intelligence-artificielle-llm-deep-learning-f-h-at-dassault-syst%C3%A8mes-4477838300",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1237,6 +1157,38 @@
  },
  {
   "src": "linkedin",
+  "company": "Scaleway",
+  "title": "Stage - AI Engineer LLM - Paris - H/F",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-scaleway-4502909775",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Free",
+  "title": "Stage - AI Engineer LLM - Paris - H/F",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-llm-paris-h-f-at-free-4502505551",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "GetVocal AI",
   "title": "AI Agent Engineer Intern (Internship)",
   "loc": "Paris, Île-de-France, France",
@@ -1248,6 +1200,102 @@
   "geo": "FR",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ChapsVision",
+  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Dassault Systèmes",
+  "title": "STAGE - Ingénieur IA - Assistants et Plateforme Agentique (F/H)",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-assistants-et-plateforme-agentique-f-h-at-dassault-syst%C3%A8mes-4479501746",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "CEA",
+  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
+  "loc": "Saclay, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Euris",
+  "title": "STAGE INGÉNIEUR DÉVELOPPEMENT LOGICIEL & IA GÉNÉRATIVE (H/F)",
+  "loc": "Boulogne-Billancourt, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-logiciel-ia-g%C3%A9n%C3%A9rative-h-f-at-euris-4501891976",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Siemens",
+  "title": "Stage - Développement d'agents et chatbots pour l'optimisation des processus supports F/H",
+  "loc": "Châtillon, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-12",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d-agents-et-chatbots-pour-l-optimisation-des-processus-supports-f-h-at-siemens-4484536746",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Stellantis",
+  "title": "Stage : Application de l'IA générative à l'automatisation des tests xIL",
+  "loc": "Poissy, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/stage-application-de-l-ia-g%C3%A9n%C3%A9rative-%C3%A0-l-automatisation-des-tests-xil-at-stellantis-4485007360",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1269,6 +1317,22 @@
  },
  {
   "src": "linkedin",
+  "company": "BASSETTI Group",
+  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "INRAE",
   "title": "Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations",
   "loc": "Castanet-Tolosan, Occitanie, France",
@@ -1280,6 +1344,39 @@
   "geo": "FR",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "AMIAD - French Agency for AI in Defence",
+  "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
+  "loc": "Bruz, Brittany, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-agentique-%E2%80%93-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-mod%C3%A9lisation-d-affordances-par-des-ontologies-h-f-%E2%80%93-6-mois-at-thales-4504302343",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1317,12 +1414,12 @@
  },
  {
   "src": "linkedin",
-  "company": "NAVAL GROUP",
-  "title": "STAGE - Développeur/se agents IA Open Lab - H/F",
-  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
+  "company": "GE HealthCare",
+  "title": "Stage - IA agentique en mammographie",
+  "loc": "Buc, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-agents-ia-open-lab-h-f-at-naval-group-4474826763",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-agentique-en-mammographie-at-ge-healthcare-4504165590",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1351,6 +1448,23 @@
  },
  {
   "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en intelligence artificielle – Simulation multi-agents pour l'évaluation de monte-carlo et l’entraînement RL à large échelle (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-simulation-multi-agents-pour-l-%C3%A9valuation-de-monte-carlo-et-l%E2%80%99entra%C3%AEnement-rl-%C3%A0-large-%C3%A9chelle-h-f-%E2%80%93-6-mois-at-thales-4504186982",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "INRAE",
   "title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
   "loc": "Aubière, Auvergne-Rhône-Alpes, France",
@@ -1362,22 +1476,6 @@
   "geo": "FR",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "CEA",
-  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
-  "loc": "Saclay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
   ],
   "start_hint": ""
  },
@@ -1415,14 +1513,30 @@
  },
  {
   "src": "linkedin",
-  "company": "Veolia",
-  "title": "Stage d’Exploration en Generative AI - H/F",
-  "loc": "Aubervilliers, Île-de-France, France",
+  "company": "Valeo",
+  "title": "Stage de Recherche : IA Agentique & Compression de Modèles Edge AI (F/H)",
+  "loc": "Créteil, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-15",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%E2%80%99exploration-en-generative-ai-h-f-at-veolia-4502656373",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-ia-agentique-compression-de-mod%C3%A8les-edge-ai-f-h-at-valeo-4495538630",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-g%C3%A9n%C3%A9rative-%E2%80%93-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l%E2%80%99exploitation-de-donn%C3%A9es-multi-modales-h-f-%E2%80%93-6-mois-at-thales-4504189893",
+  "desc": "",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "llm"
@@ -1431,17 +1545,49 @@
  },
  {
   "src": "linkedin",
-  "company": "SOGECLAIR",
-  "title": "Stage Développement C++ & Intelligence Artificielle générative",
-  "loc": "Toulouse, Occitanie, France",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-c%2B%2B-intelligence-artificielle-g%C3%A9n%C3%A9rative-at-sogeclair-4494631785",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-mod%C3%A8le-de-type-vision-language-action-vla-capable-de-piloter-la-navigation-d%E2%80%99un-robot-terrestre-%C3%A0-partir-d%E2%80%99une-vue-a%C3%A9rienne-h-f-%E2%80%93-6-mois-at-thales-4504195529",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "addactis",
+  "title": "STAGE M1/M2 – Agents IA & Actuariat – Tassin – F/H",
+  "loc": "Tassin-la-Demi-Lune, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-m1-m2-%E2%80%93-agents-ia-actuariat-%E2%80%93-tassin-%E2%80%93-f-h-at-addactis-4495817167",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "CHANEL",
+  "title": "Stage - Assistant IA & Agentic pour l’Employee Experience - Parfums Beauté - F/H/X - Mars 2027",
+  "loc": "Neuilly-sur-Seine, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-ia-agentic-pour-l%E2%80%99employee-experience-parfums-beaut%C3%A9-f-h-x-mars-2027-at-chanel-4486074145",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1495,12 +1641,12 @@
  },
  {
   "src": "linkedin",
-  "company": "National Laboratory of the Rockies",
-  "title": "Graduate Intern – Agentic SI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts",
-  "loc": "Golden, CO",
+  "company": "Idaho National Laboratory",
+  "title": "NSUF Agentic Workflow Development Intern - Summer 2027  [Summer 2027 ✓]",
+  "loc": "Idaho Falls, ID",
   "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/graduate-intern-%E2%80%93-agentic-si-driven-computational-synthesis-of-pgm-free-fuel-cell-catalysts-at-national-laboratory-of-the-rockies-4484103222",
+  "pub": "2026-12-15",
+  "url": "https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4500369393",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1593,60 +1739,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Warp Sciences",
-  "title": "Member of Technical Staff Intern, Post-Training",
-  "loc": "San Francisco Bay Area",
-  "etype": "Internship",
-  "pub": "2026-12-14",
-  "url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "State Street",
   "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
   "loc": "Burlington, MA",
   "etype": "Internship",
   "pub": "2026-12-17",
   "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineering-technology-intern-full-time-internship-jan-june-2027-at-state-street-4492082278",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Teradata",
-  "title": "Agentic AI Intern",
-  "loc": "San Diego, CA",
-  "etype": "Internship",
-  "pub": "2026-12-12",
-  "url": "https://www.linkedin.com/jobs/view/agentic-ai-intern-at-teradata-4492859341",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Teradata",
-  "title": "Software Engineering Intern - Fabric Agentic Integration",
-  "loc": "San Diego, CA",
-  "etype": "Internship",
-  "pub": "2026-12-12",
-  "url": "https://www.linkedin.com/jobs/view/software-engineering-intern-fabric-agentic-integration-at-teradata-4492855439",
   "desc": "",
   "tier": "A",
   "geo": "US",
@@ -1673,34 +1771,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Foot Locker",
-  "title": "Technology, GenAI & Automation - Intern",
-  "loc": "New York, NY",
+  "company": "Warp Sciences",
+  "title": "Member of Technical Staff Intern, Post-Training",
+  "loc": "San Francisco Bay Area",
   "etype": "Internship",
   "pub": "2026-12-14",
-  "url": "https://www.linkedin.com/jobs/view/technology-genai-automation-intern-at-foot-locker-4500346454",
-  "desc": "",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design  [Summer 2027 ✓]",
-  "loc": "South San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-11",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-and-fall-intern-scientific-reasoning-agents-prescient-design-at-genentech-4501374880",
+  "url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "llm",
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1722,38 +1803,6 @@
  },
  {
   "src": "linkedin",
-  "company": "NVIDIA",
-  "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Santa Clara, CA",
-  "etype": "Internship",
-  "pub": "2026-12-12",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-ai-agent-evaluation-and-generation-summer-2027-at-nvidia-4500541843",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Idaho National Laboratory",
-  "title": "NSUF Agentic Workflow Development Intern - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Idaho Falls, ID",
-  "etype": "Internship",
-  "pub": "2026-12-15",
-  "url": "https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4500369393",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Samsung Semiconductor",
   "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
   "loc": "San Jose, CA",
@@ -1765,6 +1814,22 @@
   "geo": "US",
   "dirs": [
    "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "William Blair",
+  "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027  [Summer 2027 ✓]",
+  "loc": "Chicago, IL",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://www.linkedin.com/jobs/view/working-in-technology-wit-agentic-ai-development-summer-2027-at-william-blair-4468928830",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  }
