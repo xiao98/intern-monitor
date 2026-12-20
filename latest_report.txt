@@ -1,19 +1,13 @@
-实习监控 2026-12-19 · 新增 6 · 当前在挂命中 112 · 显示 6
+实习监控 2026-12-20 · 新增 2 · 当前在挂命中 107 · 显示 2
 
-🇫🇷 FRANCE  (6)
-[A] agent · GE HealthCare — Stage - IA agentique en mammographie  (Buc, Île-de-France, France · 发布 2026-12-18 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-agentique-en-mammographie-at-ge-healthcare-4504165590
-[A] llm/agent · Thales — STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois  (Palaiseau, Île-de-France, France · 发布 2026-12-19 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-agentique-%E2%80%93-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-mod%C3%A9lisation-d-affordances-par-des-ontologies-h-f-%E2%80%93-6-mois-at-thales-4504302343
-[A] llm · Thales — STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois  (Palaiseau, Île-de-France, France · 发布 2026-12-19 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-g%C3%A9n%C3%A9rative-%E2%80%93-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l%E2%80%99exploitation-de-donn%C3%A9es-multi-modales-h-f-%E2%80%93-6-mois-at-thales-4504189893
-[A] llm · Thales — STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois  (Palaiseau, Île-de-France, France · 发布 2026-12-19 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-mod%C3%A8le-de-type-vision-language-action-vla-capable-de-piloter-la-navigation-d%E2%80%99un-robot-terrestre-%C3%A0-partir-d%E2%80%99une-vue-a%C3%A9rienne-h-f-%E2%80%93-6-mois-at-thales-4504195529
-[A] agent/rl · Thales — STAGE – Ingénieur en intelligence artificielle – Simulation multi-agents pour l'évaluation de monte-carlo et l’entraînement RL à large échelle (H/F) – 6 mois  (Palaiseau, Île-de-France, France · 发布 2026-12-19 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-simulation-multi-agents-pour-l-%C3%A9valuation-de-monte-carlo-et-l%E2%80%99entra%C3%AEnement-rl-%C3%A0-large-%C3%A9chelle-h-f-%E2%80%93-6-mois-at-thales-4504186982
-[B] llm · Euris — STAGE INGÉNIEUR DÉVELOPPEMENT LOGICIEL & IA GÉNÉRATIVE (H/F)  (Boulogne-Billancourt, Île-de-France, France · 发布 2026-12-16 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-logiciel-ia-g%C3%A9n%C3%A9rative-h-f-at-euris-4501891976
+🇫🇷 FRANCE  (1)
+[B] llm · Dassault Systèmes — STAGE – Ingénieur IA Générative & Sémantisation de données 3D (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-16 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-s%C3%A9mantisation-de-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4502792825
+
+🇺🇸 USA  (1)
+[A] agent · Calpion Inc. — AI Engineering Intern (Python & Agentic AI)  (Addison, TX · 发布 2026-12-19 · [linkedin])
+    https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4504379257
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404

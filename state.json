@@ -11737,5 +11737,19 @@
 "company": "Thales",
 "geo": "FR",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-s%C3%A9mantisation-de-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4502792825": {
+"first_seen": "2026-12-20",
+"title": "STAGE – Ingénieur IA Générative & Sémantisation de données 3D (F/H)",
+"company": "Dassault Systèmes",
+"geo": "FR",
+"tier": "B"
+},
+"https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4504379257": {
+"first_seen": "2026-12-20",
+"title": "AI Engineering Intern (Python & Agentic AI)",
+"company": "Calpion Inc.",
+"geo": "US",
+"tier": "A"
 }
 }
