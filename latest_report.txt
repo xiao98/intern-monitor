@@ -1,13 +1,15 @@
-实习监控 2026-12-20 · 新增 2 · 当前在挂命中 107 · 显示 2
+实习监控 2026-12-21 · 新增 3 · 当前在挂命中 110 · 显示 3
 
-🇫🇷 FRANCE  (1)
-[B] llm · Dassault Systèmes — STAGE – Ingénieur IA Générative & Sémantisation de données 3D (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-16 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-s%C3%A9mantisation-de-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4502792825
+🇫🇷 FRANCE  (2)
+[A] llm · MANITOU Group — Stagiaire Perception 3D par IA Multimodale pour Engins Off-Road  (Ancenis, Pays de la Loire, France · 发布 2026-12-21 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stagiaire-perception-3d-par-ia-multimodale-pour-engins-off-road-at-manitou-group-4504582469
+[C] llm · ALTEN — Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-21 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-syst%C3%A8me-de-transport-intelligent-at-alten-4503651755
 
 🇺🇸 USA  (1)
-[A] agent · Calpion Inc. — AI Engineering Intern (Python & Agentic AI)  (Addison, TX · 发布 2026-12-19 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4504379257
+[A] llm · Toyota Research Institute — Automated Driving Advanced Development Intern, Pre-training and Interpretability  (Los Altos, CA · 发布 2026-12-19 · [linkedin])
+    https://www.linkedin.com/jobs/view/automated-driving-advanced-development-intern-pre-training-and-interpretability-at-toyota-research-institute-4495753575
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/Dauphine IASD/MILES stages (Allauzen):-1, watch/LIG GETALP Grenoble:404

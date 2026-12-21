@@ -290,14 +290,15 @@
   "src": "greenhouse",
   "company": "waymo",
   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations  [Summer 2027 ✓]",
-  "loc": "San Francisco, CA, USA, San Francisco (US-SFO-MKT555)",
+  "loc": "Mountain View, CA, USA, Mountain View (US-MTV-EMF680)",
   "etype": "",
-  "pub": "2026-10-23",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>The team for this role will be:</p>\n<p>Driver Refinement Foundations</p>\n<p>Description:</p>\n<p>The team is accountable for providing the common, consistent framework (and enabling expertise) for post-training and heuristic hill climbing across the entire Planner organization. We build fundamental platforms to assist Waymo engineers in delivering driving behavior improvements using data-driven and heuristic methods.</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Mine and curate dataset samples from large corpus of driving data</li>\n<li>Leverage large language models and world foundation models for reasoning, decision making and multi-modality generation</li>\n<li>Design and implement robust data generation pipelines for data generation</li>\n<li>Design and evaluate experiments for model training</li>\n<li>Designing robust data generation pipelines for model training</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field</li>\n<li>You have strong problem solving and programming skills in Python and/or C++</li>\n<li>Good understanding of Jax/Pytorch</li>\n<li>Experience in model evaluation and understanding metrics</li>\n<li>Experience in strong software engineering principles</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Some understanding of SQL is preferred, not required</li>\n<li>Previous Internship experience</li>\n<li>PhD preferred</li>\n</ul>\n<h4><strong>General Perks</strong></h4>\n<ul>\n<li>Help solve challenging problems with a direct impact on the company</li>\n<li>Competitive compensation packages with a housing/relocation bonus (if applicable)</li>\n<li>Medical, dental, and vision insurance</li>\n<li>Fun intern events and networking opportunities</li>\n</ul>\n<h4><strong>Onsite Perks</strong></h4>\n<ul>\n<li>Free breakfast, lunch, dinner, and snacks&nbsp;</li>\n<li>Free access to Google shuttles</li>\n<li>Onsite gym</li>\n</ul>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
+  "pub": "2026-10-01",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>The subteam for this role will be:</p>\n<p>Driver Refinement foundations - The team is accountable for providing the common, consistent framework (and enabling expertise) for post-training and heuristic hill climbing across the entire Planner organization. We build fundamental platforms, including the Data Flywheel and the Reasoning platform, to assist Waymo engineers in delivering driving behavior improvements using data-driven and heuristic methods.</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Mine and curate dataset samples from large corpus of driving data</li>\n<li>Leverage large language models and world foundation models for reasoning, decision making and multi-modality generation</li>\n<li>Optimize Multimodal generative models using RLFT. Explore Reward modeling</li>\n<li>Design and implement Evaluation metrics and iterate on improvements</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field</li>\n<li>You have strong problem solving and programming skills in Python and/or C++</li>\n<li>Good understanding of Jax/Pytorch</li>\n<li>Experience in model evaluation and developing metrics</li>\n<li>Experience developing models</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Some understanding of SQL is preferred, not required</li>\n<li>Previous Internship experience</li>\n<li>PhD preferred</li>\n</ul>\n<h4><strong>General Perks</strong></h4>\n<ul>\n<li>Competitive compensation packages with a housing/relocation bonus (if applicable)</li>\n<li>Medical, dental, and vision insurance</li>\n<li>Fun intern events and networking opportunities</li>\n</ul>\n<h4><strong>Onsite Perks</strong></h4>\n<ul>\n<li>Free breakfast, lunch, dinner, and snacks&nbsp;</li>\n<li>Free access to Google shuttles</li>\n<li>Onsite gym</li>\n</ul>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
   "tier": "B",
   "geo": "US",
   "dirs": [
+   "diff",
    "llm"
   ],
   "start_hint": ""
@@ -1124,22 +1125,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Betclic Group",
-  "title": "Stage - Applied Research in GenAI / NLP F/M",
-  "loc": "Bordeaux, Nouvelle-Aquitaine, France",
-  "etype": "Internship",
-  "pub": "2026-12-13",
-  "url": "https://fr.linkedin.com/jobs/view/stage-applied-research-in-genai-nlp-f-m-at-betclic-group-4477869517",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "CHANEL",
   "title": "Stage – Assistant(e) IA Générative – CHANEL Europe – Mars 2027 – H/F/X",
   "loc": "Paris, Île-de-France, France",
@@ -1236,38 +1221,6 @@
  },
  {
   "src": "linkedin",
-  "company": "CEA",
-  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
-  "loc": "Saclay, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Euris",
-  "title": "STAGE INGÉNIEUR DÉVELOPPEMENT LOGICIEL & IA GÉNÉRATIVE (H/F)",
-  "loc": "Boulogne-Billancourt, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-d%C3%A9veloppement-logiciel-ia-g%C3%A9n%C3%A9rative-h-f-at-euris-4501891976",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Onepoint",
   "title": "Stage de fin d'études - Ingénieur IA Agentique F/H",
   "loc": "Paris, Île-de-France, France",
@@ -1279,6 +1232,38 @@
   "geo": "FR",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ALTEN",
+  "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-21",
+  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-syst%C3%A8me-de-transport-intelligent-at-alten-4503651755",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Veolia",
+  "title": "Stage d’Exploration en Generative AI - H/F",
+  "loc": "Aubervilliers, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-15",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%E2%80%99exploration-en-generative-ai-h-f-at-veolia-4502656373",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1300,17 +1285,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE – Ingénieur IA Générative & Sémantisation de données 3D (F/H)",
-  "loc": "Vélizy-Villacoublay, Île-de-France, France",
+  "company": "CHANEL",
+  "title": "Stage - Assistant IA & Agentic pour l’Employee Experience - Parfums Beauté - F/H/X - Mars 2027",
+  "loc": "Neuilly-sur-Seine, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-s%C3%A9mantisation-de-donn%C3%A9es-3d-f-h-at-dassault-syst%C3%A8mes-4502792825",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-ia-agentic-pour-l%E2%80%99employee-experience-parfums-beaut%C3%A9-f-h-x-mars-2027-at-chanel-4486074145",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1348,6 +1333,23 @@
  },
  {
   "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-agentique-%E2%80%93-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-mod%C3%A9lisation-d-affordances-par-des-ontologies-h-f-%E2%80%93-6-mois-at-thales-4504302343",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "AMIAD - French Agency for AI in Defence",
   "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
   "loc": "Bruz, Brittany, France",
@@ -1364,17 +1366,48 @@
  },
  {
   "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois",
-  "loc": "Palaiseau, Île-de-France, France",
+  "company": "IDEMIA Public Security",
+  "title": "Internship : Computer Vision - VLMs for fraud detection",
+  "loc": "Pontoise, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-19",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-agentique-%E2%80%93-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-mod%C3%A9lisation-d-affordances-par-des-ontologies-h-f-%E2%80%93-6-mois-at-thales-4504302343",
+  "pub": "2026-12-16",
+  "url": "https://fr.linkedin.com/jobs/view/internship-computer-vision-vlms-for-fraud-detection-at-idemia-public-security-4494439268",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm",
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Sopra Steria",
+  "title": "Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse",
+  "loc": "Colomiers, Occitanie, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-se-full-stack-ia-agentique-air-traffic-management-toulouse-at-sopra-steria-4503740153",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "GE HealthCare",
+  "title": "Stage - IA agentique en mammographie",
+  "loc": "Buc, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-agentique-en-mammographie-at-ge-healthcare-4504165590",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
    "agent"
   ],
   "start_hint": ""
@@ -1416,28 +1449,12 @@
  },
  {
   "src": "linkedin",
-  "company": "INRAE",
-  "title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
-  "loc": "Aubière, Auvergne-Rhône-Alpes, France",
+  "company": "MANITOU Group",
+  "title": "Stagiaire Perception 3D par IA Multimodale pour Engins Off-Road",
+  "loc": "Ancenis, Pays de la Loire, France",
   "etype": "Internship",
-  "pub": "2026-12-14",
-  "url": "https://fr.linkedin.com/jobs/view/stage-recherche-et-impl%C3%A9mentation-d%E2%80%99algorithmes-pour-des-probl%C3%A8mes-de-multi-agent-pathfinding-at-inrae-4501937918",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-19",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-g%C3%A9n%C3%A9rative-%E2%80%93-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l%E2%80%99exploitation-de-donn%C3%A9es-multi-modales-h-f-%E2%80%93-6-mois-at-thales-4504189893",
+  "pub": "2026-12-21",
+  "url": "https://fr.linkedin.com/jobs/view/stagiaire-perception-3d-par-ia-multimodale-pour-engins-off-road-at-manitou-group-4504582469",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1448,28 +1465,12 @@
  },
  {
   "src": "linkedin",
-  "company": "Valeo",
-  "title": "Stage de Recherche : IA Agentique & Compression de Modèles Edge AI (F/H)",
-  "loc": "Créteil, Île-de-France, France",
+  "company": "CEA",
+  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
+  "loc": "Saclay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-ia-agentique-compression-de-mod%C3%A8les-edge-ai-f-h-at-valeo-4495538630",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois",
-  "loc": "Palaiseau, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-19",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-mod%C3%A8le-de-type-vision-language-action-vla-capable-de-piloter-la-navigation-d%E2%80%99un-robot-terrestre-%C3%A0-partir-d%E2%80%99une-vue-a%C3%A9rienne-h-f-%E2%80%93-6-mois-at-thales-4504195529",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1496,6 +1497,38 @@
  },
  {
   "src": "linkedin",
+  "company": "Valeo",
+  "title": "Stage de Recherche : IA Agentique & Compression de Modèles Edge AI (F/H)",
+  "loc": "Créteil, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-ia-agentique-compression-de-mod%C3%A8les-edge-ai-f-h-at-valeo-4495538630",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-ia-g%C3%A9n%C3%A9rative-%E2%80%93-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l%E2%80%99exploitation-de-donn%C3%A9es-multi-modales-h-f-%E2%80%93-6-mois-at-thales-4504189893",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Synopsys Inc",
   "title": "Agentic AI for Model-Based Embedded Software Engineering Internship",
   "loc": "Biot, Provence-Alpes-Côte d'Azur, France",
@@ -1512,17 +1545,17 @@
  },
  {
   "src": "linkedin",
-  "company": "CHANEL",
-  "title": "Stage - Assistant IA & Agentic pour l’Employee Experience - Parfums Beauté - F/H/X - Mars 2027",
-  "loc": "Neuilly-sur-Seine, Île-de-France, France",
+  "company": "Thales",
+  "title": "STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois",
+  "loc": "Palaiseau, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-ia-agentic-pour-l%E2%80%99employee-experience-parfums-beaut%C3%A9-f-h-x-mars-2027-at-chanel-4486074145",
+  "pub": "2026-12-19",
+  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-en-intelligence-artificielle-%E2%80%93-mod%C3%A8le-de-type-vision-language-action-vla-capable-de-piloter-la-navigation-d%E2%80%99un-robot-terrestre-%C3%A0-partir-d%E2%80%99une-vue-a%C3%A9rienne-h-f-%E2%80%93-6-mois-at-thales-4504195529",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1570,6 +1603,39 @@
   "tier": "A",
   "geo": "US",
   "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "HoYoverse",
+  "title": "Research Scientist Intern - Video Generation",
+  "loc": "Mountain View, CA",
+  "etype": "Internship",
+  "pub": "2026-12-19",
+  "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-video-generation-at-hoyoverse-4486972902",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "diff"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Microsoft",
+  "title": "Research Intern - Coding Agents & Post-Training Optimization",
+  "loc": "Redmond, WA",
+  "etype": "Internship",
+  "pub": "2026-12-16",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-coding-agents-post-training-optimization-at-microsoft-4486887478",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm",
    "agent"
   ],
   "start_hint": ""
@@ -1625,17 +1691,16 @@
  {
   "src": "linkedin",
   "company": "Toyota Research Institute",
-  "title": "Human Interactive Driving Research Intern, World Models",
+  "title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
   "loc": "Los Altos, CA",
   "etype": "Internship",
-  "pub": "2026-12-14",
-  "url": "https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-world-models-at-toyota-research-institute-4501918326",
+  "pub": "2026-12-19",
+  "url": "https://www.linkedin.com/jobs/view/automated-driving-advanced-development-intern-pre-training-and-interpretability-at-toyota-research-institute-4495753575",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "diff",
-   "rl"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1652,22 +1717,6 @@
   "geo": "US",
   "dirs": [
    "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Warp Sciences",
-  "title": "Member of Technical Staff Intern, Post-Training",
-  "loc": "San Francisco Bay Area",
-  "etype": "Internship",
-  "pub": "2026-12-14",
-  "url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
   ],
   "start_hint": ""
  },
@@ -1705,33 +1754,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Armadin",
-  "title": "Summer 2027 Internship - Member of Technical Staff - Agent Systems  [Summer 2027 ✓]",
-  "loc": "Palo Alto, CA",
+  "company": "Warp Sciences",
+  "title": "Member of Technical Staff Intern, Post-Training",
+  "loc": "San Francisco Bay Area",
   "etype": "Internship",
-  "pub": "2026-12-13",
-  "url": "https://www.linkedin.com/jobs/view/summer-2027-internship-member-of-technical-staff-agent-systems-at-armadin-4470941038",
+  "pub": "2026-12-14",
+  "url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-intern-post-training-at-warp-sciences-4501266425",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Calpion Inc.",
-  "title": "AI Engineering Intern (Python & Agentic AI)",
-  "loc": "Addison, TX",
-  "etype": "Internship",
-  "pub": "2026-12-19",
-  "url": "https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4504379257",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1743,6 +1776,22 @@
   "etype": "Internship",
   "pub": "2026-12-15",
   "url": "https://www.linkedin.com/jobs/view/nsuf-agentic-workflow-development-intern-summer-2027-at-idaho-national-laboratory-4500369393",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "William Blair",
+  "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027  [Summer 2027 ✓]",
+  "loc": "Chicago, IL",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://www.linkedin.com/jobs/view/working-in-technology-wit-agentic-ai-development-summer-2027-at-william-blair-4468928830",
   "desc": "",
   "tier": "A",
   "geo": "US",

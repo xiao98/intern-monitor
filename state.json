@@ -11751,5 +11751,26 @@
 "company": "Calpion Inc.",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-syst%C3%A8me-de-transport-intelligent-at-alten-4503651755": {
+"first_seen": "2026-12-21",
+"title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent",
+"company": "ALTEN",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stagiaire-perception-3d-par-ia-multimodale-pour-engins-off-road-at-manitou-group-4504582469": {
+"first_seen": "2026-12-21",
+"title": "Stagiaire Perception 3D par IA Multimodale pour Engins Off-Road",
+"company": "MANITOU Group",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/automated-driving-advanced-development-intern-pre-training-and-interpretability-at-toyota-research-institute-4495753575": {
+"first_seen": "2026-12-21",
+"title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+"company": "Toyota Research Institute",
+"geo": "US",
+"tier": "A"
 }
 }
