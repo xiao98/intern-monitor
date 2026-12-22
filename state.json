@@ -11772,5 +11772,75 @@
 "company": "Toyota Research Institute",
 "geo": "US",
 "tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stagiaire-ai-engineer-%E2%80%93-llm-et-syst%C3%A8mes-intelligents-at-talan-4504030588": {
+"first_seen": "2026-12-22",
+"title": "Stagiaire AI Engineer – LLM et systèmes intelligents",
+"company": "Talan",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-g%C3%A9n%C3%A9rative-f-h-at-y%C3%A9l%C3%A9-consulting-4504833354": {
+"first_seen": "2026-12-22",
+"title": "Stage - Data scientist IA générative F/H",
+"company": "Yélé Consulting",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-api-management-event-driven-et-ia-agentique-at-devoteam-4504010841": {
+"first_seen": "2026-12-22",
+"title": "Stage - API Management, Event-Driven et IA Agentique",
+"company": "Devoteam",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-research-engineer-synth%C3%A8se-de-programmes-pour-la-g%C3%A9n%C3%A9ration-3d-pfe-m2-recherche-at-sandflow-4504081322": {
+"first_seen": "2026-12-22",
+"title": "Stage Research Engineer : synthèse de programmes pour la génération 3D (PFE / M2 Recherche)",
+"company": "Sandflow",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-et-mod%C3%A9lisation-3d-f-h-at-dassault-syst%C3%A8mes-4505190450": {
+"first_seen": "2026-12-22",
+"title": "STAGE - IA générative et modélisation 3D (F/H)",
+"company": "Dassault Systèmes",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-jumeau-num%C3%A9rique-validation-ia-nlp-at-alten-4504443332": {
+"first_seen": "2026-12-22",
+"title": "Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP",
+"company": "ALTEN",
+"geo": "FR",
+"tier": "C"
+},
+"https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4505187060": {
+"first_seen": "2026-12-22",
+"title": "Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité",
+"company": "Alphalyr ✨",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-ml-foundation-models-intern-at-bosch-usa-4503167137": {
+"first_seen": "2026-12-22",
+"title": "AI/ML: Foundation Models - Intern",
+"company": "Bosch USA",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/2027-summer-intern-%E2%80%93-agentic-ai-digital-pathology-at-genentech-4503291087": {
+"first_seen": "2026-12-22",
+"title": "2027 Summer Intern – Agentic AI & Digital Pathology  [Summer 2027 ✓]",
+"company": "Genentech",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/intern-ai-governance-agent-development-at-engie-north-america-inc-4495225872": {
+"first_seen": "2026-12-22",
+"title": "Intern - AI Governance & Agent Development",
+"company": "ENGIE North America Inc.",
+"geo": "US",
+"tier": "A"
 }
 }

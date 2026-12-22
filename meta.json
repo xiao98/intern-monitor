@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-21T13:16:08+00:00",
- "raw": 10010,
- "hits": 110,
- "new": 3,
+ "generated_at": "2026-12-22T12:53:22+00:00",
+ "raw": 10041,
+ "hits": 117,
+ "new": 10,
  "fails": [
   "ashby/cursor:404",
   "greenhouse/xai:404",
   "lever/aircall:404",
   "linkedin:429",
-  "watch/Dauphine IASD/MILES stages (Allauzen):-1",
   "watch/LIG GETALP Grenoble:404"
  ]
 }
