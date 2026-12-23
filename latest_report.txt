@@ -1,29 +1,25 @@
-实习监控 2026-12-22 · 新增 10 · 当前在挂命中 117 · 显示 10
+实习监控 2026-12-23 · 新增 8 · 当前在挂命中 122 · 显示 8
 
-🇫🇷 FRANCE  (7)
-[A] llm · Alphalyr ✨ — Stage Data Scientist R&D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité  (Greater Paris Metropolitan Region · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-r-d-h-f-mod%C3%A9lisation-pr%C3%A9dictive-inf%C3%A9rence-causale-et-multimodalit%C3%A9-at-alphalyr-%E2%9C%A8-4505187060
-[A] diff · Sandflow — Stage Research Engineer : synthèse de programmes pour la génération 3D (PFE / M2 Recherche)  (Lyon, Auvergne-Rhône-Alpes, France · 发布 2026-12-21 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-research-engineer-synth%C3%A8se-de-programmes-pour-la-g%C3%A9n%C3%A9ration-3d-pfe-m2-recherche-at-sandflow-4504081322
-[B] llm · Dassault Systèmes — STAGE - IA générative et modélisation 3D (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9rative-et-mod%C3%A9lisation-3d-f-h-at-dassault-syst%C3%A8mes-4505190450
-[B] llm · Yélé Consulting — Stage - Data scientist IA générative F/H  (Nanterre, Île-de-France, France · 发布 2026-12-21 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-g%C3%A9n%C3%A9rative-f-h-at-y%C3%A9l%C3%A9-consulting-4504833354
-[C] llm · ALTEN — Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP  (Sèvres, Île-de-France, France · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-jumeau-num%C3%A9rique-validation-ia-nlp-at-alten-4504443332
-[C] agent · Devoteam — Stage - API Management, Event-Driven et IA Agentique  (Levallois-Perret, Île-de-France, France · 发布 2026-12-21 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-api-management-event-driven-et-ia-agentique-at-devoteam-4504010841
-[C] llm · Talan — Stagiaire AI Engineer – LLM et systèmes intelligents  (Paris, Île-de-France, France · 发布 2026-12-21 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stagiaire-ai-engineer-%E2%80%93-llm-et-syst%C3%A8mes-intelligents-at-talan-4504030588
+🇫🇷 FRANCE  (4)
+[A] llm · Alumnforce - Alumni Students Success Platform — Stage Product Builder Data SQL BI IA LLM - Dev SaaS Communautaire CRM  (Paris, Île-de-France, France · 发布 2026-12-21 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-product-builder-data-sql-bi-ia-llm-dev-saas-communautaire-crm-at-alumnforce-alumni-students-success-platform-4504095215
+[A] agent · Equancy | Groupe EDG — Stage AI Engineer – IA générative & agentique – Paris – 1 500 €/mois | 6 mois  (Paris, Île-de-France, France · 发布 2026-12-22 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ai-engineer-%E2%80%93-ia-g%C3%A9n%C3%A9rative-agentique-%E2%80%93-paris-%E2%80%93-1-500-%E2%82%AC-mois-6-mois-at-equancy-%C2%A0groupe-edg-4503501738
+[A] agent · Servier France — Stage Enabler Orbit Autonomous Agent (H / F)  (Suresnes, Île-de-France, France · 发布 2026-12-22 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-enabler-orbit-autonomous-agent-h-f-at-servier-france-4505443163
+[B] llm · Equancy | Groupe EDG — Stage Développeur Full Stack – IA Générative (React / Python) – Paris/IDF – 1 500 € | M2 - 6 mois  (Île-de-France, France · 发布 2026-12-22 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-full-stack-%E2%80%93-ia-g%C3%A9n%C3%A9rative-react-python-%E2%80%93-paris-idf-%E2%80%93-1-500-%E2%82%AC-m2-6-mois-at-equancy-%C2%A0groupe-edg-4505445844
 
-🇺🇸 USA  (3)
-[A] llm · Bosch USA — AI/ML: Foundation Models - Intern  (Sunnyvale, CA · 发布 2026-12-22 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-ml-foundation-models-intern-at-bosch-usa-4503167137
-[A] agent · ENGIE North America Inc. — Intern - AI Governance & Agent Development  (Houston, TX · 发布 2026-12-17 · [linkedin])
-    https://www.linkedin.com/jobs/view/intern-ai-governance-agent-development-at-engie-north-america-inc-4495225872
-[A] agent · Genentech — 2027 Summer Intern – Agentic AI & Digital Pathology [Summer 2027 ✓]  (South San Francisco, CA · 发布 2026-12-16 · [linkedin])
-    https://www.linkedin.com/jobs/view/2027-summer-intern-%E2%80%93-agentic-ai-digital-pathology-at-genentech-4503291087
+🇺🇸 USA  (4)
+[A] agent · Bosch USA — Software Engineering Intern – Agentic AI Platform  (Sunnyvale, CA · 发布 2026-12-22 · [linkedin])
+    https://www.linkedin.com/jobs/view/software-engineering-intern-%E2%80%93-agentic-ai-platform-at-bosch-usa-4503533556
+[A] agent · NVIDIA — Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027 [Summer 2027 ✓]  (Redmond, WA · 发布 2026-12-20 · [linkedin])
+    https://www.linkedin.com/jobs/view/research-and-engineering-intern-agentic-systems-intelligence-%E2%80%93-summer-2027-at-nvidia-4487378971
+[B] llm · Tata Consultancy Services — Generative AI & Machine Learning Intern  (Seattle, WA · 发布 2026-12-22 · [linkedin])
+    https://www.linkedin.com/jobs/view/generative-ai-machine-learning-intern-at-tata-consultancy-services-4504492986
+[B] diff/llm · waymo — 2027 Summer Intern, MS/PhD, Machine Learning Intern [Summer 2027 ✓]  (Mountain View, California, Mountain View (US-MTV-EMF680) · 发布 2026-12-22 · [greenhouse])
+    https://careers.withwaymo.com/jobs?gh_jid=8508232
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404

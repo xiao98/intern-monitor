@@ -11842,5 +11842,61 @@
 "company": "ENGIE North America Inc.",
 "geo": "US",
 "tier": "A"
+},
+"https://careers.withwaymo.com/jobs?gh_jid=8508232": {
+"first_seen": "2026-12-23",
+"title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern  [Summer 2027 ✓]",
+"company": "waymo",
+"geo": "US",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-ai-engineer-%E2%80%93-ia-g%C3%A9n%C3%A9rative-agentique-%E2%80%93-paris-%E2%80%93-1-500-%E2%82%AC-mois-6-mois-at-equancy-%C2%A0groupe-edg-4503501738": {
+"first_seen": "2026-12-23",
+"title": "Stage AI Engineer – IA générative & agentique – Paris – 1 500 €/mois | 6 mois",
+"company": "Equancy | Groupe EDG",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-full-stack-%E2%80%93-ia-g%C3%A9n%C3%A9rative-react-python-%E2%80%93-paris-idf-%E2%80%93-1-500-%E2%82%AC-m2-6-mois-at-equancy-%C2%A0groupe-edg-4505445844": {
+"first_seen": "2026-12-23",
+"title": "Stage Développeur Full Stack – IA Générative (React / Python) – Paris/IDF – 1 500 € | M2 - 6 mois",
+"company": "Equancy | Groupe EDG",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-product-builder-data-sql-bi-ia-llm-dev-saas-communautaire-crm-at-alumnforce-alumni-students-success-platform-4504095215": {
+"first_seen": "2026-12-23",
+"title": "Stage Product Builder Data SQL BI IA LLM - Dev SaaS Communautaire CRM",
+"company": "Alumnforce - Alumni Students Success Platform",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-enabler-orbit-autonomous-agent-h-f-at-servier-france-4505443163": {
+"first_seen": "2026-12-23",
+"title": "Stage Enabler Orbit Autonomous Agent (H / F)",
+"company": "Servier France",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/software-engineering-intern-%E2%80%93-agentic-ai-platform-at-bosch-usa-4503533556": {
+"first_seen": "2026-12-23",
+"title": "Software Engineering Intern – Agentic AI Platform",
+"company": "Bosch USA",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/generative-ai-machine-learning-intern-at-tata-consultancy-services-4504492986": {
+"first_seen": "2026-12-23",
+"title": "Generative AI & Machine Learning Intern",
+"company": "Tata Consultancy Services",
+"geo": "US",
+"tier": "B"
+},
+"https://www.linkedin.com/jobs/view/research-and-engineering-intern-agentic-systems-intelligence-%E2%80%93-summer-2027-at-nvidia-4487378971": {
+"first_seen": "2026-12-23",
+"title": "Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027  [Summer 2027 ✓]",
+"company": "NVIDIA",
+"geo": "US",
+"tier": "A"
 }
 }
