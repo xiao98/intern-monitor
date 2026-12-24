@@ -2,25 +2,6 @@
  {
   "src": "ashby",
   "company": "mistral.ai",
-  "title": "Applied Scientist  (Internship)",
-  "loc": "Paris, London",
-  "etype": "Intern",
-  "pub": "2026-07-03",
-  "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e",
-  "desc": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nTHE ROLE\n\nMistral AI is seeking Applied Scientist Interns and Research Engineer Interns to drive innovative research and collaborate with clients on complex research projects.\n\nYou will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle.\n\n\n\n\nWHAT YOU WILL DO\n\n - Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs.\n\n - Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations.\n\n - Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment.\n\n - Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines.\n\n - Manage research projects and communications with client research teams.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences.\n\n - Expert with PyTorch or JAX.\n\n - Not afraid of contributing to a big codebase; finds their way around independently with little guidance.\n\n - Writes clean, readable, high-performance, fault-tolerant Python code.\n\n - Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence.\n\n - Low-ego, collaborative and eager to learn.\n\n - Track record of success through personal projects, professional projects or academia.\n\n\nNICE TO HAVE\n\n - Pursuing a PhD / Master in a relevant field (Mathematics, Physics, Machine Learning) — exceptional candidates from other backgrounds welcome.\n\n - Preferred duration: at least 6 months. Priority to candidates about to finalise their studies.\n\n - Research experience in agents, multimodal models, world models, robotics, diffusion models, cybersecurity, 3D understanding/generation, or time-series analysis.\n\n - Contributions to a large open-source or industry codebase.\n\n - Publications in top academic journals or conferences.\n\n - Enjoys improving existing code: typing, tests, CI pipelines.\n\n\n\nLocation & work authorization: This internship is available only in France or the UK. Please apply only if you have the required work authorization to complete the internship in the relevant country for its full duration.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "diff",
-   "llm",
-   "agent",
-   "rl"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "ashby",
-  "company": "mistral.ai",
   "title": "AI Scientist - (Internship, Masters or Phd)",
   "loc": "Paris, Zurich, Warsaw, London, Remote",
   "etype": "Intern",
@@ -66,6 +47,62 @@
    "agent"
   ],
   "start_hint": ""
+ },
+ {
+  "src": "ashby",
+  "company": "mistral.ai",
+  "title": "Applied Scientist  (Internship)",
+  "loc": "San Francisco, Palo Alto, New York",
+  "etype": "Intern",
+  "pub": "2026-12-14",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e",
+  "desc": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nTHE ROLE\n\nMistral AI is seeking Applied Scientist Interns and Research Engineer Interns to drive innovative research and collaborate with clients on complex research projects.\n\nYou will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle.\n\n\n\n\nWHAT YOU WILL DO\n\n - Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs.\n\n - Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations.\n\n - Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment.\n\n - Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines.\n\n - Manage research projects and communications with client research teams.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences.\n\n - Expert with PyTorch or JAX.\n\n - Not afraid of contributing to a big codebase; finds their way around independently with little guidance.\n\n - Writes clean, readable, high-performance, fault-tolerant Python code.\n\n - Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence.\n\n - Low-ego, collaborative and eager to learn.\n\n - Track record of success through personal projects, professional projects or academia.\n\n\nNICE TO HAVE\n\n - Pursuing a PhD / Master in a relevant field (Mathematics, Physics, Machine Learning) — exceptional candidates from other backgrounds welcome.\n\n - Preferred duration: at least 6 months. Priority to candidates about to finalise their studies.\n\n - Research experience in agents, multimodal models, world models, robotics, diffusion models, cybersecurity, 3D understanding/generation, or time-series analysis.\n\n - Contributions to a large open-source or industry codebase.\n\n - Publications in top academic journals or conferences.\n\n - Enjoys improving existing code: typing, tests, CI pipelines.\n\n\n\nYou must be close to finishing your studies and ideally able to join us for six months.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+  "tier": "B",
+  "geo": "US",
+  "dirs": [
+   "diff",
+   "llm",
+   "agent",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "ashby",
+  "company": "mistral.ai",
+  "title": "Applied Scientist (Internship), EMEA",
+  "loc": "Paris, London",
+  "etype": "Intern",
+  "pub": "2026-12-23",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c",
+  "desc": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nTHE ROLE\n\nMistral AI is seeking Applied Scientist Interns to drive innovative research and collaborate with clients on complex research projects.\n\nYou will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle.\n\n \n\n\nWHAT YOU WILL DO\n\n - Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs.\n\n - Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations.\n\n - Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment.\n\n - Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines.\n\n - Manage research projects and communications with client research teams.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences.\n\n - Expert with PyTorch or JAX.\n\n - Not afraid of contributing to a big codebase; finds their way around independently with little guidance.\n\n - Writes clean, readable, high-performance, fault-tolerant Python code.\n\n - Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence.\n\n - Low-ego, collaborative and eager to learn.\n\n - Track record of success through personal projects, professional projects or academia.\n\n\nNICE TO HAVE\n\n - Pursuing a PhD / Master in a relevant field (Mathematics, Physics, Machine Learning) — exceptional candidates from other backgrounds welcome.\n\n - Preferred duration: at least 6 months. Priority to candidates about to finalise their studies.\n\n - Research experience in agents, multimodal models, world models, robotics, diffusion models, cybersecurity, 3D understanding/generation, or time-series analysis.\n\n - Contributions to a large open-source or industry codebase.\n\n - Publications in top academic journals or conferences.\n\n - Enjoys improving existing code: typing, tests, CI pipelines.\n\n \n\nLocation & work authorization: This internship is available only in France or the UK. Please apply only if you have the required work authorization to complete the internship in the relevant country for its full duration.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "diff",
+   "llm",
+   "agent",
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "ashby",
+  "company": "hcompany",
+  "title": "Graduation Internship, Research Team (MSc, PhD)",
+  "loc": "Hybrid Paris, Remote",
+  "etype": "FullTime",
+  "pub": "2026-12-23",
+  "url": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
+  "desc": "About H\n\nWe're a research and product company building AI that acts in the real world. Our agents see, click and type their way through the software businesses already run, automating complex, multi-step work. We cover the whole path from research to deployment: our researchers train the models behind these agents, and our product and forward-deployed engineers put them to work for our customers. At every step, we build safely and responsibly, with a mindset of openness, learning and collaboration.\n\nThe role\n\nYou'll join our research team, which trains our computer-use models and builds the agents that run on them. Supervised by our researchers, you'll contribute to the team's core work: developing algorithms, designing and running experiments, and presenting your results. You'll also have room for exploratory research that reflects your expertise and our priorities, and we'll support you in publishing it as papers and blog posts.\n\nAbout you\n\nRequired:\n\n - Later-stage PhD student in computer science or a related field, with a convention de stage from your university\n\n - A solid grounding in machine learning\n\n - Strong Python skills and experience with PyTorch\n\n - Able to design experiments, analyse results and communicate them clearly\n\n - The right to work in France (we can't sponsor visas)\n\nPreferred:\n\n - Experience post-training LLMs or VLMs (SFT, RL), especially for computer-use agents\n\n - Experience with large-scale or distributed training\n\n - First-author publications at top-tier venues (NeurIPS, ICML, ICLR, CVPR)\n\n - Open-source contributions to machine learning projects\n\nIf you don't meet every preferred point, we'd still like to hear from you.\n\nDetails\n\n - Location: Paris (9th arrondissement)\n\n - Duration: 3 to 6 months\n\n - Start: early 2027\n\n - Working pattern: hybrid, with at least 3 days a week in the office on average\n\n - Interviews process: Team Lead intro; Maths & ML technical assessment; and Code & SoftEng assessment\n\nWhat we offer\n\n - Access to large-scale compute for your research\n\n - Company-wide events and monthly team socials\n\nEqual opportunity at H\n\nWe hire for what you can build and how you work with others. Nothing else counts. H is an equal opportunity employer. We don't discriminate on the basis of race, colour, ethnic or national origin, religion or belief, sex, gender identity or expression, sexual orientation, age, disability or health, pregnancy, family status, or any other characteristic protected by law in France, the UK or the US. We especially welcome applications from people in groups under-represented in AI research.\n\nWe build AI agents, but people make our hiring decisions. No one is rejected by an automated system alone.\n\nIf you need an adjustment at any stage of the process, tell us and we'll make it work.",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent",
+   "rl"
+  ],
+  "start_hint": "- Start: early 2027"
  },
  {
   "src": "ashby",
@@ -190,7 +227,7 @@
   "etype": "Intern",
   "pub": "2026-11-04",
   "url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-  "desc": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are seeking talented Spring ‘27 and Summer ‘27 IA Research Engineer interns to build the agents that accelerate how Etched produces frontier tokens. You will embed with our kernels team and work alongside our founders on agentic harnesses, tools, and evals that let agents do long-running engineering work people actually rely on. This role is for builders who thrive on ambiguity, have real product sense, and want to own problems end to end.\n\n\n\nKey responsibilities\n\n - Embed with our kernels team to find high-leverage bottlenecks and help turn them into tools engineers use every day.\n\n - Build and deploy LLM agents wired into our engineering workflows via tool-calling and MCP.\n\n - Help build execution environments where agents can verify their own work, with sandboxed access to simulators, compilers, profilers, and real hardware.\n\n - Ship internal products end to end, including the interfaces, data pipelines, and infrastructure behind them.\n\n - Design evals and track adoption to measure which tools are working and which aren’t.\n\n - Support special projects with the founders across the company.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in computer science, computer engineering, or a related field\n\n - Strong software engineering fundamentals and a record of shipping projects other people use\n\n - Built agents for multi-step tasks beyond calling an API: tool design, context management, evals, and failure analysis\n\n - Heavy use of coding agents, including reading their transcripts and changing the system when an agent is confidently wrong\n\n - High agency in unfamiliar domains, product sense, and extreme attention to detail\n\n\n\nStrong candidates may have some experience with\n\n - Chip development, GPU kernels, hardware, or manufacturing\n\n - Infrastructure, data engineering, or DevOps\n\n - Fine-tuning, RAG over technical data, or multi-agent orchestration\n\n - Hackathons, startups, or side projects with real users\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\nFor any questions, contact internships@etched.com.\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n\n\n\n\nEqual Opportunity\n\nEtched is an equal opportunity employer. We consider qualified applicants and employees for hiring, promotion, compensation, and all other terms and conditions of employment without regard to race (including traits historically associated with race, such as hair texture and protective hairstyles), color, ancestry, national origin, citizenship status, religion (including religious dress and grooming), creed, sex, pregnancy, childbirth, breastfeeding, or related medical conditions, gender, gender identity or expression, sexual orientation, age, physical or mental disability, medical condition, genetic information (including family medical history), marital status, military or veteran status, reproductive health decision-making, or any other characteristic protected by federal, state, or local law.\n\nTo learn more about your rights, see the EEOC’s “Know Your Rights” poster (https://www.eeoc.gov/poster) and, for California applicants, the California Civil Rights Department’s workplace discrimination and harassment notice.\n\n\n\nFair Chance\n\nWe will consider qualified applicants with arrest and conviction records in accordance with the California Fair Chance Act (Cal. Gov. Code § 12952) and applicable local laws. Etched does not ask about conviction history until after a conditional offer of employment.\n\nIf Etched intends to withdraw an offer based on conviction history, we will conduct an individualized assessment, provide written notice and a copy of any report relied on, and allow at least five business days to respond before making a final decision.\n\n\n\nAccommodations\n\nEtched provides reasonable accommodations to qualified applicants with disabilities, for pregnancy, childbirth, or related medical conditions, and for religious beliefs and practices, consistent with the ADA, Title VII, FEHA, and other applicable law.\n\nIf you need an accommodation during the application, interview, or hiring process, please email peopleops@etched.com. You do not need to share a diagnosis or medical information with your request, and any information you provide will be kept confidential.\n\n\n\nLocation and Employment Status\n\nLocation: San Jose, California. This is a full-time, in-person role.\n\nEmployment with Etched is at will, which means either you or Etched may end the employment relationship at any time, with or without cause or notice, consistent with Cal. Lab. Code § 2922. Nothing in this job description creates an employment contract.\n\n\n\nApplicant Privacy Notice\n\nIf you are a California resident, Etched collects personal information from you as part of your application, such as identifiers, contact details, employment history, education, and any sensitive personal information you choose to provide.\n\nWe use this information to evaluate your application, communicate with you, verify your eligibility to work, and comply with law. We do not sell applicant personal information or share it for cross-context behavioral advertising.\n\nYou may have the right to know, access, delete, and correct your personal information, and to limit the use of sensitive personal information. For details on the categories collected, purposes, retention periods, and how to exercise your rights, see our California Privacy Notice at: https://www.etched.com/privacy-notice.\n\n\n\nAdditional Disclosures\n\nUse of automated tools: Etched may use automated tools to assist with recruiting. Any such tools are used in compliance with California Civil Rights Council regulations on automated-decision systems, and hiring decisions are subject to human review.\n\nWork authorization: Employment is contingent on verification of identity and authorization to work in the United States through Form I-9. Etched participates in E-Verify and will display the required E-Verify notices.\n\nCannabis: Consistent with Cal. Gov. Code § 12954, Etched does not ask about prior cannabis use and does not discriminate based on off-duty, off-premises cannabis use or non-psychoactive cannabis metabolites, except where permitted by law.",
+  "desc": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are seeking talented Spring ‘27 and Summer ‘27 IA Research Engineer interns to build the agents that accelerate how Etched produces frontier tokens. You will embed with our kernels team and work alongside our founders on agentic harnesses, tools, and evals that let agents do long-running engineering work people actually rely on. This role is for builders who thrive on ambiguity, have real product sense, and want to own problems end to end.\n\n\n\nKey responsibilities\n\n - Embed with our kernels team to find high-leverage bottlenecks and help turn them into tools engineers use every day.\n\n - Build and deploy LLM agents wired into our engineering workflows via tool-calling and MCP.\n\n - Help build execution environments where agents can verify their own work, with sandboxed access to simulators, compilers, profilers, and real hardware.\n\n - Ship internal products end to end, including the interfaces, data pipelines, and infrastructure behind them.\n\n - Design evals and track adoption to measure which tools are working and which aren’t.\n\n - Support special projects with the founders across the company.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in computer science, computer engineering, or a related field\n\n - Strong software engineering fundamentals and a record of shipping projects other people use\n\n - Built agents for multi-step tasks beyond calling an API: tool design, context management, evals, and failure analysis\n\n - Heavy use of coding agents, including reading their transcripts and changing the system when an agent is confidently wrong\n\n - High agency in unfamiliar domains, product sense, and extreme attention to detail\n\n\n\nStrong candidates may have some experience with\n\n - Chip development, GPU kernels, hardware, or manufacturing\n\n - Infrastructure, data engineering, or DevOps\n\n - Fine-tuning, RAG over technical data, or multi-agent orchestration\n\n - Hackathons, startups, or side projects with real users\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\nFor any questions, contact internships@etched.com.\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n\n\n\n\nEqual Opportunity\n\nEtched is an equal opportunity employer. We consider qualified applicants and employees for hiring, promotion, compensation, and all other terms and conditions of employment without regard to race (including traits historically associated with race, such as hair texture and protective hairstyles), color, ancestry, national origin, citizenship status, religion (including religious dress and grooming), creed, sex, pregnancy, childbirth, breastfeeding, or related medical conditions, gender, gender identity or expression, sexual orientation, age, physical or mental disability, medical condition, genetic information (including family medical history), marital status, military or veteran status, reproductive health decision-making, or any other characteristic protected by federal, state, or local law.\n\nTo learn more about your rights, see the EEOC’s “Know Your Rights” poster (https://www.eeoc.gov/poster) and, for California applicants, the California Civil Rights Department’s workplace discrimination and harassment notice.\n\n\n\nFair Chance\n\nWe will consider qualified applicants with arrest and conviction records in accordance with the California Fair Chance Act (Cal. Gov. Code § 12952) and applicable local laws. Etched does not ask about conviction history until after a conditional offer of employment.\n\nIf Etched intends to withdraw an offer based on conviction history, we will conduct an individualized assessment, provide written notice and a copy of any report relied on, and allow at least five business days to respond before making a final decision.\n\n\n\nAccommodations\n\nEtched provides reasonable accommodations to qualified applicants with disabilities, for pregnancy, childbirth, or related medical conditions, and for religious beliefs and practices, consistent with the ADA, Title VII, FEHA, and other applicable law.\n\nIf you need an accommodation during the application, interview, or hiring process, please email peopleops@etched.com. You do not need to share a diagnosis or medical information with your request, and any information you provide will be kept confidential.\n\n\n\nLocation and Employment Status\n\nEmployment with Etched is at will, which means either you or Etched may end the employment relationship at any time, with or without cause or notice, consistent with Cal. Lab. Code § 2922. Nothing in this job description creates an employment contract.\n\n\n\nApplicant Privacy Notice\n\nIf you are a California resident, Etched collects personal information from you as part of your application, such as identifiers, contact details, employment history, education, and any sensitive personal information you choose to provide.\n\nWe use this information to evaluate your application, communicate with you, verify your eligibility to work, and comply with law. We do not sell applicant personal information or share it for cross-context behavioral advertising.\n\nYou may have the right to know, access, delete, and correct your personal information, and to limit the use of sensitive personal information. For details on the categories collected, purposes, retention periods, and how to exercise your rights, see our California Privacy Notice at: https://www.etched.com/privacy-notice.\n\n\n\nAdditional Disclosures\n\nUse of automated tools: Etched may use automated tools to assist with recruiting. Any such tools are used in compliance with California Civil Rights Council regulations on automated-decision systems, and hiring decisions are subject to human review.\n\nWork authorization: Employment is contingent on verification of identity and authorization to work in the United States through Form I-9. Etched participates in E-Verify and will display the required E-Verify notices.\n\nCannabis: Consistent with Cal. Gov. Code § 12954, Etched does not ask about prior cannabis use and does not discriminate based on off-duty, off-premises cannabis use or non-psychoactive cannabis metabolites, except where permitted by law.",
   "tier": "B",
   "geo": "US",
   "dirs": [
@@ -311,11 +348,10 @@
   "etype": "",
   "pub": "2026-12-22",
   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><div class=\"content-intro\">\n<p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p>\n</div>\n<p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Study how synthetic sensor data from generative video models can improve the understanding of rare human gestures, such as police officers and crossing guards directing traffic.</li>\n<li>Design evaluations that measure how closely generated data matches real driving data, and how much it improves models on real held-out examples.</li>\n<li>Train and evaluate video and multimodal models with a mix of real and generated data, and analyze failure cases to decide what to try next.</li>\n<li>Work with partner teams in simulation and generative modeling, share progress in weekly updates, and present the results at the end of the internship.</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently pursuing a PhD or MS in Computer Science, Electrical Engineering, Robotics or a related field.</li>\n<li>Hands-on experience training deep learning models for computer vision or video understanding.</li>\n<li>Proficiency in Python and at least one ML framework (JAX, PyTorch or TensorFlow).</li>\n<li>Experience designing experiments and evaluating models with quantitative metrics.</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Experience with generative video or image models (for example diffusion models), including controllable or pose-conditioned generation.</li>\n<li>Experience using synthetic data for training or evaluation, or work on sim-to-real transfer.</li>\n<li>Background in action or gesture recognition, human pose estimation, or video-language models.</li>\n<li>Publications at venues such as CVPR, ICCV, ECCV, NeurIPS, ICML or ICLR.</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
+  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><div class=\"content-intro\">\n<p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p>\n</div>\n<p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p>&nbsp;</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Propose new ways to close the gaps on gesture long tail events.</li>\n<li>Explore approaches such as synthetic data from generative video models, active learning and vision-language models, and prototype the most promising one.</li>\n<li>Train and evaluate video and multimodal models, and analyze failure cases to decide what to try next.</li>\n<li>Work with partner teams, share progress in weekly updates, and present the results at the end of the internship.</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Currently pursuing a PhD or MS in Computer Science, Electrical Engineering, Robotics or a related field.</li>\n<li>Hands-on experience training deep learning models for computer vision or video understanding.</li>\n<li>Proficiency in Python and at least one ML framework (JAX, PyTorch or TensorFlow).</li>\n<li>Experience designing experiments and evaluating models with quantitative metrics.</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Experience with data-efficient learning for rare classes, for example active learning, synthetic data or semi-supervised learning.</li>\n<li>Experience with generative video or image models, or with vision-language models.</li>\n<li>Publications at venues such as CVPR, ICCV, ECCV, NeurIPS, ICML or ICLR.</li>\n</ul>\n<p>&nbsp;</p>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
   "tier": "B",
   "geo": "US",
   "dirs": [
-   "diff",
    "llm"
   ],
   "start_hint": ""
@@ -416,22 +452,6 @@
   "geo": "US",
   "dirs": [
    "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "greenhouse",
-  "company": "waymo",
-  "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer  [Summer 2027 ✓]",
-  "loc": "Mountain View, California, Mountain View (US-MTV-EMF680)",
-  "etype": "",
-  "pub": "2026-12-07",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-  "desc": "<div class=\"content-intro\"><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p></div><p>&nbsp;</p>\n<div class=\"content-intro\">\n<p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.</p>\n</div>\n<p>Software Engineering builds&nbsp;the brains of&nbsp;Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.&nbsp;</p>\n<p>Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Collaborate with researchers and engineers to design, develop, and implement deep reinforcement learning models for autonomous vehicle planning.</li>\n<li>Analyze model performance, triage failure cases, and identify opportunities for improvement. Tune the model as needed to improve performance.</li>\n<li>Stay up-to-date on the latest advancements in autonomous driving and machine learning.</li>\n</ul>\n<p><strong>You have:</strong></p>\n<ul>\n<li>Experience with deep learning concepts and reinforcement learning.</li>\n<li>Proficient in Python and deep learning frameworks such as PyTorch, JAX, or TensorFlow.</li>\n<li>Currently pursuing a MS or PhD degree in Computer Science, Machine Learning, Robotics, or a related field.</li>\n</ul>\n<p><strong>We prefer:</strong></p>\n<ul>\n<li>Experience in the autonomous driving domain, including areas like motion planning, perception, or control.</li>\n<li>Experience in integrating ML models into complicated systems.</li>\n<li>Proficient in Python and&nbsp; C++.</li>\n</ul>\n<p>Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly Masters Pay</div><div class=\"pay-range\"><span>$70</span><span class=\"divider\">&mdash;</span><span>$70 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><div>The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.</div></div><div class=\"title\">Hourly PhD Pay</div><div class=\"pay-range\"><span>$85</span><span class=\"divider\">&mdash;</span><span>$85 USD</span></div></div></div>",
-  "tier": "B",
-  "geo": "US",
-  "dirs": [
-   "rl"
   ],
   "start_hint": ""
  },
@@ -1126,6 +1146,22 @@
  },
  {
   "src": "linkedin",
+  "company": "Esker",
+  "title": "Stage F/H – Ingénieur·e IA Générative - Assistant de formation interne - 6 Mois",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-24",
+  "url": "https://fr.linkedin.com/jobs/view/stage-f-h-%E2%80%93-ing%C3%A9nieur%C2%B7e-ia-g%C3%A9n%C3%A9rative-assistant-de-formation-interne-6-mois-at-esker-4496934532",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Equancy | Groupe EDG",
   "title": "Stage AI Engineer – IA générative & agentique – Paris – 1 500 €/mois | 6 mois",
   "loc": "Paris, Île-de-France, France",
@@ -1158,12 +1194,12 @@
  },
  {
   "src": "linkedin",
-  "company": "CHANEL",
-  "title": "Stage – Assistant(e) IA Générative – CHANEL Europe – Mars 2027 – H/F/X",
-  "loc": "Paris, Île-de-France, France",
+  "company": "EDF",
+  "title": "IA Générative & TAL : évaluation de RAG pour les métiers F/H",
+  "loc": "Chatou, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-ia-g%C3%A9n%C3%A9rative-%E2%80%93-chanel-europe-%E2%80%93-mars-2027-%E2%80%93-h-f-x-at-chanel-4502153428",
+  "pub": "2026-12-24",
+  "url": "https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-%C3%A9valuation-de-rag-pour-les-m%C3%A9tiers-f-h-at-edf-4506137300",
   "desc": "",
   "tier": "B",
   "geo": "FR",
@@ -1222,12 +1258,28 @@
  },
  {
   "src": "linkedin",
-  "company": "ChapsVision",
-  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
-  "loc": "Paris, Île-de-France, France",
+  "company": "ALTEN",
+  "title": "Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP",
+  "loc": "Sèvres, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
+  "pub": "2026-12-22",
+  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-jumeau-num%C3%A9rique-validation-ia-nlp-at-alten-4504443332",
+  "desc": "",
+  "tier": "C",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Boccard",
+  "title": "Stagiaire en Développement d’un agent IA (H/F)",
+  "loc": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stagiaire-en-d%C3%A9veloppement-d%E2%80%99un-agent-ia-h-f-at-boccard-4505984235",
   "desc": "",
   "tier": "A",
   "geo": "FR",
@@ -1238,17 +1290,17 @@
  },
  {
   "src": "linkedin",
-  "company": "Dassault Systèmes",
-  "title": "STAGE - Ingénieur IA - Assistants et Plateforme Agentique (F/H)",
-  "loc": "Paris, Île-de-France, France",
+  "company": "CEA",
+  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
+  "loc": "Saclay, Île-de-France, France",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-assistants-et-plateforme-agentique-f-h-at-dassault-syst%C3%A8mes-4479501746",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1286,146 +1338,33 @@
  },
  {
   "src": "linkedin",
-  "company": "ALTEN",
-  "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
-  "etype": "Internship",
-  "pub": "2026-12-21",
-  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-syst%C3%A8me-de-transport-intelligent-at-alten-4503651755",
-  "desc": "",
-  "tier": "C",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Equancy | Groupe EDG",
-  "title": "Stage Développeur Full Stack – IA Générative (React / Python) – Paris/IDF – 1 500 € | M2 - 6 mois",
-  "loc": "Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-full-stack-%E2%80%93-ia-g%C3%A9n%C3%A9rative-react-python-%E2%80%93-paris-idf-%E2%80%93-1-500-%E2%82%AC-m2-6-mois-at-equancy-%C2%A0groupe-edg-4505445844",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Alumnforce - Alumni Students Success Platform",
-  "title": "Stage Product Builder Data SQL BI IA LLM - Dev SaaS Communautaire CRM",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-21",
-  "url": "https://fr.linkedin.com/jobs/view/stage-product-builder-data-sql-bi-ia-llm-dev-saas-communautaire-crm-at-alumnforce-alumni-students-success-platform-4504095215",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Stellantis",
-  "title": "Stage : Application de l'IA générative à l'automatisation des tests xIL",
-  "loc": "Poissy, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://fr.linkedin.com/jobs/view/stage-application-de-l-ia-g%C3%A9n%C3%A9rative-%C3%A0-l-automatisation-des-tests-xil-at-stellantis-4485007360",
-  "desc": "",
-  "tier": "B",
-  "geo": "FR",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "CHANEL",
-  "title": "Stage - Assistant IA & Agentic pour l’Employee Experience - Parfums Beauté - F/H/X - Mars 2027",
-  "loc": "Neuilly-sur-Seine, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-ia-agentic-pour-l%E2%80%99employee-experience-parfums-beaut%C3%A9-f-h-x-mars-2027-at-chanel-4486074145",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Thales",
-  "title": "STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H",
-  "loc": "Bordeaux, Nouvelle-Aquitaine, France",
-  "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "BASSETTI Group",
-  "title": "Stage - Ingénieur Data Science - IA Générative H/F",
-  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
+  "company": "addactis",
+  "title": "STAGE M1/M2 – Agents IA & Actuariat – Tassin – F/H",
+  "loc": "Tassin-la-Demi-Lune, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
   "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-data-science-ia-g%C3%A9n%C3%A9rative-h-f-at-bassetti-group-4473253079",
+  "url": "https://fr.linkedin.com/jobs/view/stage-m1-m2-%E2%80%93-agents-ia-actuariat-%E2%80%93-tassin-%E2%80%93-f-h-at-addactis-4495817167",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "AMIAD - French Agency for AI in Defence",
+  "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
+  "loc": "Bruz, Brittany, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836",
+  "desc": "",
+  "tier": "A",
   "geo": "FR",
   "dirs": [
    "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Servier France",
-  "title": "Stage Enabler Orbit Autonomous Agent (H / F)",
-  "loc": "Suresnes, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://fr.linkedin.com/jobs/view/stage-enabler-orbit-autonomous-agent-h-f-at-servier-france-4505443163",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "GE HealthCare",
-  "title": "Stagiaire ingénieur(e) de recherche & développement - Modèle génératif agentique : Assistant virtuel d'intégration",
-  "loc": "Buc, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-e-de-recherche-d%C3%A9veloppement-mod%C3%A8le-g%C3%A9n%C3%A9ratif-agentique-assistant-virtuel-d-int%C3%A9gration-at-ge-healthcare-4496375104",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "diff",
-   "agent"
   ],
   "start_hint": ""
  },
@@ -1448,17 +1387,33 @@
  },
  {
   "src": "linkedin",
-  "company": "AMIAD - French Agency for AI in Defence",
-  "title": "Stage de 6 mois - Vision Language Action pour piloter un drone en langage naturel",
-  "loc": "Bruz, Brittany, France",
+  "company": "Thales",
+  "title": "STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H",
+  "loc": "Bordeaux, Nouvelle-Aquitaine, France",
   "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-6-mois-vision-language-action-pour-piloter-un-drone-en-langage-naturel-at-amiad-french-agency-for-ai-in-defence-4496347836",
+  "pub": "2026-12-22",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ing%C3%A9nieur-ia-g%C3%A9n%C3%A9rative-et-agents-intelligents-pour-l-ing%C3%A9nierie-logicielle-f-h-at-thales-4480975582",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "ChapsVision",
+  "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous Data Sources",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-data-scientist-ia-agentic-rag-over-heterogeneous-data-sources-at-chapsvision-4486521447",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1490,6 +1445,39 @@
   "tier": "A",
   "geo": "FR",
   "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "NAVAL GROUP",
+  "title": "STAGE - Développeur/développeuse agents IA - H/F",
+  "loc": "Ollioules, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppeur-d%C3%A9veloppeuse-agents-ia-h-f-at-naval-group-4494832889",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "GE HealthCare",
+  "title": "Stagiaire ingénieur(e) de recherche & développement - Modèle génératif agentique : Assistant virtuel d'intégration",
+  "loc": "Buc, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-22",
+  "url": "https://fr.linkedin.com/jobs/view/stagiaire-ing%C3%A9nieur-e-de-recherche-d%C3%A9veloppement-mod%C3%A8le-g%C3%A9n%C3%A9ratif-agentique-assistant-virtuel-d-int%C3%A9gration-at-ge-healthcare-4496375104",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "diff",
    "agent"
   ],
   "start_hint": ""
@@ -1547,6 +1535,22 @@
  },
  {
   "src": "linkedin",
+  "company": "OceanWings",
+  "title": "Stage de recherche 09/2027– Apprentissage par renforcement pour le pilotage d'ailes rigides",
+  "loc": "Paris, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-09-2027%E2%80%93-apprentissage-par-renforcement-pour-le-pilotage-d-ailes-rigides-at-oceanwings-4503818247",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "MANITOU Group",
   "title": "Stagiaire Perception 3D par IA Multimodale pour Engins Off-Road",
   "loc": "Ancenis, Pays de la Loire, France",
@@ -1579,33 +1583,17 @@
  },
  {
   "src": "linkedin",
-  "company": "CEA",
-  "title": "Stage Case-Based Reasoning on Concepts for Sensible Explainable AI- Saclay-H/F",
-  "loc": "Saclay, Île-de-France, France",
+  "company": "ALTEN",
+  "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent",
+  "loc": "Grenoble, Auvergne-Rhône-Alpes, France",
   "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/stage-case-based-reasoning-on-concepts-for-sensible-explainable-ai-saclay-h-f-at-cea-4477566865",
+  "pub": "2026-12-21",
+  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-intelligence-artificielle-g%C3%A9n%C3%A9rative-syst%C3%A8me-de-transport-intelligent-at-alten-4503651755",
   "desc": "",
-  "tier": "A",
+  "tier": "C",
   "geo": "FR",
   "dirs": [
    "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Built Different",
-  "title": "Member of Technical Staff (RL Engineer)",
-  "loc": "Paris, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://fr.linkedin.com/jobs/view/member-of-technical-staff-rl-engineer-at-built-different-4503766651",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
-   "rl"
   ],
   "start_hint": ""
  },
@@ -1627,32 +1615,17 @@
  },
  {
   "src": "linkedin",
-  "company": "addactis",
-  "title": "STAGE M1/M2 – Agents IA & Actuariat – Tassin – F/H",
-  "loc": "Tassin-la-Demi-Lune, Auvergne-Rhône-Alpes, France",
+  "company": "CESI",
+  "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
+  "loc": "Labège, Occitanie, France",
   "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-m1-m2-%E2%80%93-agents-ia-actuariat-%E2%80%93-tassin-%E2%80%93-f-h-at-addactis-4495817167",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-d%C3%A9carbonation-des-mobilit%C3%A9s-mod%C3%A9lisation-multimodale-et-simulation-multi-agents-pour-le-d%C3%A9ploiement-d%E2%80%99un-service-de-v%C3%A9hicules-interm%C3%A9diaires-l%C3%A9gers-veli-en-autopartage-h-f-at-cesi-4505973574",
   "desc": "",
   "tier": "A",
   "geo": "FR",
   "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Valeo",
-  "title": "Stage de Recherche : IA Agentique & Compression de Modèles Edge AI (F/H)",
-  "loc": "Créteil, Île-de-France, France",
-  "etype": "Internship",
-  "pub": "2026-12-18",
-  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-ia-agentique-compression-de-mod%C3%A8les-edge-ai-f-h-at-valeo-4495538630",
-  "desc": "",
-  "tier": "A",
-  "geo": "FR",
-  "dirs": [
+   "llm",
    "agent"
   ],
   "start_hint": ""
@@ -1691,17 +1664,50 @@
  },
  {
   "src": "linkedin",
-  "company": "ALTEN",
-  "title": "Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP",
-  "loc": "Sèvres, Île-de-France, France",
+  "company": "Groupe SII",
+  "title": "Stage IA & Data - Développement Multi-Agents (F/H)",
+  "loc": "Nantes, Pays de la Loire, France",
   "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://fr.linkedin.com/jobs/view/stage-innovation-ing%C3%A9nieur-jumeau-num%C3%A9rique-validation-ia-nlp-at-alten-4504443332",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ia-data-d%C3%A9veloppement-multi-agents-f-h-at-groupe-sii-4487007748",
   "desc": "",
   "tier": "C",
   "geo": "FR",
   "dirs": [
-   "llm"
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Valeo",
+  "title": "Stage AI Engineer - Agents IA & LLM (H/F)",
+  "loc": "Créteil, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-ai-engineer-agents-ia-llm-h-f-at-valeo-4497033796",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Valeo",
+  "title": "Stage de Recherche : IA Agentique & Compression de Modèles Edge AI (F/H)",
+  "loc": "Créteil, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-18",
+  "url": "https://fr.linkedin.com/jobs/view/stage-de-recherche-ia-agentique-compression-de-mod%C3%A8les-edge-ai-f-h-at-valeo-4495538630",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1739,6 +1745,55 @@
  },
  {
   "src": "linkedin",
+  "company": "TotalEnergies",
+  "title": "STAGE - Benchmark et évaluation des modèles d'IA générative pour les Géosciences H/F",
+  "loc": "Pau, Nouvelle-Aquitaine, France",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://fr.linkedin.com/jobs/view/stage-benchmark-et-%C3%A9valuation-des-mod%C3%A8les-d-ia-g%C3%A9n%C3%A9rative-pour-les-g%C3%A9osciences-h-f-at-totalenergies-4487247846",
+  "desc": "",
+  "tier": "B",
+  "geo": "FR",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "SAP",
+  "title": "CIFRE: IA Agentique: Graphes de Connaissances, LLMs & Raisonnement Autonome F/H",
+  "loc": "Mougins, Provence-Alpes-Côte d'Azur, France",
+  "etype": "Internship",
+  "pub": "2026-12-22",
+  "url": "https://fr.linkedin.com/jobs/view/cifre-ia-agentique-graphes-de-connaissances-llms-raisonnement-autonome-f-h-at-sap-4496630694",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "llm",
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "CHANEL",
+  "title": "Stage - Assistant IA & Agentic pour l’Employee Experience - Parfums Beauté - F/H/X - Mars 2027",
+  "loc": "Neuilly-sur-Seine, Île-de-France, France",
+  "etype": "Internship",
+  "pub": "2026-12-17",
+  "url": "https://fr.linkedin.com/jobs/view/stage-assistant-ia-agentic-pour-l%E2%80%99employee-experience-parfums-beaut%C3%A9-f-h-x-mars-2027-at-chanel-4486074145",
+  "desc": "",
+  "tier": "A",
+  "geo": "FR",
+  "dirs": [
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
   "company": "Microsoft",
   "title": "Research Intern - Agentic Data Memory",
   "loc": "Redmond, WA",
@@ -1755,17 +1810,81 @@
  },
  {
   "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Agentic Graph Learning",
-  "loc": "Redmond, WA",
+  "company": "JPMorganChase",
+  "title": "2027 Machine Learning Center of Excellence (NLP) - Summer Associate",
+  "loc": "New York, NY",
   "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-agentic-graph-learning-at-microsoft-4478792783",
+  "pub": "2026-12-24",
+  "url": "https://www.linkedin.com/jobs/view/2027-machine-learning-center-of-excellence-nlp-summer-associate-at-jpmorganchase-4481592595",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "GrayMatter Robotics",
+  "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
+  "loc": "Los Angeles Metropolitan Area",
+  "etype": "Internship",
+  "pub": "2026-12-22",
+  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "State Street",
+  "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+  "loc": "Burlington, MA",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineering-technology-intern-full-time-internship-jan-june-2027-at-state-street-4492082278",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
    "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Snorkel AI",
+  "title": "Research Internship — RL",
+  "loc": "San Francisco, CA",
+  "etype": "Internship",
+  "pub": "2026-12-23",
+  "url": "https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-snorkel-ai-4495144257",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "rl"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Bosch USA",
+  "title": "AI/ML: Foundation Models - Intern",
+  "loc": "Sunnyvale, CA",
+  "etype": "Internship",
+  "pub": "2026-12-22",
+  "url": "https://www.linkedin.com/jobs/view/ai-ml-foundation-models-intern-at-bosch-usa-4503167137",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "llm"
   ],
   "start_hint": ""
  },
@@ -1803,71 +1922,6 @@
  },
  {
   "src": "linkedin",
-  "company": "Microsoft",
-  "title": "Research Intern - Coding Agents & Post-Training Optimization",
-  "loc": "Redmond, WA",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/research-intern-coding-agents-post-training-optimization-at-microsoft-4486887478",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm",
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Samsung Semiconductor",
-  "title": "Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation)",
-  "loc": "San Jose, CA",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/intern-llm-inference-acceleration-architecture-moe-attention%E2%80%93ffn-disaggregation-at-samsung-semiconductor-4494794065",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Bosch USA",
-  "title": "AI/ML: Foundation Models - Intern",
-  "loc": "Sunnyvale, CA",
-  "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://www.linkedin.com/jobs/view/ai-ml-foundation-models-intern-at-bosch-usa-4503167137",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "llm"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "Genentech",
-  "title": "2027 Summer Intern – Agentic AI & Digital Pathology  [Summer 2027 ✓]",
-  "loc": "South San Francisco, CA",
-  "etype": "Internship",
-  "pub": "2026-12-16",
-  "url": "https://www.linkedin.com/jobs/view/2027-summer-intern-%E2%80%93-agentic-ai-digital-pathology-at-genentech-4503291087",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
   "company": "Bosch USA",
   "title": "Software Engineering Intern – Agentic AI Platform",
   "loc": "Sunnyvale, CA",
@@ -1884,17 +1938,33 @@
  },
  {
   "src": "linkedin",
-  "company": "SPX Technologies",
-  "title": "Software Engineering Generative AI Intern",
-  "loc": "Elk Grove Village, IL",
+  "company": "Calpion Inc.",
+  "title": "AI Engineering Intern (Python & Agentic AI)",
+  "loc": "Addison, TX",
   "etype": "Internship",
-  "pub": "2026-12-19",
-  "url": "https://www.linkedin.com/jobs/view/software-engineering-generative-ai-intern-at-spx-technologies-4488423805",
+  "pub": "2026-12-23",
+  "url": "https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4505996394",
   "desc": "",
-  "tier": "B",
+  "tier": "A",
   "geo": "US",
   "dirs": [
-   "llm"
+   "agent"
+  ],
+  "start_hint": ""
+ },
+ {
+  "src": "linkedin",
+  "company": "Synopsys Inc",
+  "title": "Summer 2027: Agentic AI for Digital Implementation Intern  [Summer 2027 ✓]",
+  "loc": "Sunnyvale, CA",
+  "etype": "Internship",
+  "pub": "2026-12-24",
+  "url": "https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-digital-implementation-intern-at-synopsys-inc-4506174110",
+  "desc": "",
+  "tier": "A",
+  "geo": "US",
+  "dirs": [
+   "agent"
   ],
   "start_hint": ""
  },
@@ -1916,30 +1986,30 @@
  },
  {
   "src": "linkedin",
-  "company": "ENGIE North America Inc.",
-  "title": "Intern - AI Governance & Agent Development",
-  "loc": "Houston, TX",
+  "company": "Microsoft",
+  "title": "Research Intern - Algorithms Group: Generative Modeling",
+  "loc": "Redmond, WA",
   "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://www.linkedin.com/jobs/view/intern-ai-governance-agent-development-at-engie-north-america-inc-4495225872",
+  "pub": "2026-12-23",
+  "url": "https://www.linkedin.com/jobs/view/research-intern-algorithms-group-generative-modeling-at-microsoft-4481581107",
   "desc": "",
   "tier": "A",
   "geo": "US",
   "dirs": [
-   "agent"
+   "diff"
   ],
   "start_hint": ""
  },
  {
   "src": "linkedin",
-  "company": "GrayMatter Robotics",
-  "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
-  "loc": "Los Angeles Metropolitan Area",
+  "company": "Pegasystems",
+  "title": "Software Engineer Intern - GenAI",
+  "loc": "Orlando, FL",
   "etype": "Internship",
-  "pub": "2026-12-22",
-  "url": "https://www.linkedin.com/jobs/view/ai-research-intern-foundation-models-immediate-start-at-graymatter-robotics-4459116865",
+  "pub": "2026-12-23",
+  "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-genai-at-pegasystems-4503817922",
   "desc": "",
-  "tier": "A",
+  "tier": "B",
   "geo": "US",
   "dirs": [
    "llm"
@@ -1948,49 +2018,17 @@
  },
  {
   "src": "linkedin",
-  "company": "NVIDIA",
-  "title": "Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027  [Summer 2027 ✓]",
-  "loc": "Redmond, WA",
+  "company": "SPX Technologies",
+  "title": "Software Engineering Generative AI Intern",
+  "loc": "Elk Grove Village, IL",
   "etype": "Internship",
-  "pub": "2026-12-20",
-  "url": "https://www.linkedin.com/jobs/view/research-and-engineering-intern-agentic-systems-intelligence-%E2%80%93-summer-2027-at-nvidia-4487378971",
+  "pub": "2026-12-19",
+  "url": "https://www.linkedin.com/jobs/view/software-engineering-generative-ai-intern-at-spx-technologies-4488423805",
   "desc": "",
-  "tier": "A",
+  "tier": "B",
   "geo": "US",
   "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "State Street",
-  "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-  "loc": "Burlington, MA",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://www.linkedin.com/jobs/view/agentic-ai-engineering-technology-intern-full-time-internship-jan-june-2027-at-state-street-4492082278",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
-  ],
-  "start_hint": ""
- },
- {
-  "src": "linkedin",
-  "company": "William Blair",
-  "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027  [Summer 2027 ✓]",
-  "loc": "Chicago, IL",
-  "etype": "Internship",
-  "pub": "2026-12-17",
-  "url": "https://www.linkedin.com/jobs/view/working-in-technology-wit-agentic-ai-development-summer-2027-at-william-blair-4468928830",
-  "desc": "",
-  "tier": "A",
-  "geo": "US",
-  "dirs": [
-   "agent"
+   "llm"
   ],
   "start_hint": ""
  }

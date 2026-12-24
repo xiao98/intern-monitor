@@ -11898,5 +11898,82 @@
 "company": "NVIDIA",
 "geo": "US",
 "tier": "A"
+},
+"https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e": {
+"first_seen": "2026-12-24",
+"title": "Applied Scientist  (Internship)",
+"company": "mistral.ai",
+"geo": "US",
+"tier": "B"
+},
+"https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c": {
+"first_seen": "2026-12-24",
+"title": "Applied Scientist (Internship), EMEA",
+"company": "mistral.ai",
+"geo": "FR",
+"tier": "B"
+},
+"https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1": {
+"first_seen": "2026-12-24",
+"title": "Graduation Internship, Research Team (MSc, PhD)",
+"company": "hcompany",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-%C3%A9valuation-de-rag-pour-les-m%C3%A9tiers-f-h-at-edf-4506137300": {
+"first_seen": "2026-12-24",
+"title": "IA Générative & TAL : évaluation de RAG pour les métiers F/H",
+"company": "EDF",
+"geo": "FR",
+"tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stagiaire-en-d%C3%A9veloppement-d%E2%80%99un-agent-ia-h-f-at-boccard-4505984235": {
+"first_seen": "2026-12-24",
+"title": "Stagiaire en Développement d’un agent IA (H/F)",
+"company": "Boccard",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-de-recherche-09-2027%E2%80%93-apprentissage-par-renforcement-pour-le-pilotage-d-ailes-rigides-at-oceanwings-4503818247": {
+"first_seen": "2026-12-24",
+"title": "Stage de recherche 09/2027– Apprentissage par renforcement pour le pilotage d'ailes rigides",
+"company": "OceanWings",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9carbonation-des-mobilit%C3%A9s-mod%C3%A9lisation-multimodale-et-simulation-multi-agents-pour-le-d%C3%A9ploiement-d%E2%80%99un-service-de-v%C3%A9hicules-interm%C3%A9diaires-l%C3%A9gers-veli-en-autopartage-h-f-at-cesi-4505973574": {
+"first_seen": "2026-12-24",
+"title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
+"company": "CESI",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/cifre-ia-agentique-graphes-de-connaissances-llms-raisonnement-autonome-f-h-at-sap-4496630694": {
+"first_seen": "2026-12-24",
+"title": "CIFRE: IA Agentique: Graphes de Connaissances, LLMs & Raisonnement Autonome F/H",
+"company": "SAP",
+"geo": "FR",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4505996394": {
+"first_seen": "2026-12-24",
+"title": "AI Engineering Intern (Python & Agentic AI)",
+"company": "Calpion Inc.",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-digital-implementation-intern-at-synopsys-inc-4506174110": {
+"first_seen": "2026-12-24",
+"title": "Summer 2027: Agentic AI for Digital Implementation Intern  [Summer 2027 ✓]",
+"company": "Synopsys Inc",
+"geo": "US",
+"tier": "A"
+},
+"https://www.linkedin.com/jobs/view/software-engineer-intern-genai-at-pegasystems-4503817922": {
+"first_seen": "2026-12-24",
+"title": "Software Engineer Intern - GenAI",
+"company": "Pegasystems",
+"geo": "US",
+"tier": "B"
 }
 }
