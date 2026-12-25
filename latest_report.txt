@@ -1,32 +1,13 @@
-实习监控 2026-12-24 · 新增 11 · 当前在挂命中 124 · 显示 11
+实习监控 2026-12-25 · 新增 3 · 当前在挂命中 120 · 显示 3
 
-🇫🇷 FRANCE  (7)
-[A] agent · Boccard — Stagiaire en Développement d’un agent IA (H/F)  (Villeurbanne, Auvergne-Rhône-Alpes, France · 发布 2026-12-23 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stagiaire-en-d%C3%A9veloppement-d%E2%80%99un-agent-ia-h-f-at-boccard-4505984235
-[A] llm/agent · CESI — STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F  (Labège, Occitanie, France · 发布 2026-12-23 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9carbonation-des-mobilit%C3%A9s-mod%C3%A9lisation-multimodale-et-simulation-multi-agents-pour-le-d%C3%A9ploiement-d%E2%80%99un-service-de-v%C3%A9hicules-interm%C3%A9diaires-l%C3%A9gers-veli-en-autopartage-h-f-at-cesi-4505973574
-[A] rl · OceanWings — Stage de recherche 09/2027– Apprentissage par renforcement pour le pilotage d'ailes rigides  (Paris, Île-de-France, France · 发布 2026-12-23 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-de-recherche-09-2027%E2%80%93-apprentissage-par-renforcement-pour-le-pilotage-d-ailes-rigides-at-oceanwings-4503818247
-[A] llm/agent · SAP — CIFRE: IA Agentique: Graphes de Connaissances, LLMs & Raisonnement Autonome F/H  (Mougins, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/cifre-ia-agentique-graphes-de-connaissances-llms-raisonnement-autonome-f-h-at-sap-4496630694
-[B] llm · EDF — IA Générative & TAL : évaluation de RAG pour les métiers F/H  (Chatou, Île-de-France, France · 发布 2026-12-24 · [linkedin])
-    https://fr.linkedin.com/jobs/view/ia-g%C3%A9n%C3%A9rative-tal-%C3%A9valuation-de-rag-pour-les-m%C3%A9tiers-f-h-at-edf-4506137300
-[B] llm/agent/rl · hcompany — Graduation Internship, Research Team (MSc, PhD)  (Hybrid Paris, Remote · 发布 2026-12-23 · [ashby])
-    起始线索: …- Start: early 2027…
-    https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1
-[B] diff/llm/agent/rl · mistral.ai — Applied Scientist (Internship), EMEA  (Paris, London · 发布 2026-12-23 · [ashby])
-    https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c
-
-🇺🇸 USA  (4)
-[A] agent · Calpion Inc. — AI Engineering Intern (Python & Agentic AI)  (Addison, TX · 发布 2026-12-23 · [linkedin])
-    https://www.linkedin.com/jobs/view/ai-engineering-intern-python-agentic-ai-at-calpion-inc-4505996394
-[A] agent · Synopsys Inc — Summer 2027: Agentic AI for Digital Implementation Intern [Summer 2027 ✓]  (Sunnyvale, CA · 发布 2026-12-24 · [linkedin])
-    https://www.linkedin.com/jobs/view/summer-2027-agentic-ai-for-digital-implementation-intern-at-synopsys-inc-4506174110
-[B] diff/llm/agent/rl · mistral.ai — Applied Scientist (Internship)  (San Francisco, Palo Alto, New York · 发布 2026-12-14 · [ashby])
-    https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e
-[B] llm · Pegasystems — Software Engineer Intern - GenAI  (Orlando, FL · 发布 2026-12-23 · [linkedin])
-    https://www.linkedin.com/jobs/view/software-engineer-intern-genai-at-pegasystems-4503817922
+🇫🇷 FRANCE  (3)
+[A] llm · CEA — Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-22 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d-une-plateforme-de-perception-multimodale-camera-radar-avec-ia-grenoble-h-f-at-cea-4504462960
+[A] llm · Dassault Systèmes — STAGE - IA : Génération de la structure d'un produit à partir d'entrées multimodales (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-24 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9ration-de-la-structure-d-un-produit-%C3%A0-partir-d-entr%C3%A9es-multimodales-f-h-at-dassault-syst%C3%A8mes-4464088157
+[A] agent · STMicroelectronics France — STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H  (Rousset, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-22 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-agent-ia-pour-la-s%C3%A9curit%C3%A9-de-la-cryptographie-embarqu%C3%A9e-f-h-at-stmicroelectronics-france-4505195569
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404

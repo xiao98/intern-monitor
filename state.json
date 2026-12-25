@@ -11975,5 +11975,26 @@
 "company": "Pegasystems",
 "geo": "US",
 "tier": "B"
+},
+"https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9ration-de-la-structure-d-un-produit-%C3%A0-partir-d-entr%C3%A9es-multimodales-f-h-at-dassault-syst%C3%A8mes-4464088157": {
+"first_seen": "2026-12-25",
+"title": "STAGE - IA : Génération de la structure d'un produit à partir d'entrées multimodales (F/H)",
+"company": "Dassault Systèmes",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d-une-plateforme-de-perception-multimodale-camera-radar-avec-ia-grenoble-h-f-at-cea-4504462960": {
+"first_seen": "2026-12-25",
+"title": "Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F",
+"company": "CEA",
+"geo": "FR",
+"tier": "A"
+},
+"https://fr.linkedin.com/jobs/view/stage-agent-ia-pour-la-s%C3%A9curit%C3%A9-de-la-cryptographie-embarqu%C3%A9e-f-h-at-stmicroelectronics-france-4505195569": {
+"first_seen": "2026-12-25",
+"title": "STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H",
+"company": "STMicroelectronics France",
+"geo": "FR",
+"tier": "A"
 }
 }
