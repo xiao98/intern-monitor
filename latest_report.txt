@@ -1,13 +1,9 @@
-实习监控 2026-12-25 · 新增 3 · 当前在挂命中 120 · 显示 3
+实习监控 2026-12-26 · 新增 1 · 当前在挂命中 115 · 显示 1
 
-🇫🇷 FRANCE  (3)
-[A] llm · CEA — Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F  (Grenoble, Auvergne-Rhône-Alpes, France · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-d-une-plateforme-de-perception-multimodale-camera-radar-avec-ia-grenoble-h-f-at-cea-4504462960
-[A] llm · Dassault Systèmes — STAGE - IA : Génération de la structure d'un produit à partir d'entrées multimodales (F/H)  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-24 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-ia-g%C3%A9n%C3%A9ration-de-la-structure-d-un-produit-%C3%A0-partir-d-entr%C3%A9es-multimodales-f-h-at-dassault-syst%C3%A8mes-4464088157
-[A] agent · STMicroelectronics France — STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H  (Rousset, Provence-Alpes-Côte d'Azur, France · 发布 2026-12-22 · [linkedin])
-    https://fr.linkedin.com/jobs/view/stage-agent-ia-pour-la-s%C3%A9curit%C3%A9-de-la-cryptographie-embarqu%C3%A9e-f-h-at-stmicroelectronics-france-4505195569
+🇫🇷 FRANCE  (1)
+[A] agent · Hitachi Rail — STAGE – Ingénieur Data Scientist Agentic AI H/F  (Vélizy-Villacoublay, Île-de-France, France · 发布 2026-12-19 · [linkedin])
+    https://fr.linkedin.com/jobs/view/stage-%E2%80%93-ing%C3%A9nieur-data-scientist-agentic-ai-h-f-at-hitachi-rail-4494202961
 
 说明: 方向 diff=扩散/生成模型 llm=LLM agent=Agent rl=强化学习；[A]=标题命中方向；[B]=标题泛 ML/AI、方向只在描述里；[C]=ESN/咨询公司（多为 adoption 非研发）。只招 PhD 的已剔除。起始线索=描述里含 2027/春/4月 的句子，没有=帖子未写。
 源: Ashby 70 + Greenhouse 18 + Lever 10 + Workable 1 个看板, NVIDIA, Amazon, Google, Apple, Inria, LinkedIn(FR 10 词 / US 11 词, 近 7 天)
-失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, watch/LIG GETALP Grenoble:404
+失败源: ashby/cursor:404, greenhouse/xai:404, lever/aircall:404, linkedin:429, watch/LIG GETALP Grenoble:404
